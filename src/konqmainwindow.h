@@ -664,10 +664,19 @@ public:
     /**
      * @brief The action to toggle the "linked" status for a view
      * @return the action to toggle the "linked" status for a view
-    */
-    KToggleAction *linkViewAction()const
+     */
+    KToggleAction *linkViewAction() const
     {
         return m_paLinkView;
+    }
+
+    /**
+     * @brief The action to toggle the "locked" status for a view
+     * @return the action to toggle the "locked" status for a view
+     */
+    KToggleAction* lockViewAction() const
+    {
+        return m_paLockView;
     }
 
     /**

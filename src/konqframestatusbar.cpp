@@ -9,18 +9,20 @@
 #include "konqdebug.h"
 #include "konqframe.h"
 #include "konqview.h"
-#include <kiconloader.h>
-#include <QCheckBox>
+
+#include <KIconLoader>
+#include <KSqueezedTextLabel>
+#include <KLocalizedString>
+#include <KActionCollection>
+
 #include <QPainter>
 #include <QLabel>
 #include <QMenu>
 #include <QProgressBar>
-#include <ksqueezedtextlabel.h>
-#include <KLocalizedString>
-#include <kactioncollection.h>
 #include <QAction>
 #include <QIcon>
 #include <QMouseEvent>
+#include <QBoxLayout>
 
 static QPixmap statusBarIcon(const char *name)
 {
@@ -29,80 +31,27 @@ static QPixmap statusBarIcon(const char *name)
                                            KIconLoader::SizeSmall);
 }
 
-/**
- * @brief A special checkbox used to display the linked status of a view
- *
- * When it's checked, it displays a little chain, while when unchecked it displays
- * a small empty square.
- */
-class KonqCheckBox : public QCheckBox
+PixmapCheckBox::PixmapCheckBox(const char *checkedPixName, const char *uncheckedPixName, QWidget* parent) : QCheckBox(parent),
+    m_checkedPixmap{statusBarIcon(checkedPixName)},
+    m_uncheckedPixmap{statusBarIcon(uncheckedPixName)}
 {
-public:
+}
 
-    /**
-     * @brief Constructor
-     *
-     * @param parent the parent widget
-     */
-    explicit KonqCheckBox(QWidget *parent = nullptr)
-        : QCheckBox(parent) {}
-protected:
+QSize PixmapCheckBox::sizeHint() const
+{
+    QSize size = m_checkedPixmap.size();
+    // Add some room around the pixmap. Makes it a bit easier to click and
+    // ensure it does not look crowded with styles which draw a frame
+    // around statusbar items.
+    size.rwidth() += 4;
+    return size;
+}
 
-    /**
-     * @brief Override of `QCheckBox::paintEvent()`
-     *
-     * It draws the appropriate pixmap depending on whether the checkbox is checked or not
-     *
-     * @param ev the paint event
-     */
-    void paintEvent(QPaintEvent *ev) override;
-
-    /**
-     * @brief Override fo `QCheckBox::sizeHint()`
-     *
-     * @return a QSize with the same size as the pixmap increased by a little bit for the border
-     */
-    QSize sizeHint() const override
-    {
-        QSize size = connectPixmap().size();
-        // Add some room around the pixmap. Makes it a bit easier to click and
-        // ensure it does not look crowded with styles which draw a frame
-        // around statusbar items.
-        size.rwidth() += 4;
-        return size;
-    }
-
-private:
-    /**
-     * @brief The pixmap to use when the checkbox is checked
-     *
-     * @return The pixmap to use when the checkbox is checked
-     */
-    const QPixmap &connectPixmap() const
-    {
-        static QPixmap indicator_connect(statusBarIcon("indicator_connect"));
-        return indicator_connect;
-    }
-
-    /**
-     * @brief The pixmap to use when the checkbox is not checked
-     *
-     * @return The pixmap to use when the checkbox is not checked
-     */
-    const QPixmap &noConnectPixmap() const
-    {
-        static QPixmap indicator_noconnect(statusBarIcon("indicator_noconnect"));
-        return indicator_noconnect;
-    }
-};
-
-#define DEFAULT_HEADER_HEIGHT 13
-
-void KonqCheckBox::paintEvent(QPaintEvent *)
+void PixmapCheckBox::paintEvent(QPaintEvent *)
 {
     QPainter p(this);
 
-    const QPixmap &pixmap = (isChecked() || isDown()) ? connectPixmap() : noConnectPixmap();
+    const QPixmap &pixmap = (isChecked() || isDown()) ? m_checkedPixmap : m_uncheckedPixmap;
     p.drawPixmap(
         (width() - pixmap.width()) / 2,
         (height() - pixmap.height()) / 2,
@@ -112,6 +61,7 @@ void KonqCheckBox::paintEvent(QPaintEvent *)
 KonqFrameStatusBar::KonqFrameStatusBar(KonqFrame *_parent)
     : QStatusBar(_parent),
       m_pParentKonqFrame(_parent),
+      m_checkBoxFrame{createCheckBoxFrame()},
       m_pStatusLabel(nullptr)
 {
     setSizeGripEnabled(false);
@@ -128,19 +78,27 @@ KonqFrameStatusBar::KonqFrameStatusBar(KonqFrame *_parent)
     m_pStatusLabel->installEventFilter(this);
     addWidget(m_pStatusLabel, 1 /*stretch*/);   // status label
 
-    m_pLinkedViewCheckBox = new KonqCheckBox(this);
-    m_pLinkedViewCheckBox->setObjectName(QStringLiteral("m_pLinkedViewCheckBox"));
-    m_pLinkedViewCheckBox->setFocusPolicy(Qt::NoFocus);
-    m_pLinkedViewCheckBox->setSizePolicy(QSizePolicy(QSizePolicy::Fixed, QSizePolicy::Minimum));
-    m_pLinkedViewCheckBox->setWhatsThis(i18n("Checking this box on at least two views sets those views as 'linked'. "
+    m_pLinkedViewCheckBox = createCheckBox("indicator_link", "indicator_connect_unlinked", i18nc("@info:tooltip Toggling the check box links this view to another view",
+                                                                      "Link this view to another one"),
+                                        i18nc("@info:whatsthis", "Checking this box on at least two views sets those views as 'linked'. "
                                         "Then, when you change directories in one view, the other views "
                                         "linked with it will automatically update to show the current directory. "
                                         "This is especially useful with different types of views, such as a "
                                         "directory tree with an icon view or detailed view, and possibly a "
-                                        "terminal emulator window."));
-    addPermanentWidget(m_pLinkedViewCheckBox, 0);
-    connect(m_pLinkedViewCheckBox, SIGNAL(toggled(bool)),
-            this, SIGNAL(linkedViewClicked(bool)));
+                                        "terminal emulator window."), QStringLiteral("m_pLinkedViewCheckBox"));
+    connect(m_pLinkedViewCheckBox, &PixmapCheckBox::toggled, this, &KonqFrameStatusBar::linkedViewClicked);
+
+    m_lockedViewCheckBox = createCheckBox("indicator_lock", "indicator_lock_unlocked", i18nc("@info:tooltip Toggling the check box prevents the view from navigating away from the current URL",
+                                                                  "Lock this view to the current location"),
+                                        i18nc("@info:whatsThis", "Checking this box prevents the view from navigating away from the current location. "
+                                        "Attempting to navigate to another location will cause the new location to be opened in a "
+                                        "linked view or in a new tab if there are no linked views"), QStringLiteral("m_pLinkedViewCheckBox"));
+    addPermanentWidget(m_lockedViewCheckBox, 0);
+    connect(m_lockedViewCheckBox, &PixmapCheckBox::toggled, this, &KonqFrameStatusBar::lockedViewClicked);
+
+    m_checkBoxFrame->layout()->addWidget(m_lockedViewCheckBox);
+    m_checkBoxFrame->layout()->addWidget(m_pLinkedViewCheckBox);
+    addPermanentWidget(m_checkBoxFrame, 0);
 
     m_progressBar = new QProgressBar(this);
     m_progressBar->setFormat(i18nc("%p is the percent value, % is the percent sign", "%p%"));
@@ -156,6 +114,32 @@ KonqFrameStatusBar::KonqFrameStatusBar(KonqFrame *_parent)
 
 KonqFrameStatusBar::~KonqFrameStatusBar()
 {
+}
+
+QFrame* KonqFrameStatusBar::createCheckBoxFrame()
+{
+    QFrame *frm = new QFrame(this);
+    frm->setFrameShadow(QFrame::Sunken);
+    frm->setFrameShape(QFrame::Panel);
+    frm->setSizePolicy({QSizePolicy::Expanding, QSizePolicy::Fixed});
+
+    QHBoxLayout *l = new QHBoxLayout(frm);
+    l->setContentsMargins(1, 1, 1, 1);
+    l->setSpacing(l->spacing() / 2.0);
+    frm->setLayout(l);
+
+    return frm;
+}
+
+PixmapCheckBox * KonqFrameStatusBar::createCheckBox(const char* checkedPixmapName, const char* unCheckedPixmapName, const QString &toolTip, const QString &whatsThis, const QString &objName)
+{
+    PixmapCheckBox *chkBox = new PixmapCheckBox(checkedPixmapName, unCheckedPixmapName, this);
+    chkBox->setObjectName(objName);
+    chkBox->setFocusPolicy(Qt::NoFocus);
+    chkBox->setSizePolicy(QSizePolicy(QSizePolicy::Fixed, QSizePolicy::Minimum));
+    chkBox->setToolTip(toolTip);
+    chkBox->setWhatsThis(whatsThis);
+    return chkBox;
 }
 
 // I don't think this code _ever_ gets called!
@@ -289,6 +273,13 @@ void KonqFrameStatusBar::setLinkedView(bool b)
     m_pLinkedViewCheckBox->blockSignals(true);
     m_pLinkedViewCheckBox->setChecked(b);
     m_pLinkedViewCheckBox->blockSignals(false);
+}
+
+void KonqFrameStatusBar::setLockedView(bool locked)
+{
+    if (locked != m_lockedViewCheckBox->isChecked()) {
+        m_lockedViewCheckBox->setChecked(locked);
+    }
 }
 
 void KonqFrameStatusBar::updateActiveStatus()

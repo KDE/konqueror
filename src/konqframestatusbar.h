@@ -8,17 +8,62 @@
 #ifndef KONQ_FRAMESTATUSBAR_H
 #define KONQ_FRAMESTATUSBAR_H
 
-#include <QStatusBar>
 #include "konqstatusbarmessagelabel.h"
+
+#include <QStatusBar>
+#include <QCheckBox>
+
 class QLabel;
 class QProgressBar;
-class QCheckBox;
 class KonqView;
 class KonqFrame;
+class QFrame;
+
 namespace KParts
 {
 class ReadOnlyPart;
 }
+
+/**
+ * @brief A special checkbox which displays a different pixmap depending on its checked status
+ *
+ * The parameters used to create the pixmaps are only suitable for use in the status bar
+ */
+class PixmapCheckBox : public QCheckBox
+{
+public:
+
+    /**
+     * @brief Constructor
+     *
+     * @param checkedPixmapName the name of the pixmap to display when the checkbox is checked
+     * @param uncheckedPixmapName the name of the pixmap to display when the checkbox is unchecked
+     * @param parent the parent widget
+     */
+    explicit PixmapCheckBox(const char *checkedPixName, const char *uncheckedPixName, QWidget *parent = nullptr);
+
+protected:
+
+    /**
+     * @brief Override of `QCheckBox::paintEvent()`
+     *
+     * It draws the appropriate pixmap depending on whether the checkbox is checked or not
+     *
+     * @param ev the paint event
+     */
+    void paintEvent(QPaintEvent *ev) override;
+
+    /**
+     * @brief Override fo `QCheckBox::sizeHint()`
+     *
+     * @return a QSize with the same size as the pixmap increased by a little bit for the border
+     */
+    QSize sizeHint() const override;
+
+private:
+    QPixmap m_checkedPixmap; //!< The pixmap to use when the checkbox is checked
+    QPixmap m_uncheckedPixmap; //!< The pixmap to use when the checkbox is unchecked
+};
 
 /**
  * @brief The status bar under each view
@@ -60,6 +105,13 @@ public:
      * @param b whether the check box should be checked or unchecked
      */
     void setLinkedView(bool b);
+
+    /**
+     * @brief Toggles the locked checkbox
+     *
+     * @param locked whether the check box should be checked or unchecked
+     */
+    void setLockedView(bool locked);
 
     /**
      * @brief Changes the visibility of the _active view_ indicator
@@ -148,6 +200,13 @@ Q_SIGNALS:
      */
     void linkedViewClicked(bool mode);
 
+    /**
+     * @brief Signal emitted when the user toggles the _locked view_ check box
+     *
+     * @param locked whether the check box was turned on or off
+     */
+    void lockedViewClicked(bool locked);
+
 protected:
     /**
      * @brief Override of `QObject::eventFilter()`
@@ -178,8 +237,38 @@ protected:
     virtual void splitFrameMenu();
 
 private:
+
+    /**
+     * @brief Creates a PixmapCheckBox and inserts it in the status bar
+     *
+     * This is a helper function which ensures that the new checkbox has the correct
+     * focus and size policy and has a tool tip and a "what's this" text.
+     *
+     * @param checkedPixmapName the name of the pixmap to display when the checkbox is checked
+     * @param uncheckedPixmapName the name of the pixmap to display when the checkbox is unchecked
+     * @param toolTip the tool tip for the checkbox
+     * @param whatsThis the "what's this" text for the checkbox
+     * @param objName the object name to give to the checkbox
+     *
+     * @return the new checkbox
+     */
+    PixmapCheckBox* createCheckBox(const char* checkedPixmapName, const char* unCheckedPixmapName, const QString &toolTip, const QString &whatsThis, const QString &objName = {});
+
+    /**
+     * @brief Creates the frame where the checkboxes are displayed
+     *
+     * Note that this only creates the frame and sets its properties and layout: it doesn't insert the
+     * frame in the statusbar.
+     *
+     * @return the frame
+     */
+    QFrame* createCheckBoxFrame();
+
+private:
     KonqFrame *m_pParentKonqFrame; //!< The parent frame
     QCheckBox *m_pLinkedViewCheckBox; //!< The check box to toggle the linked status
+    QCheckBox *m_lockedViewCheckBox; //!< The check box to toggle the locked status
+    QFrame *m_checkBoxFrame; //!< The frame which contains the checkboxes
     QProgressBar *m_progressBar; //!< The progress bar
     KonqStatusBarMessageLabel *m_pStatusLabel; //!< The label where the messages are actually shown
     QLabel *m_led; //!< The led to display the active view

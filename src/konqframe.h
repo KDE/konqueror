@@ -415,6 +415,15 @@ public Q_SLOTS:
     void slotLinkedViewClicked(bool mode);
 
     /**
+     * @brief Slot called when the "locked" checkbox on the statusbar is clicked
+     *
+     * It locks or unlocks the view according to @p locked
+     *
+     * @param locked whether the checkbox was toggled on or off
+     */
+    void slotLockedViewClicked(bool locked);
+
+    /**
      * Is called when 'Remove View' is called from the popup menu
      */
     void slotRemoveView();

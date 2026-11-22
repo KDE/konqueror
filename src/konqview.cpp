@@ -1107,6 +1107,10 @@ void KonqView::setLinkedView(bool mode)
 void KonqView::setLockedLocation(bool b)
 {
     m_bLockedLocation = b;
+    if (m_pMainWindow->currentView() == this) {
+        m_pMainWindow->lockViewAction()->setChecked(b);
+    }
+    frame()->statusbar()->setLockedView(b);
 }
 
 void KonqView::aboutToOpenURL(const QUrl &url, const KParts::OpenUrlArguments &args)

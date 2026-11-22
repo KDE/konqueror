@@ -87,6 +87,7 @@ KonqFrame::KonqFrame(QWidget *parent, KonqFrameContainerBase *parentContainer)
     m_pStatusBar->setSizePolicy(QSizePolicy(QSizePolicy::Expanding, QSizePolicy::Fixed));
     connect(m_pStatusBar, &KonqFrameStatusBar::clicked, this, &KonqFrame::slotStatusBarClicked);
     connect(m_pStatusBar, &KonqFrameStatusBar::linkedViewClicked, this, &KonqFrame::slotLinkedViewClicked);
+    connect(m_pStatusBar, &KonqFrameStatusBar::lockedViewClicked, this, &KonqFrame::slotLockedViewClicked);
     m_separator = nullptr;
     m_pParentContainer = parentContainer;
 }
@@ -222,6 +223,11 @@ void KonqFrame::slotLinkedViewClicked(bool mode)
     } else {
         m_pView->setLinkedView(mode);
     }
+}
+
+void KonqFrame::slotLockedViewClicked(bool locked)
+{
+    m_pView->setLockedLocation(locked);
 }
 
 void KonqFrame::slotRemoveView()
