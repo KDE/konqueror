@@ -52,6 +52,7 @@ private Q_SLOTS:
     void shouldEmitStartAndCompleteWithPendingAction();
     void shouldEmitSetWindowCaption();
     void shouldEmitOpenUrlNotifyOnClick();
+    void shouldSubmitCorrectly();
 
 };
 
@@ -170,6 +171,28 @@ void WebEnginePartApiTest::shouldEmitOpenUrlNotifyOnClick()
     QVERIFY(spyCompleted.wait());
     QCOMPARE(spyOpenUrlNotify.count(), 1);
     QCOMPARE(part.url().fileName(), QStringLiteral("hello.html"));
+}
+
+void WebEnginePartApiTest::shouldSubmitCorrectly()
+{
+    // GIVEN
+    WebEnginePart part(nullptr, nullptr, dummyMetaData());
+    TestBrowserInterface *iface = new TestBrowserInterface(this);
+    part.browserExtension()->setBrowserInterface(iface);
+    QSignalSpy spyCompleted(&part, SIGNAL(completed()));
+    const QString file = QFINDTESTDATA("data/form.html");
+    QVERIFY(!file.isEmpty());
+
+    // WHEN submitting to a form (which automatically happens when form.html is opened)
+    part.openUrl(QUrl::fromLocalFile(file));
+
+    // THEN
+    QVERIFY(spyCompleted.wait());
+    if (!part.url().hasQuery()) {
+        QVERIFY(spyCompleted.wait());
+    }
+    QCOMPARE(part.url().fileName(), QStringLiteral("form.html"));
+    QCOMPARE(part.url().query(), QStringLiteral("IsKonqueror=Yes&IsFirstQuestion=No&IsLastQuestion=Yes"));
 }
 
 QTEST_MAIN(WebEnginePartApiTest)

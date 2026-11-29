@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form test</title>
+    </head>
+
+    <body>
+        <form id="FormTest">
+            Question 1: Is this Konqueror? <br>
+            <input type="text" name="IsKonqueror" value="Yes">
+            <br>
+            Question 2: Is this the first question? <br>
+            <input type="text" name="IsFirstQuestion" value="No">
+            <br><br>
+            Question 3: Is this the last question? <br>
+            <input type="text" name="IsLastQuestion" value="Yes">
+            <br><br><br>
+            <input type="submit" value="Submit" id="submitBtn">
+        </form>
+        <script>
+            window.onload = function() {
+                if (!window.location.search.includes("IsKonqueror=")) {
+                    document.getElementById("submitBtn").click();
+                }
+            };
+        </script>
+    </body>
+</html>
