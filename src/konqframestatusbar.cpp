@@ -78,7 +78,7 @@ KonqFrameStatusBar::KonqFrameStatusBar(KonqFrame *_parent)
     m_pStatusLabel->installEventFilter(this);
     addWidget(m_pStatusLabel, 1 /*stretch*/);   // status label
 
-    m_pLinkedViewCheckBox = createCheckBox("indicator_link", "indicator_connect_unlinked", i18nc("@info:tooltip Toggling the check box links this view to another view",
+    m_pLinkedViewCheckBox = createCheckBox("indicator_link", "indicator_link_unlinked", i18nc("@info:tooltip Toggling the check box links this view to another view",
                                                                       "Link this view to another one"),
                                         i18nc("@info:whatsthis", "Checking this box on at least two views sets those views as 'linked'. "
                                         "Then, when you change directories in one view, the other views "
