@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-09 00:55+0000\n"
+"POT-Creation-Date: 2026-11-30 00:59+0000\n"
 "PO-Revision-Date: 2024-04-23 19:24\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -647,8 +647,22 @@ msgstr ""
 "诊断信息是：\n"
 "%2"
 
-#: src/konqframestatusbar.cpp:135
+#: src/konqframestatusbar.cpp:82
 #, kde-format
+msgctxt "@info:tooltip Toggling the check box links this view to another view"
+msgid "Link this view to another one"
+msgstr ""
+
+#: src/konqframestatusbar.cpp:83
+#, fuzzy, kde-format
+#| msgid ""
+#| "Checking this box on at least two views sets those views as 'linked'. "
+#| "Then, when you change directories in one view, the other views linked "
+#| "with it will automatically update to show the current directory. This is "
+#| "especially useful with different types of views, such as a directory tree "
+#| "with an icon view or detailed view, and possibly a terminal emulator "
+#| "window."
+msgctxt "@info:whatsthis"
 msgid ""
 "Checking this box on at least two views sets those views as 'linked'. Then, "
 "when you change directories in one view, the other views linked with it will "
@@ -660,23 +674,42 @@ msgstr ""
 "更改目录时，其他与它链接的视图将自动更新并显示当前目录。这在多个不同类型的视"
 "图中非常有用，例如图标视图、详情视图的目录树，或者终端模拟窗口等。"
 
-#: src/konqframestatusbar.cpp:146
+#: src/konqframestatusbar.cpp:92
+#, fuzzy, kde-format
+#| msgid "Lock to Current Location"
+msgctxt ""
+"@info:tooltip Toggling the check box prevents the view from navigating away "
+"from the current URL"
+msgid "Lock this view to the current location"
+msgstr "锁定到当前位置"
+
+#: src/konqframestatusbar.cpp:93
+#, kde-format
+msgctxt "@info:whatsThis"
+msgid ""
+"Checking this box prevents the view from navigating away from the current "
+"location. Attempting to navigate to another location will cause the new "
+"location to be opened in a linked view or in a new tab if there are no "
+"linked views"
+msgstr ""
+
+#: src/konqframestatusbar.cpp:104
 #, kde-format
 msgctxt "%p is the percent value, % is the percent sign"
 msgid "%p%"
 msgstr "%p%"
 
-#: src/konqframestatusbar.cpp:182
+#: src/konqframestatusbar.cpp:166
 #, kde-format
 msgid "Close View"
 msgstr "关闭视图"
 
-#: src/konqframestatusbar.cpp:260
+#: src/konqframestatusbar.cpp:244
 #, kde-format
 msgid "%1/s"
 msgstr "%1/s"
 
-#: src/konqframestatusbar.cpp:262
+#: src/konqframestatusbar.cpp:246
 #, kde-format
 msgid "Stalled"
 msgstr "暂停"
@@ -1964,7 +1997,7 @@ msgstr "撤销：已关闭窗口(&O)"
 msgid "Und&o"
 msgstr "撤销(&O)"
 
-#: src/konqview.cpp:1322
+#: src/konqview.cpp:1326
 #, kde-format
 msgid ""
 "The page you are trying to view is the result of posted form data. If you "
@@ -1974,13 +2007,13 @@ msgstr ""
 "您试图查看的页面是表单数据提交的结果。如果您重新发送数据，此表单执行的任何操"
 "作(如搜索或在线购买)都将被重复。"
 
-#: src/konqview.cpp:1324
+#: src/konqview.cpp:1328
 #, kde-format
 msgctxt "@title:window"
 msgid "Warning"
 msgstr "警告"
 
-#: src/konqview.cpp:1324
+#: src/konqview.cpp:1328
 #, kde-format
 msgid "Resend"
 msgstr "重新发送"

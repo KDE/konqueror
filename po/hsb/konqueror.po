@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: konqueror\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-09 00:55+0000\n"
+"POT-Creation-Date: 2026-11-30 00:59+0000\n"
 "PO-Revision-Date: 2008-11-18 23:30+0100\n"
 "Last-Translator: Eduard Werner <edi.werner@gmx.de>\n"
 "Language-Team: en_US <kde-i18n-doc@lists.kde.org>\n"
@@ -656,8 +656,15 @@ msgstr ""
 "Zmylkowa powěsć je:\n"
 "%2"
 
-#: src/konqframestatusbar.cpp:135
+#: src/konqframestatusbar.cpp:82
 #, kde-format
+msgctxt "@info:tooltip Toggling the check box links this view to another view"
+msgid "Link this view to another one"
+msgstr ""
+
+#: src/konqframestatusbar.cpp:83
+#, kde-format
+msgctxt "@info:whatsthis"
 msgid ""
 "Checking this box on at least two views sets those views as 'linked'. Then, "
 "when you change directories in one view, the other views linked with it will "
@@ -666,23 +673,42 @@ msgid ""
 "view or detailed view, and possibly a terminal emulator window."
 msgstr ""
 
-#: src/konqframestatusbar.cpp:146
+#: src/konqframestatusbar.cpp:92
+#, fuzzy, kde-format
+#| msgid "Lock to Current Location"
+msgctxt ""
+"@info:tooltip Toggling the check box prevents the view from navigating away "
+"from the current URL"
+msgid "Lock this view to the current location"
+msgstr "Na aktualne městno přiwjazać"
+
+#: src/konqframestatusbar.cpp:93
+#, kde-format
+msgctxt "@info:whatsThis"
+msgid ""
+"Checking this box prevents the view from navigating away from the current "
+"location. Attempting to navigate to another location will cause the new "
+"location to be opened in a linked view or in a new tab if there are no "
+"linked views"
+msgstr ""
+
+#: src/konqframestatusbar.cpp:104
 #, kde-format
 msgctxt "%p is the percent value, % is the percent sign"
 msgid "%p%"
 msgstr ""
 
-#: src/konqframestatusbar.cpp:182
+#: src/konqframestatusbar.cpp:166
 #, kde-format
 msgid "Close View"
 msgstr "Napohlad začinić"
 
-#: src/konqframestatusbar.cpp:260
+#: src/konqframestatusbar.cpp:244
 #, kde-format
 msgid "%1/s"
 msgstr "%1/s"
 
-#: src/konqframestatusbar.cpp:262
+#: src/konqframestatusbar.cpp:246
 #, kde-format
 msgid "Stalled"
 msgstr "Zastajene"
@@ -2013,7 +2039,7 @@ msgstr "W&róćo: Wokno začinić"
 msgid "Und&o"
 msgstr "W&róćo"
 
-#: src/konqview.cpp:1322
+#: src/konqview.cpp:1326
 #, kde-format
 msgid ""
 "The page you are trying to view is the result of posted form data. If you "
@@ -2024,13 +2050,13 @@ msgstr ""
 "tute daty znowa pósćeleće, so kóžda akcija formulara (na př. pytanje abo "
 "online-kup) wospjetuje."
 
-#: src/konqview.cpp:1324
+#: src/konqview.cpp:1328
 #, kde-format
 msgctxt "@title:window"
 msgid "Warning"
 msgstr "Kedźbu"
 
-#: src/konqview.cpp:1324
+#: src/konqview.cpp:1328
 #, kde-format
 msgid "Resend"
 msgstr "Znowa pósłać"

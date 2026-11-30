@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: konqueror\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-09 00:55+0000\n"
+"POT-Creation-Date: 2026-11-30 00:59+0000\n"
 "PO-Revision-Date: 2021-09-17 17:27+0630\n"
 "Last-Translator: \n"
 "Language-Team: Burmese <kde-i18n-doc@kde.org>\n"
@@ -649,8 +649,15 @@ msgid ""
 "%2"
 msgstr ""
 
-#: src/konqframestatusbar.cpp:135
+#: src/konqframestatusbar.cpp:82
 #, kde-format
+msgctxt "@info:tooltip Toggling the check box links this view to another view"
+msgid "Link this view to another one"
+msgstr ""
+
+#: src/konqframestatusbar.cpp:83
+#, kde-format
+msgctxt "@info:whatsthis"
 msgid ""
 "Checking this box on at least two views sets those views as 'linked'. Then, "
 "when you change directories in one view, the other views linked with it will "
@@ -659,23 +666,42 @@ msgid ""
 "view or detailed view, and possibly a terminal emulator window."
 msgstr ""
 
-#: src/konqframestatusbar.cpp:146
+#: src/konqframestatusbar.cpp:92
+#, fuzzy, kde-format
+#| msgid "Lock to Current Location"
+msgctxt ""
+"@info:tooltip Toggling the check box prevents the view from navigating away "
+"from the current URL"
+msgid "Lock this view to the current location"
+msgstr "လက်ရှိတည်နေရာသို့ သော့ခတ်ထားပါ"
+
+#: src/konqframestatusbar.cpp:93
+#, kde-format
+msgctxt "@info:whatsThis"
+msgid ""
+"Checking this box prevents the view from navigating away from the current "
+"location. Attempting to navigate to another location will cause the new "
+"location to be opened in a linked view or in a new tab if there are no "
+"linked views"
+msgstr ""
+
+#: src/konqframestatusbar.cpp:104
 #, kde-format
 msgctxt "%p is the percent value, % is the percent sign"
 msgid "%p%"
 msgstr ""
 
-#: src/konqframestatusbar.cpp:182
+#: src/konqframestatusbar.cpp:166
 #, kde-format
 msgid "Close View"
 msgstr "မြင်ကွင်းပိတ်မည်"
 
-#: src/konqframestatusbar.cpp:260
+#: src/konqframestatusbar.cpp:244
 #, kde-format
 msgid "%1/s"
 msgstr "%1/စက္ကန့်"
 
-#: src/konqframestatusbar.cpp:262
+#: src/konqframestatusbar.cpp:246
 #, kde-format
 msgid "Stalled"
 msgstr ""
@@ -1912,7 +1938,7 @@ msgstr "&oပြန်ဆုတ် - ဝင်းဒိုးပိတ်ခြ�
 msgid "Und&o"
 msgstr "&oပြန်ဆုတ်"
 
-#: src/konqview.cpp:1322
+#: src/konqview.cpp:1326
 #, kde-format
 msgid ""
 "The page you are trying to view is the result of posted form data. If you "
@@ -1920,13 +1946,13 @@ msgid ""
 "purchase) will be repeated. "
 msgstr ""
 
-#: src/konqview.cpp:1324
+#: src/konqview.cpp:1328
 #, kde-format
 msgctxt "@title:window"
 msgid "Warning"
 msgstr "သတိ"
 
-#: src/konqview.cpp:1324
+#: src/konqview.cpp:1328
 #, kde-format
 msgid "Resend"
 msgstr "ပြန်ပို့မည်"

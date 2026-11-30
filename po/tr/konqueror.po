@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: applications-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-09 00:55+0000\n"
+"POT-Creation-Date: 2026-11-30 00:59+0000\n"
 "PO-Revision-Date: 2026-11-23 18:14+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -674,8 +674,22 @@ msgstr ""
 "Hata tanısı:\n"
 "%2"
 
-#: src/konqframestatusbar.cpp:135
+#: src/konqframestatusbar.cpp:82
 #, kde-format
+msgctxt "@info:tooltip Toggling the check box links this view to another view"
+msgid "Link this view to another one"
+msgstr ""
+
+#: src/konqframestatusbar.cpp:83
+#, fuzzy, kde-format
+#| msgid ""
+#| "Checking this box on at least two views sets those views as 'linked'. "
+#| "Then, when you change directories in one view, the other views linked "
+#| "with it will automatically update to show the current directory. This is "
+#| "especially useful with different types of views, such as a directory tree "
+#| "with an icon view or detailed view, and possibly a terminal emulator "
+#| "window."
+msgctxt "@info:whatsthis"
 msgid ""
 "Checking this box on at least two views sets those views as 'linked'. Then, "
 "when you change directories in one view, the other views linked with it will "
@@ -689,23 +703,42 @@ msgstr ""
 "güncellenir. Bu seçenek, özellikle farklı görünüm türleri, örneğin simge "
 "görünümlü bir dizin ağacı veya ayrıntılı görünüm kullanırken yararlı olur."
 
-#: src/konqframestatusbar.cpp:146
+#: src/konqframestatusbar.cpp:92
+#, fuzzy, kde-format
+#| msgid "Lock to Current Location"
+msgctxt ""
+"@info:tooltip Toggling the check box prevents the view from navigating away "
+"from the current URL"
+msgid "Lock this view to the current location"
+msgstr "Geçerli Konuma Kilitlen"
+
+#: src/konqframestatusbar.cpp:93
+#, kde-format
+msgctxt "@info:whatsThis"
+msgid ""
+"Checking this box prevents the view from navigating away from the current "
+"location. Attempting to navigate to another location will cause the new "
+"location to be opened in a linked view or in a new tab if there are no "
+"linked views"
+msgstr ""
+
+#: src/konqframestatusbar.cpp:104
 #, kde-format
 msgctxt "%p is the percent value, % is the percent sign"
 msgid "%p%"
 msgstr "%%p"
 
-#: src/konqframestatusbar.cpp:182
+#: src/konqframestatusbar.cpp:166
 #, kde-format
 msgid "Close View"
 msgstr "Görünümü Kapat"
 
-#: src/konqframestatusbar.cpp:260
+#: src/konqframestatusbar.cpp:244
 #, kde-format
 msgid "%1/s"
 msgstr "%1/sn"
 
-#: src/konqframestatusbar.cpp:262
+#: src/konqframestatusbar.cpp:246
 #, kde-format
 msgid "Stalled"
 msgstr "Durakladı"
@@ -2021,7 +2054,7 @@ msgstr "Ge&ri Al: Kapatılmış Pencere"
 msgid "Und&o"
 msgstr "&Geri Al"
 
-#: src/konqview.cpp:1322
+#: src/konqview.cpp:1326
 #, kde-format
 msgid ""
 "The page you are trying to view is the result of posted form data. If you "
@@ -2032,13 +2065,13 @@ msgstr ""
 "Veriyi yeniden gönderirseniz formun daha önceden gerçekleştirdiği herhangi "
 "bir eylem (örneğin arama veya çevrim içi satın alma) yinelenecektir."
 
-#: src/konqview.cpp:1324
+#: src/konqview.cpp:1328
 #, kde-format
 msgctxt "@title:window"
 msgid "Warning"
 msgstr "Uyarı"
 
-#: src/konqview.cpp:1324
+#: src/konqview.cpp:1328
 #, kde-format
 msgid "Resend"
 msgstr "Yeniden Gönder"

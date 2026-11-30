@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: konqueror\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-09 00:55+0000\n"
+"POT-Creation-Date: 2026-11-30 00:59+0000\n"
 "PO-Revision-Date: 2019-11-05 18:25+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic <translation-team-is@lists.sourceforge.net>\n"
@@ -671,8 +671,22 @@ msgstr ""
 "Villuboðin frá kerfinu eru:\n"
 "%2"
 
-#: src/konqframestatusbar.cpp:135
+#: src/konqframestatusbar.cpp:82
 #, kde-format
+msgctxt "@info:tooltip Toggling the check box links this view to another view"
+msgid "Link this view to another one"
+msgstr ""
+
+#: src/konqframestatusbar.cpp:83
+#, fuzzy, kde-format
+#| msgid ""
+#| "Checking this box on at least two views sets those views as 'linked'. "
+#| "Then, when you change directories in one view, the other views linked "
+#| "with it will automatically update to show the current directory. This is "
+#| "especially useful with different types of views, such as a directory tree "
+#| "with an icon view or detailed view, and possibly a terminal emulator "
+#| "window."
+msgctxt "@info:whatsthis"
 msgid ""
 "Checking this box on at least two views sets those views as 'linked'. Then, "
 "when you change directories in one view, the other views linked with it will "
@@ -686,23 +700,42 @@ msgstr ""
 "erunotaðar mismunandi sýnistillingar, t.d. tré með táknmyndum eða löng sýn "
 "og jafnvel skjáhermir."
 
-#: src/konqframestatusbar.cpp:146
+#: src/konqframestatusbar.cpp:92
+#, fuzzy, kde-format
+#| msgid "Lock to Current Location"
+msgctxt ""
+"@info:tooltip Toggling the check box prevents the view from navigating away "
+"from the current URL"
+msgid "Lock this view to the current location"
+msgstr "Festa við núverandi slóð"
+
+#: src/konqframestatusbar.cpp:93
+#, kde-format
+msgctxt "@info:whatsThis"
+msgid ""
+"Checking this box prevents the view from navigating away from the current "
+"location. Attempting to navigate to another location will cause the new "
+"location to be opened in a linked view or in a new tab if there are no "
+"linked views"
+msgstr ""
+
+#: src/konqframestatusbar.cpp:104
 #, kde-format
 msgctxt "%p is the percent value, % is the percent sign"
 msgid "%p%"
 msgstr ""
 
-#: src/konqframestatusbar.cpp:182
+#: src/konqframestatusbar.cpp:166
 #, kde-format
 msgid "Close View"
 msgstr "Loka sýn"
 
-#: src/konqframestatusbar.cpp:260
+#: src/konqframestatusbar.cpp:244
 #, kde-format
 msgid "%1/s"
 msgstr "%1/s"
 
-#: src/konqframestatusbar.cpp:262
+#: src/konqframestatusbar.cpp:246
 #, kde-format
 msgid "Stalled"
 msgstr "Töf"
@@ -2013,7 +2046,7 @@ msgstr "Hætta við: L&okaður gluggi"
 msgid "Und&o"
 msgstr "&Afturkalla"
 
-#: src/konqview.cpp:1322
+#: src/konqview.cpp:1326
 #, kde-format
 msgid ""
 "The page you are trying to view is the result of posted form data. If you "
@@ -2024,13 +2057,13 @@ msgstr ""
 "innsláttarvalmynd. Ef þú sendir þau gögn aftur þá verður aðgerðin endurtekin "
 "(t.d. leit eða kaup vöru). "
 
-#: src/konqview.cpp:1324
+#: src/konqview.cpp:1328
 #, kde-format
 msgctxt "@title:window"
 msgid "Warning"
 msgstr "Aðvörun"
 
-#: src/konqview.cpp:1324
+#: src/konqview.cpp:1328
 #, kde-format
 msgid "Resend"
 msgstr "Senda aftur"
