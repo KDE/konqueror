@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: konqueror\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 00:59+0000\n"
-"PO-Revision-Date: 2026-10-06 10:51+0200\n"
+"PO-Revision-Date: 2026-11-30 07:37+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -23,7 +23,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -675,17 +675,10 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip Toggling the check box links this view to another view"
 msgid "Link this view to another one"
-msgstr ""
+msgstr "Poveži ta pogled z drugim"
 
 #: src/konqframestatusbar.cpp:83
-#, fuzzy, kde-format
-#| msgid ""
-#| "Checking this box on at least two views sets those views as 'linked'. "
-#| "Then, when you change directories in one view, the other views linked "
-#| "with it will automatically update to show the current directory. This is "
-#| "especially useful with different types of views, such as a directory tree "
-#| "with an icon view or detailed view, and possibly a terminal emulator "
-#| "window."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Checking this box on at least two views sets those views as 'linked'. Then, "
@@ -694,20 +687,20 @@ msgid ""
 "useful with different types of views, such as a directory tree with an icon "
 "view or detailed view, and possibly a terminal emulator window."
 msgstr ""
-"Če to možnost označite na vsaj dveh prikazih, bosta ta dva prikaza "
-"nastavljena kot »povezana«. Potem lahko v enem prikazu spreminjate mape, "
-"drugi pa se samodejno osvežuje in prikazuje trenutno mapo. To je še posebej "
-"uporabno pri različnih vrstah prikazov, kot so ikonski prikaz drevesa map "
-"ali podroben prikaz in morda okno s posnemovalnikom terminala."
+"Če v vsaj dveh pogledih označite to polje, se ta pogleda 'povežeta'. Ko nato "
+"v enem pogledu zamenjate imenik, se bodo z njim povezani pogledi samodejno "
+"posodobili in prikazali trenutni imenik. To je še posebej uporabno pri "
+"različnih vrstah pogledov, na primer pri kombinaciji drevesnega prikaza "
+"imenikov s prikazom ikon ali podrobnim prikazom, morda pa tudi z oknom "
+"emulatorja terminala."
 
 #: src/konqframestatusbar.cpp:92
-#, fuzzy, kde-format
-#| msgid "Lock to Current Location"
+#, kde-format
 msgctxt ""
 "@info:tooltip Toggling the check box prevents the view from navigating away "
 "from the current URL"
 msgid "Lock this view to the current location"
-msgstr "Zakleni na trenutno mesto"
+msgstr "Zakleni ta pogled na trenutno lokacijo"
 
 #: src/konqframestatusbar.cpp:93
 #, kde-format
@@ -718,6 +711,9 @@ msgid ""
 "location to be opened in a linked view or in a new tab if there are no "
 "linked views"
 msgstr ""
+"Če označite to polje, preprečite, da bi pogled zapustil trenutno lokacijo. "
+"Ob poskusu prehoda na drugo lokacijo se bo ta odprla v povezanem pogledu "
+"oziroma v novem zavihku, če ni povezanih pogledov."
 
 #: src/konqframestatusbar.cpp:104
 #, kde-format

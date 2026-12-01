@@ -22,14 +22,14 @@ msgstr ""
 "Project-Id-Version: konqueror\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 00:59+0000\n"
-"PO-Revision-Date: 2026-10-06 11:05+0200\n"
+"PO-Revision-Date: 2026-11-30 18:18+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -681,17 +681,10 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip Toggling the check box links this view to another view"
 msgid "Link this view to another one"
-msgstr ""
+msgstr "Koppel deze weergave aan een andere weergave"
 
 #: src/konqframestatusbar.cpp:83
-#, fuzzy, kde-format
-#| msgid ""
-#| "Checking this box on at least two views sets those views as 'linked'. "
-#| "Then, when you change directories in one view, the other views linked "
-#| "with it will automatically update to show the current directory. This is "
-#| "especially useful with different types of views, such as a directory tree "
-#| "with an icon view or detailed view, and possibly a terminal emulator "
-#| "window."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Checking this box on at least two views sets those views as 'linked'. Then, "
@@ -708,13 +701,12 @@ msgstr ""
 "gedetailleerde weergave."
 
 #: src/konqframestatusbar.cpp:92
-#, fuzzy, kde-format
-#| msgid "Lock to Current Location"
+#, kde-format
 msgctxt ""
 "@info:tooltip Toggling the check box prevents the view from navigating away "
 "from the current URL"
 msgid "Lock this view to the current location"
-msgstr "Op huidige locatie vergrendelen"
+msgstr "Vergrendel deze weergave aan de huidige locatie"
 
 #: src/konqframestatusbar.cpp:93
 #, kde-format
@@ -725,6 +717,10 @@ msgid ""
 "location to be opened in a linked view or in a new tab if there are no "
 "linked views"
 msgstr ""
+"Activeren van dit selectievakje voorkomt dat de weergave naar een andere "
+"locatie navigeert. Als wordt geprobeerd naar een andere locatie te "
+"navigeren, wordt deze nieuwe locatie geopend in een gekoppelde weergave of, "
+"bij gebrek aan gekoppelde weergaven, in een nieuw tabblad."
 
 #: src/konqframestatusbar.cpp:104
 #, kde-format

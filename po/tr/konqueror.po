@@ -19,7 +19,7 @@ msgstr ""
 "Project-Id-Version: applications-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 00:59+0000\n"
-"PO-Revision-Date: 2026-11-23 18:14+0300\n"
+"PO-Revision-Date: 2026-11-30 21:25+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -678,17 +678,10 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip Toggling the check box links this view to another view"
 msgid "Link this view to another one"
-msgstr ""
+msgstr "Bu görünümü bir başkasına bağlantıla"
 
 #: src/konqframestatusbar.cpp:83
-#, fuzzy, kde-format
-#| msgid ""
-#| "Checking this box on at least two views sets those views as 'linked'. "
-#| "Then, when you change directories in one view, the other views linked "
-#| "with it will automatically update to show the current directory. This is "
-#| "especially useful with different types of views, such as a directory tree "
-#| "with an icon view or detailed view, and possibly a terminal emulator "
-#| "window."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Checking this box on at least two views sets those views as 'linked'. Then, "
@@ -704,13 +697,12 @@ msgstr ""
 "görünümlü bir dizin ağacı veya ayrıntılı görünüm kullanırken yararlı olur."
 
 #: src/konqframestatusbar.cpp:92
-#, fuzzy, kde-format
-#| msgid "Lock to Current Location"
+#, kde-format
 msgctxt ""
 "@info:tooltip Toggling the check box prevents the view from navigating away "
 "from the current URL"
 msgid "Lock this view to the current location"
-msgstr "Geçerli Konuma Kilitlen"
+msgstr "Bu görünümü geçerli konuma kilitle"
 
 #: src/konqframestatusbar.cpp:93
 #, kde-format
@@ -721,6 +713,10 @@ msgid ""
 "location to be opened in a linked view or in a new tab if there are no "
 "linked views"
 msgstr ""
+"Bu kutunun işaretlenmesi, görünümün var olan konumundan başka bir yere "
+"yönlenmesini engeller. Başka bir konuma gitmeye çalışıldığında, yeni konum "
+"bağlantılı bir görünümde açılır; eğer bağlantılı bir görünüm yoksa, yeni bir "
+"sekmede açılır."
 
 #: src/konqframestatusbar.cpp:104
 #, kde-format

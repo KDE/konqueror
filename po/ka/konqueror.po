@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: konqueror\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 00:59+0000\n"
-"PO-Revision-Date: 2026-10-06 05:00+0200\n"
+"PO-Revision-Date: 2026-11-30 07:27+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -663,17 +663,10 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip Toggling the check box links this view to another view"
 msgid "Link this view to another one"
-msgstr ""
+msgstr "ამ ხედის დაკავშირება სხვა ხედთან"
 
 #: src/konqframestatusbar.cpp:83
-#, fuzzy, kde-format
-#| msgid ""
-#| "Checking this box on at least two views sets those views as 'linked'. "
-#| "Then, when you change directories in one view, the other views linked "
-#| "with it will automatically update to show the current directory. This is "
-#| "especially useful with different types of views, such as a directory tree "
-#| "with an icon view or detailed view, and possibly a terminal emulator "
-#| "window."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Checking this box on at least two views sets those views as 'linked'. Then, "
@@ -682,20 +675,19 @@ msgid ""
 "useful with different types of views, such as a directory tree with an icon "
 "view or detailed view, and possibly a terminal emulator window."
 msgstr ""
-"ამის ჩართვა სულ ცოტა 2 ხედზე ამ ხედებს, როგორც 'მიბმულს' დააყენებს. შემდეგ, "
-"თუ საქაღალდეს ერთ ხედში შეცვლით, მეორე, მიბმული ხედი ავტომატურად განახლდება, "
-"რათა მიმდინარე საქაღალდე აჩვენოს. ეს გამოსადეგია სხვადასხვა ტიპის "
-"ხედებისთვის, მაგალითად საქარალდის ხედისთვის ხატულის ან დეტალურ ხედში და, "
-"მაგალითად, ტერმინალის ემულატორის ფანჯარა."
+"ამის ჩართვა, სულ ცოტა, 2 ხედზე ამ ხედებს, როგორც 'მიბმულს' დააყენებს. "
+"შემდეგ, თუ საქაღალდეს ერთ ხედში შეცვლით, მეორე, მიბმული ხედი ავტომატურად "
+"განახლდება, რათა მიმდინარე საქაღალდე აჩვენოს. ეს გამოსადეგია სხვადასხვა "
+"ტიპის ხედებისთვის, მაგალითად საქარალდის ხედისთვის ხატულის ან დეტალურ ხედში "
+"და, მაგალითად, ტერმინალის ემულატორის ფანჯარა."
 
 #: src/konqframestatusbar.cpp:92
-#, fuzzy, kde-format
-#| msgid "Lock to Current Location"
+#, kde-format
 msgctxt ""
 "@info:tooltip Toggling the check box prevents the view from navigating away "
 "from the current URL"
 msgid "Lock this view to the current location"
-msgstr "მიმდინარე ადგილას დამაგრება"
+msgstr "ამ ხედის ჩაკეტვა მიმდინარე მდებარეობაზე"
 
 #: src/konqframestatusbar.cpp:93
 #, kde-format
@@ -706,6 +698,9 @@ msgid ""
 "location to be opened in a linked view or in a new tab if there are no "
 "linked views"
 msgstr ""
+"ამ თოლიას დასმა ხელს უშლის ხედს, გადავიდეს მიმდინარე მდებარეობიდან. "
+"მცდელობა, გადახვიდეთ სხვა მდებარეობაზე, გამოიწვევს ახალი მდებარეობის მიბმულ "
+"ხედში, ან, თუ მიბმული ხედი არ არსებობს, ახალ ჩანართში გახსნას."
 
 #: src/konqframestatusbar.cpp:104
 #, kde-format

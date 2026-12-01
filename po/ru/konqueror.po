@@ -19,8 +19,8 @@ msgstr ""
 "Project-Id-Version: konqueror\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 00:59+0000\n"
-"PO-Revision-Date: 2026-10-06 08:28+0200\n"
-"Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
+"PO-Revision-Date: 2026-11-30 07:49+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -687,17 +687,10 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip Toggling the check box links this view to another view"
 msgid "Link this view to another one"
-msgstr ""
+msgstr "Связать эту панель с другой"
 
 #: src/konqframestatusbar.cpp:83
-#, fuzzy, kde-format
-#| msgid ""
-#| "Checking this box on at least two views sets those views as 'linked'. "
-#| "Then, when you change directories in one view, the other views linked "
-#| "with it will automatically update to show the current directory. This is "
-#| "especially useful with different types of views, such as a directory tree "
-#| "with an icon view or detailed view, and possibly a terminal emulator "
-#| "window."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Checking this box on at least two views sets those views as 'linked'. Then, "
@@ -706,20 +699,19 @@ msgid ""
 "useful with different types of views, such as a directory tree with an icon "
 "view or detailed view, and possibly a terminal emulator window."
 msgstr ""
-"Активизация этого режима синхронизирует как минимум две панели. Так, если "
-"изменится папка одной панели, другие панели, синхронизированные с ней, "
-"автоматически обновятся и покажут эту папку. Весьма удобно при совместном "
-"использовании различных типов панелей, таких как дерево папок с панелью "
-"значков или списком файлов, и, возможно, окном эмулятора терминала."
+"Установка этого флажка хотя бы на двух панелях связывает их. Если затем "
+"сменить папку на одной панели, другие связанные с ней панели автоматически "
+"обновятся и покажут эту папку. Это особенно удобно при совместном "
+"использовании панелей разных типов, таких как дерево папок с панелью значков "
+"или подробным списком и, возможно, окном эмулятора терминала."
 
 #: src/konqframestatusbar.cpp:92
-#, fuzzy, kde-format
-#| msgid "Lock to Current Location"
+#, kde-format
 msgctxt ""
 "@info:tooltip Toggling the check box prevents the view from navigating away "
 "from the current URL"
 msgid "Lock this view to the current location"
-msgstr "Заблокировать в текущем месте"
+msgstr "Заблокировать эту панель в текущем месте"
 
 #: src/konqframestatusbar.cpp:93
 #, kde-format
@@ -730,6 +722,9 @@ msgid ""
 "location to be opened in a linked view or in a new tab if there are no "
 "linked views"
 msgstr ""
+"Установка этого флажка запрещает панели переход из текущего расположения. "
+"При попытке перейти в другое расположение оно откроется на связанной панели, "
+"а если связанных панелей нет — в новой вкладке."
 
 #: src/konqframestatusbar.cpp:104
 #, kde-format
