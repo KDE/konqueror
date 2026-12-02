@@ -651,17 +651,10 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip Toggling the check box links this view to another view"
 msgid "Link this view to another one"
-msgstr ""
+msgstr "链接到另一个视图"
 
 #: src/konqframestatusbar.cpp:83
-#, fuzzy, kde-format
-#| msgid ""
-#| "Checking this box on at least two views sets those views as 'linked'. "
-#| "Then, when you change directories in one view, the other views linked "
-#| "with it will automatically update to show the current directory. This is "
-#| "especially useful with different types of views, such as a directory tree "
-#| "with an icon view or detailed view, and possibly a terminal emulator "
-#| "window."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Checking this box on at least two views sets those views as 'linked'. Then, "
@@ -675,13 +668,12 @@ msgstr ""
 "图中非常有用，例如图标视图、详情视图的目录树，或者终端模拟窗口等。"
 
 #: src/konqframestatusbar.cpp:92
-#, fuzzy, kde-format
-#| msgid "Lock to Current Location"
+#, kde-format
 msgctxt ""
 "@info:tooltip Toggling the check box prevents the view from navigating away "
 "from the current URL"
 msgid "Lock this view to the current location"
-msgstr "锁定到当前位置"
+msgstr "锁定此视图到当前位置"
 
 #: src/konqframestatusbar.cpp:93
 #, kde-format
@@ -692,6 +684,8 @@ msgid ""
 "location to be opened in a linked view or in a new tab if there are no "
 "linked views"
 msgstr ""
+"选中此复选框可防止视图离开当前位置。尝试导航到其他位置时，新位置将在链接视图"
+"中打开；如果不存在链接视图，则在新标签页中打开。"
 
 #: src/konqframestatusbar.cpp:104
 #, kde-format
