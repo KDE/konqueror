@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: konqueror\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 00:59+0000\n"
-"PO-Revision-Date: 2026-10-31 18:58+0400\n"
+"PO-Revision-Date: 2026-12-03 10:00+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -671,17 +671,10 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip Toggling the check box links this view to another view"
 msgid "Link this view to another one"
-msgstr ""
+msgstr "اربط هذا العرض بعرض أخر"
 
 #: src/konqframestatusbar.cpp:83
-#, fuzzy, kde-format
-#| msgid ""
-#| "Checking this box on at least two views sets those views as 'linked'. "
-#| "Then, when you change directories in one view, the other views linked "
-#| "with it will automatically update to show the current directory. This is "
-#| "especially useful with different types of views, such as a directory tree "
-#| "with an icon view or detailed view, and possibly a terminal emulator "
-#| "window."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Checking this box on at least two views sets those views as 'linked'. Then, "
@@ -690,19 +683,18 @@ msgid ""
 "useful with different types of views, such as a directory tree with an icon "
 "view or detailed view, and possibly a terminal emulator window."
 msgstr ""
-"تعليم هذا المربع على عرضين على الأقل يعيّنهما كَـ'موصولين'. وهكذا، عندما تغيّر "
+"تعليم هذا المربع على عرضين على الأقل يعيّنهما كَـ'مربوطين'. وهكذا، عندما تغيّر "
 "الأدلة في عرض واحد، ستُحدَّث العروض المربوطة الأخرى آليًّا لإظهار الدليل الحالي. "
 "هذا مفيد خصوصًا مع أنواع العرض المختلفة، كشجرة أدلة مع عرض أيقونيّ أو مفصّل، "
 "وربما نافذة محاكي طرفية."
 
 #: src/konqframestatusbar.cpp:92
-#, fuzzy, kde-format
-#| msgid "Lock to Current Location"
+#, kde-format
 msgctxt ""
 "@info:tooltip Toggling the check box prevents the view from navigating away "
 "from the current URL"
 msgid "Lock this view to the current location"
-msgstr "اقفل في الموقع الحالي"
+msgstr "اقفل هذا العرض للموقع الحالي"
 
 #: src/konqframestatusbar.cpp:93
 #, kde-format
@@ -713,6 +705,9 @@ msgid ""
 "location to be opened in a linked view or in a new tab if there are no "
 "linked views"
 msgstr ""
+"يؤدي تحديد هذا المربع إلى منع النافذة من الانتقال بعيدًا عن الموقع الحالي. "
+"وستؤدي محاولة الانتقال إلى موقع آخر إلى فتح الموقع الجديد في نافذة مرتبطة أو "
+"في لسان جديد في حالة عدم وجود نوافذ مرتبطة"
 
 #: src/konqframestatusbar.cpp:104
 #, kde-format
@@ -1472,8 +1467,8 @@ msgid ""
 "Sets the view as 'linked'. A linked view follows folder changes made in "
 "other linked views."
 msgstr ""
-"يعيّن العرض كَـ'موصول'. العرض الموصول يتبع تغييرات المجلد المُجراة على العروض "
-"الموصولة الأخرى."
+"يعيّن العرض كَـ'مربوط'. العرض المربوط يتبع تغييرات المجلد المُجراة في "
+"العروضالمربوطة الأخرى."
 
 #: src/konqmainwindow.cpp:3744
 #, kde-format
