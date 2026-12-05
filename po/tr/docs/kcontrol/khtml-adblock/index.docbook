@@ -59,10 +59,10 @@
 >Bu sekmenin ana kısmı, süzme eylemlerine karar vermek için görsel ve çerçeve adlarıyla karşılaştırılacak URL’lerin bir listesidir. Joker karakterler, dosya adı stilli düzenli ifadeler olarak verilebilir.</para>
 
 <para
->Her süzme, dosya stili joker karakter dizisi olarak (örneğin, http://www.site.com/ads/*)veya süzgeci eğik çizgilerle çevreleyerek tam bir düzenli ifade (örneğin, //(ads|dclk)\./) olarak ifade edilebilir.</para>
+>Her süzme, dosya stili joker dizgesi olarak (örneğin, http://www.site.com/ads/*)veya süzgeci eğik çizgilerle çevreleyerek tam bir düzenli ifade (örneğin, //(ads|dclk)\./) olarak ifade edilebilir.</para>
 
 <para
->Herhangi bir süzgeç dizisinin önüne <literal
+>Herhangi bir süzgeç dizgesinin önüne <literal
 >@@</literal
 > eklenerek eşleşen herhangi bir &URL;’nin beyaz listeye alınması (izin verilmesi) sağlanabilir; bu, herhangi bir kara liste (engelleme) süzgecine göre önceliklidir.</para>
 
@@ -78,7 +78,7 @@
 >) öneki olan satırlar ve başlık satırı yorum olarak ele alınır ve bir süzgeç kümesini açıklamak veya etiketlemek için kullanılabilir.</para>
 
 <para
->Düzenleme kutusunda değiştirmek veya bu ögeyi kaldırmak için listeden bir girdiyi vurgulayın. Buraya yeni bir süzgeç dizisi girin ve <guibutton
+>Düzenleme kutusunda değiştirmek veya bu ögeyi kaldırmak için listeden bir girdiyi vurgulayın. Buraya yeni bir süzgeç dizgesi girin ve <guibutton
 > Ekle</guibutton
 > düğmesini kullanarak listeye ekleyin.</para>
 </listitem>

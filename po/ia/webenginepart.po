@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:13+0000\n"
-"PO-Revision-Date: 2026-10-30 16:29+0100\n"
+"PO-Revision-Date: 2026-12-04 16:21+0100\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
 "Language: ia\n"
@@ -32,19 +32,19 @@ msgstr "g.sora@tiscali.it"
 #, kde-format
 msgctxt "Permission to access the microphone"
 msgid "Microphone access"
-msgstr ""
+msgstr "Accesso de Microphono"
 
 #: kcms/permissions/permissions.cpp:118
 #, kde-format
 msgctxt "Permission to access the webcam"
 msgid "Webcam access"
-msgstr ""
+msgstr "Accesso de webcam"
 
 #: kcms/permissions/permissions.cpp:120
 #, kde-format
 msgctxt "Permission to access the microphone and the webcam"
 msgid "Microphone and webcam access"
-msgstr ""
+msgstr "Accesso de Microphono e Webcam"
 
 #: kcms/permissions/permissions.cpp:122
 #, kde-format
@@ -109,14 +109,10 @@ msgid ""
 msgstr ""
 
 #: kcms/permissions/permissions.cpp:151
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><b>%1</b> would like to access information about your current "
-#| "physical location"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Permission to access screen contents"
-msgstr ""
-"<html><b>%1</b> volerea ecceder  a information re tu location physic currente"
+msgstr "Permission pro acceder a contentos de schermo"
 
 #: kcms/permissions/permissions.cpp:153
 #, kde-format
@@ -149,14 +145,10 @@ msgid "Permission to read and modify the contents of the clipboard"
 msgstr ""
 
 #: kcms/permissions/permissions.cpp:163
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><b>%1</b> would like to access information about your current "
-#| "physical location"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Permission to access the fonts installed on your machine"
-msgstr ""
-"<html><b>%1</b> volerea ecceder  a information re tu location physic currente"
+msgstr "Permission pro acceder al fonts installate sur tu machina"
 
 #: kcms/permissions/permissions.cpp:175
 #, kde-format
@@ -236,11 +228,9 @@ msgstr "Forma"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: kcms/permissions/permissions.ui:20
-#, fuzzy, kde-format
-#| msgctxt "@action:grant permission"
-#| msgid "&Grant permission"
+#, kde-format
 msgid "Persistent permission policy"
-msgstr "&Accorda permission"
+msgstr "Politica de permission persistente"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, defaultPermissionPolicy)
 #: kcms/permissions/permissions.ui:33
@@ -1069,26 +1059,20 @@ msgstr ""
 "<html><b>%1</b> volerea ecceder  a information re tu location physic currente"
 
 #: src/ui/featurepermissionbar.cpp:67
-#, fuzzy, kde-format
-#| msgid "<html><b>%1</b> would like to record your screen"
+#, kde-format
 msgid "<html><b>%1</b> would like to access your clipboard"
-msgstr "<html><b>%1</b> volerea  registrar tu schermo"
+msgstr "<html><b>%1</b> volerea acceder a tu area de transferentia"
 
 #: src/ui/featurepermissionbar.cpp:69
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><b>%1</b> would like to access information about your current "
-#| "physical location"
+#, kde-format
 msgid ""
 "<html><b>%1</b> would like to access the fonts installed on your machine"
-msgstr ""
-"<html><b>%1</b> volerea ecceder  a information re tu location physic currente"
+msgstr "<html><b>%1</b> volerea acceder al fonts installate sur tu machina"
 
 #: src/ui/featurepermissionbar.cpp:71
-#, fuzzy, kde-format
-#| msgid "<html><b>%1</b> would like to send you notifications"
+#, kde-format
 msgid "<html><b>%1</b> would like to do something we don't know about"
-msgstr "<html><b>%1</b> volerea inviar te notificationes"
+msgstr "<html><b>%1 volerea facer alcun cosa que nos non cognosce"
 
 #: src/ui/passwordbar.cpp:28
 #, kde-format
