@@ -3,19 +3,19 @@
 # Copyright (C) 2003, 2004, 2005 Free Software Foundation, Inc.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmperformance\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2005-10-11 22:10+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.10.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: kcmperformance.cpp:32
@@ -37,6 +37,11 @@ msgid ""
 "be able to work while it is loading, so you may not even notice that it is "
 "taking longer).</p>"
 msgstr ""
+"<p>Agar yoqilsa, oddiy Plasma işga tuşişidan söng Konqueror nusxasi oldindan "
+"yuklanadi.</p><p>Bu birinçi Konqueror oynasining tezroq oçilişiga olib "
+"keladi, lekin Plasma işga tuşişi biroz sekinlaşişi mumkin (ammo u "
+"yuklanayotganda siz işlaşingiz mumkin, şu sababli bu vaqtni sezmasligingiz "
+"ham mumkin).</p>"
 
 #: konqueror.cpp:30
 #, kde-format
@@ -47,24 +52,28 @@ msgid ""
 "In some cases, it is actually possible that this will reduce perceived "
 "performance.</p>"
 msgstr ""
+"<p>Agar yoqilsa, Konqueror doimo bitta oldindan yuklangan nusxani tayyor "
+"holda saqlaşga harakat qiladi; mavjud bölmaganda orqa fonda yangisini "
+"oldindan yuklaydi, şunda oynalar doimo tez oçiladi.</p><p><b>Ogohlantiriş:</"
+"b> Baʼzi hollarda bu seziladigan unumdorlikni pasaytirişi mumkin.</p>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox1)
 #: konqueror_ui.ui:17
 #, kde-format
 msgid "Preloading"
-msgstr "Oldindan yuklash"
+msgstr "Oldindan yuklaş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cb_preload_on_startup)
 #: konqueror_ui.ui:23
 #, kde-format
 msgid "Preload an instance after desktop startup"
-msgstr ""
+msgstr "Iş stoli işga tuşgandan keyin nusxani oldindan yuklaş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cb_always_have_preloaded)
 #: konqueror_ui.ui:30
 #, kde-format
 msgid "Always try to have one preloaded instance"
-msgstr ""
+msgstr "Doimo bitta oldindan yuklangan nusxani tayyor tutiş"
 
 #: system.cpp:22
 #, kde-format
@@ -83,18 +92,27 @@ msgid ""
 "recommended to turn this option temporarily off while (un)installing "
 "applications.</p>"
 msgstr ""
+"<p>Işga tuşiş vaqtida KDE tizim sozlamalarini (MIME turlari, örnatilgan "
+"ilovalar va h.k.) tekşirişi kerak va agar sozlamalar oxirgi martadan beri "
+"özgargan bölsa, tizim sozlamalari keşini (KSyCoCa) yangilaşi lozim.</"
+"p><p>Uşbu parametr tekşiruvni keçiktiradi, bu KDE işga tuşişini "
+"tezlaştiradi. Biroq, kamdan-kam hollarda tizim sozlamalari özgargan bölsa, "
+"bu parametr turli muammolarga (K menyusida ilovalar körinmasligi va h.k.) "
+"olib kelişi mumkin.</p><p>Tizim sozlamalari köpinça ilovalarni örnatiş yoki "
+"olib taşlaşda özgaradi. Şu sababli ilovalarni örnatiş/öçiriş vaqtida uşbu "
+"parametrni vaqtinça öçirib qöyiş tavsiya etiladi.</p>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gb_)
 #: system_ui.ui:8
 #, kde-format
 msgid "System Configuration"
-msgstr "Tizimning moslamasi"
+msgstr "Tizim sozlamalari"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cb_disable_kbuildsycoca)
 #: system_ui.ui:14
 #, kde-format
 msgid "Disable &system configuration startup check"
-msgstr ""
+msgstr "Işga tuşişda &tizim sozlamalari tekşiruvini öçiriş"
 
 #. i18n: ectx: property (text), widget (QLabel, label_kbuildsycoca)
 #: system_ui.ui:21
@@ -103,22 +121,5 @@ msgid ""
 "This option may in rare cases lead to various problems. Consult the What's "
 "This (Shift+F1) help for details."
 msgstr ""
-
-#~ msgid ""
-#~ "<h1>KDE Performance</h1> You can configure settings that improve KDE "
-#~ "performance here."
-#~ msgstr ""
-#~ "<h1>KDE unumdorligi</h1> Bu yerda, KDE unumdorligini oshirishi mumkin "
-#~ "boʻlgan moslamalarni moslash mumkin."
-
-#~ msgid "Minimize Memory Usage"
-#~ msgstr "Xotiradan foydalanishni kamaytirish"
-
-#~ msgid "&Never"
-#~ msgstr "&Hech qachon"
-
-#~ msgid "For &file browsing only (recommended)"
-#~ msgstr "&Faqat fayl brauzeri uchun (tavsiya qilinadi)"
-
-#~ msgid "Alwa&ys (use with care)"
-#~ msgstr "Ha&misha (ehtiyot bilan ishlating)"
+"Uşbu parametr kamdan-kam hollarda turli muammolarga olib kelişi mumkin. "
+"Tafsilotlar uçun Bu nima? (Shift+F1) yordamiga qarang."

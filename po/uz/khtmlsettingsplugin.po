@@ -2,37 +2,37 @@
 #
 # Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: khtmlsettingsplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-12 00:44+0000\n"
-"PO-Revision-Date: 2006-04-02 12:24+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.1\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. i18n: ectx: Menu (tools)
 #: khtmlsettingsplugin.rc:4
 #, kde-format
 msgid "&Tools"
-msgstr ""
+msgstr "&Asboblar"
 
 #. i18n: ectx: ToolBar (extraToolBar)
 #: khtmlsettingsplugin.rc:8
 #, kde-format
 msgid "Extra Toolbar"
-msgstr "Qoʻshimcha asboblar paneli"
+msgstr "Qöşimça asboblar paneli"
 
 #: settingsplugin.cpp:44
 #, kde-format
 msgid "HTML Settings"
-msgstr "HTML moslamalari"
+msgstr "HTML sozlamalari"
 
 #: settingsplugin.cpp:49
 #, kde-format
@@ -57,64 +57,34 @@ msgstr "&Plaginlar"
 #: settingsplugin.cpp:69
 #, kde-format
 msgid "Autoload &Images"
-msgstr "Rasmlarni &avto-yuklash"
+msgstr "&Rasmlarni avtomatik yuklaş"
 
 #: settingsplugin.cpp:76
 #, kde-format
 msgid "Enable Pro&xy"
-msgstr "&Proksidan foydalanish"
+msgstr "Pro&ksini yoqiş"
 
 #: settingsplugin.cpp:81
 #, kde-format
 msgid "Enable Cac&he"
-msgstr "Keshdan &foydalanish"
+msgstr "Ke&şni yoqiş"
 
 #: settingsplugin.cpp:86
 #, kde-format
 msgid "Cache Po&licy"
-msgstr "Kesh qo&idasi"
+msgstr "Keş si&yosati"
 
 #: settingsplugin.cpp:88
 #, kde-format
 msgid "&Keep Cache in Sync"
-msgstr "Keshni doim &yangilab turish"
+msgstr "Keşni &sinxron saqlaş"
 
 #: settingsplugin.cpp:89
 #, kde-format
 msgid "&Use Cache if Possible"
-msgstr "Imkoni boʻlsa keshdan &foydalanish"
+msgstr "Iloji bölsa keşdan &foydalaniş"
 
 #: settingsplugin.cpp:90
 #, kde-format
 msgid "&Offline Browsing Mode"
-msgstr "&Oflayn ishlash usuli"
-
-#, fuzzy
-#~| msgid ""
-#~| "I can't enable cookies, because the cookie daemon could not be started."
-#~ msgid ""
-#~ "The cookie setting could not be changed, because the cookie daemon could "
-#~ "not be contacted."
-#~ msgstr ""
-#~ "Kukilarni qoʻllab boʻlmaydi, chunki kuki demonini ishga tushirib "
-#~ "boʻlmaydi."
-
-#, fuzzy
-#~| msgid "Cookies Disabled"
-#~ msgctxt "@title:window"
-#~ msgid "Cookie Settings Unavailable"
-#~ msgstr "Kukilar qoʻllanilmaydi"
-
-#~ msgctxt "NAME OF TRANSLATORS"
-#~ msgid "Your names"
-#~ msgstr "Nurali Abdurahmonov"
-
-#~ msgctxt "EMAIL OF TRANSLATORS"
-#~ msgid "Your emails"
-#~ msgstr "mavnur@gmail.com"
-
-#~ msgid "Disable Pro&xy"
-#~ msgstr "Pro&ksisiz"
-
-#~ msgid "Disable Cac&he"
-#~ msgstr "Ke&shsiz"
+msgstr "&Oflayn köriş rejimi"

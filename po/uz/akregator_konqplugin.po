@@ -2,75 +2,70 @@
 #
 # Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
-"Project-Id-Version: akregator_konqplugin\n"
+"Project-Id-Version: konqueror\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2006-04-02 10:17+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2025-11-17 11:51+0000\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: none\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.1\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: akregatorplugin.cpp:46
-#, fuzzy, kde-format
-#| msgid "Add Feed to Akregator"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Add Feed to Akregator"
-msgstr "Akregator'ga yangiliklar tasmasini qoʻshish"
+msgstr "Tasmani Akregator ga qöşiş"
 
 #: konqfeedicon.cpp:130
-#, fuzzy, kde-format
-#| msgid "Add Feed to Akregator"
+#, kde-format
 msgid "Add feed to Akregator"
-msgstr "Akregator'ga yangiliklar tasmasini qoʻshish"
+msgstr "Tasmani Akregator ga qöşiş"
 
 #: konqfeedicon.cpp:131
 #, kde-format
 msgid "Copy feed URL to clipboard"
-msgstr ""
+msgstr "Tasma URL manzilini vaqtinçalik xotiraga nusxalaş"
 
 #: konqfeedicon.cpp:132
 #, kde-format
 msgid "Open feed URL"
-msgstr ""
+msgstr "Tasma URL manzilini oçiş"
 
 #: konqfeedicon.cpp:143
 #, kde-format
 msgctxt "@title:menu title for the feeds menu"
 msgid "Feeds"
-msgstr ""
+msgstr "Tasmalar"
 
 #: konqfeedicon.cpp:149
 #, kde-format
 msgid "Add All Found Feeds to Akregator"
-msgstr "Topilgan hamma yangiliklar tasmalarini Akregator'ga qoʻshish"
+msgstr "Topilgan barça tasmalarni Akregator ga qöşiş"
 
 #: konqfeedicon.cpp:222
-#, fuzzy, kde-format
+#, kde-format
 msgid "Subscribe to site updates (using news feed)"
-msgstr "Ushbu sahifani oʻzgarishlarga kuzatish (yangiliklar tasmasi yordamida)"
+msgstr "Sayt yangilanişlariga obuna böliş (yangiliklar tasmasi orqali)"
 
 #: pluginutil.cpp:35 pluginutil.cpp:45
 #, kde-format
 msgid "Imported Feeds"
-msgstr "Import qilingan yangiliklar tasmalari"
+msgstr "Import qilingan tasmalar"
 
 #: pluginutil.cpp:37
 #, kde-format
 msgid "Unable to contact Akregator via D-Bus"
-msgstr ""
+msgstr "D-Bus orqali Akregator bilan boğlanib bölmadi"
 
 #: pluginutil.cpp:38
 #, kde-format
 msgctxt "@title:window"
 msgid "D-Bus call failed"
-msgstr ""
-
-#~ msgid "Add Feeds to Akregator"
-#~ msgstr "Akregator'ga yangiliklar tasmalarini qoʻshish"
+msgstr "D-Bus çaqiruvi muvaffaqiyatsiz tugadi"

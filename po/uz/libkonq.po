@@ -2,392 +2,95 @@
 # Copyright (C) 2003, 2004, 2005, 2006 Free Software Foundation, Inc.
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: libkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-12 00:44+0000\n"
-"PO-Revision-Date: 2006-04-07 18:03+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.1\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: src/htmlsettingsinterface.cpp:19
 msgid "Accept"
-msgstr ""
+msgstr "Qabul qiliş"
 
 #: src/htmlsettingsinterface.cpp:21
 msgid "Reject"
-msgstr ""
+msgstr "Rad etiş"
 
 #: src/konq_popupmenu.cpp:222
 #, kde-format
 msgid "&Open"
-msgstr "&Ochish"
+msgstr "&Oçiş"
 
 #: src/konq_popupmenu.cpp:245
 #, kde-format
 msgid "Create &Folder..."
-msgstr "Jildni &yaratish"
+msgstr "&Jild yaratiş..."
 
 #: src/konq_popupmenu.cpp:256
 #, kde-format
 msgid "&Restore"
-msgstr "Q&ayta tiklash"
+msgstr "&Tiklaş"
 
 #: src/konq_popupmenu.cpp:268
 #, kde-format
 msgid "Show Original Directory"
-msgstr ""
+msgstr "Asl jildni körsatiş"
 
 #: src/konq_popupmenu.cpp:268
 #, kde-format
 msgid "Show Original File"
-msgstr ""
+msgstr "Asl faylni körsatiş"
 
 #: src/konq_popupmenu.cpp:303
 #, kde-format
 msgid "&Empty Trash Bin"
-msgstr "Chiqindilar qutisini &boʻshatish"
+msgstr "Çiqindi qutisini &böşatiş"
 
 #: src/konq_popupmenu.cpp:315
-#, fuzzy, kde-format
-#| msgid "&Empty Trash Bin"
+#, kde-format
 msgid "&Configure Trash Bin"
-msgstr "Chiqindilar qutisini &boʻshatish"
+msgstr "Çiqindi qutisini &sozlaş"
 
 #: src/konq_popupmenu.cpp:339
 #, kde-format
 msgid "&Bookmark This Page"
-msgstr "Bu sahifani &xatchoʻplarga qoʻshish"
+msgstr "Uşbu sahifani &xatçöpga qöşiş"
 
 #: src/konq_popupmenu.cpp:341
 #, kde-format
 msgid "&Bookmark This Location"
-msgstr "Bu manzilni &xatchoʻplarga qoʻshish"
+msgstr "Uşbu joyni &xatçöpga qöşiş"
 
 #: src/konq_popupmenu.cpp:344
 #, kde-format
 msgid "&Bookmark This Folder"
-msgstr "Bu jildni &xatchoʻplarga qoʻshish"
+msgstr "Uşbu jildni &xatçöpga qöşiş"
 
 #: src/konq_popupmenu.cpp:346
 #, kde-format
 msgid "&Bookmark This Link"
-msgstr "Bu bogʻni &xatchoʻplarga qoʻshish"
+msgstr "Uşbu havolani &xatçöpga qöşiş"
 
 #: src/konq_popupmenu.cpp:348
 #, kde-format
 msgid "&Bookmark This File"
-msgstr "Bu faylni &xatchoʻplarga qoʻshish"
+msgstr "Uşbu faylni &xatçöpga qöşiş"
 
 #: src/konq_popupmenu.cpp:387
-#, fuzzy, kde-format
-#| msgid "Preview"
+#, kde-format
 msgid "Preview In"
-msgstr "Koʻrib chiqish"
+msgstr "Oldindan köriş"
 
 #: src/konq_popupmenu.cpp:398
 #, kde-format
 msgid "Open Terminal Here"
-msgstr ""
-
-#, fuzzy
-#~| msgid "Open with %1"
-#~ msgctxt "@label:button"
-#~ msgid "&Open with %1"
-#~ msgstr "%1 bilan ochish"
-
-#, fuzzy
-#~| msgid "Open with %1"
-#~ msgctxt "@action:inmenu"
-#~ msgid "Open &with %1"
-#~ msgstr "%1 bilan ochish"
-
-#, fuzzy
-#~| msgid "Open with %1"
-#~ msgctxt "@info"
-#~ msgid "Open '%1'?"
-#~ msgstr "%1 bilan ochish"
-
-#, fuzzy
-#~| msgid "&Open With..."
-#~ msgctxt "@label:button"
-#~ msgid "&Open with..."
-#~ msgstr "...bilan &ochish"
-
-#, fuzzy
-#~| msgid "&Open With"
-#~ msgctxt "@label:button"
-#~ msgid "&Open with"
-#~ msgstr "...bilan &ochish"
-
-#, fuzzy
-#~| msgid "&Open"
-#~ msgctxt "@label:button"
-#~ msgid "&Open"
-#~ msgstr "&Ochish"
-
-#~ msgid "&Properties"
-#~ msgstr "&Xossalari"
-
-#, fuzzy
-#~| msgid "Move to Trash"
-#~ msgctxt "@title:menu"
-#~ msgid "Move To"
-#~ msgstr "Chiqindilar qutisiga olib tashlash"
-
-#, fuzzy
-#~| msgid "New Folder"
-#~ msgctxt "@title:menu"
-#~ msgid "Home Folder"
-#~ msgstr "Yangi jild"
-
-#, fuzzy
-#~| msgid "New Folder"
-#~ msgctxt "@title:menu"
-#~ msgid "Root Folder"
-#~ msgstr "Yangi jild"
-
-#, fuzzy
-#~| msgid "&Copy Here"
-#~ msgctxt "@title:menu"
-#~ msgid "Copy Here"
-#~ msgstr "Shu yerga &nusxa olish"
-
-#, fuzzy
-#~| msgid "&Move Here"
-#~ msgctxt "@title:menu"
-#~ msgid "Move Here"
-#~ msgstr "Shu yerga &koʻchirish"
-
-#~ msgid "You cannot drop a folder on to itself"
-#~ msgstr "Jildni oʻzidan oʻziga koʻchirib boʻlmaydi"
-
-#~ msgid "File name for dropped contents:"
-#~ msgstr "Faylning nomi:"
-
-#~ msgid "&Move Here"
-#~ msgstr "Shu yerga &koʻchirish"
-
-#~ msgid "&Copy Here"
-#~ msgstr "Shu yerga &nusxa olish"
-
-#~ msgid "&Link Here"
-#~ msgstr "Shu yerga &bogʻlash"
-
-#~ msgid "Set as &Wallpaper"
-#~ msgstr "Ish &stoliga qoʻyish"
-
-#~ msgid "C&ancel"
-#~ msgstr "&Bekor qilish"
-
-#, fuzzy
-#~| msgid "Create New"
-#~ msgctxt "@action:button"
-#~ msgid "Create directory"
-#~ msgstr "Yaratish"
-
-#, fuzzy
-#~| msgid "Enter folder name:"
-#~ msgctxt "@action:button"
-#~ msgid "Enter a different name"
-#~ msgstr "Jildning nomini kiriting:"
-
-#, fuzzy
-#~| msgid "Create New"
-#~ msgctxt "@title:window"
-#~ msgid "Create hidden directory?"
-#~ msgstr "Yaratish"
-
-#, fuzzy
-#~| msgid "New Folder"
-#~ msgctxt "@label Default name when creating a folder"
-#~ msgid "New Folder"
-#~ msgstr "Yangi jild"
-
-#, fuzzy
-#~| msgid "New Folder"
-#~ msgctxt "@title:window"
-#~ msgid "New Folder"
-#~ msgstr "Yangi jild"
-
-#, fuzzy
-#~| msgid "Enter folder name:"
-#~ msgctxt "@label:textbox"
-#~ msgid "Enter folder name:"
-#~ msgstr "Jildning nomini kiriting:"
-
-#, fuzzy
-#~| msgid "New Folder"
-#~ msgctxt "@action:inmenu"
-#~ msgid "Paste One Folder"
-#~ msgstr "Yangi jild"
-
-#~ msgid "Share"
-#~ msgstr "Boʻlishish"
-
-#~ msgid "Create New"
-#~ msgstr "Yaratish"
-
-#~ msgid "Link to Device"
-#~ msgstr "Uskunaga bogʻ"
-
-#~ msgid "<qt>The template file <b>%1</b> does not exist.</qt>"
-#~ msgstr "<qt>Namuna fayli <b>%1</b> mavjud emas.</qt>"
-
-#~ msgid "File name:"
-#~ msgstr "Faylning nomi:"
-
-#, fuzzy
-#~| msgid "Ac&tions"
-#~ msgctxt "@title:menu"
-#~ msgid "&Actions"
-#~ msgstr "&Amallar"
-
-#, fuzzy
-#~| msgid "&Other..."
-#~ msgctxt "@action:inmenu Open With"
-#~ msgid "&Other..."
-#~ msgstr "&Boshqa..."
-
-#~ msgid "Open in New &Window"
-#~ msgstr "&Yangi oynada ochish"
-
-#~ msgid "Open the trash in a new window"
-#~ msgstr "Chiqindilar qutisini yangi oynada ochish"
-
-#~ msgid "Open the medium in a new window"
-#~ msgstr "Yangi oynada ochish"
-
-#~ msgid "Open the document in a new window"
-#~ msgstr "Hujjatni yangi oynada ochish"
-
-#, fuzzy
-#~| msgid "Delete Files"
-#~ msgid "Deleting"
-#~ msgstr "Fayllarni oʻchirish"
-
-#~ msgid "Und&o"
-#~ msgstr "&Bekor qilish"
-
-#~ msgid "Und&o: Copy"
-#~ msgstr "&Bekor qilish: Nusxa olish"
-
-#~ msgid "Und&o: Link"
-#~ msgstr "&Bekor qilish: Bogʻlash"
-
-#~ msgid "Und&o: Move"
-#~ msgstr "&Bekor qilish: Koʻchirish"
-
-#, fuzzy
-#~ msgid "Und&o: Rename"
-#~ msgstr "&Bekor qilish: Bogʻlash"
-
-#~ msgid "Und&o: Trash"
-#~ msgstr "&Bekor qilish: Chiqindilar qutisiga joʻnatish"
-
-#~ msgid "Und&o: Create Folder"
-#~ msgstr "&Bekor qilish: Jildni yaratish"
-
-#, fuzzy
-#~ msgid "Do you really want to delete this item?"
-#~ msgid_plural "Do you really want to delete these %1 items?"
-#~ msgstr[0] "Rostdan bu elementni oʻchirmoqchimisiz?"
-
-#~ msgid "Delete Files"
-#~ msgstr "Fayllarni oʻchirish"
-
-#, fuzzy
-#~ msgid "Do you really want to move this item to the trash?"
-#~ msgid_plural "Do you really want to move these %1 items to the trash?"
-#~ msgstr[0] ""
-#~ "Rostdan bu elementni chiqindilar qutisiga olib tashlamoqchimisiz?Rostdan "
-#~ "bu %1 elementni chiqindilar qutisiga olib tashlamoqchimisiz?"
-
-#~ msgid "Move to Trash"
-#~ msgstr "Chiqindilar qutisiga olib tashlash"
-
-#~ msgctxt "Verb"
-#~ msgid "&Trash"
-#~ msgstr "Chiqindilar qutisiga &joʻnatish"
-
-#, fuzzy
-#~| msgid "Und&o"
-#~ msgid "Und&o: %1"
-#~ msgstr "&Bekor qilish"
-
-#~ msgid "Background Settings"
-#~ msgstr "Orqa fon moslamalari"
-
-#~ msgid "Background"
-#~ msgstr "Orqa fon"
-
-#~ msgid "Co&lor:"
-#~ msgstr "&Rang:"
-
-#~ msgid "&Picture:"
-#~ msgstr "&Rasm:"
-
-#~ msgid "Preview"
-#~ msgstr "Koʻrib chiqish"
-
-#~ msgid "None"
-#~ msgstr "Yoʻq"
-
-#~ msgid "Enlarge Icons"
-#~ msgstr "Nishonchalarni kattalashtirish"
-
-#~ msgid "Shrink Icons"
-#~ msgstr "Nishonchalarni kichiklashtirish"
-
-#~ msgid "&Default Size"
-#~ msgstr "&Andoza oʻlcham"
-
-#~ msgid "&Huge"
-#~ msgstr "&Bahaybat"
-
-#~ msgid "&Very Large"
-#~ msgstr "J&uda katta"
-
-#~ msgid "&Large"
-#~ msgstr "K&atta"
-
-#~ msgid "&Medium"
-#~ msgstr "Oʻr&ta"
-
-#~ msgid "&Small"
-#~ msgstr "&Kichik"
-
-#~ msgid "&Tiny"
-#~ msgstr "&Juda kichik"
-
-#~ msgid "Configure Background..."
-#~ msgstr "Orqa fonni moslash"
-
-#~ msgid "Allows choosing of background settings for this view"
-#~ msgstr "Bu koʻrinish uchun orqa fonni moslash"
-
-#~ msgid "<p>You do not have enough permissions to read <b>%1</b></p>"
-#~ msgstr "<p><b>%1</b>'ni oʻqish uchun sizda yetarli huquqlar yoʻq</p>"
-
-#~ msgid "<p><b>%1</b> does not seem to exist anymore</p>"
-#~ msgstr "<p><b>%1</b> mavjud emasga oʻxshaydi</p>"
-
-#~ msgid "Search result: %1"
-#~ msgstr "Qidiruv natijasi: %1"
-
-#~ msgid "Do you really want to shred this item?"
-#~ msgid_plural "Do you really want to shred these %1 items?"
-#~ msgstr[0] "Rostdan bu elementni qirib tashlamoqchimisiz?"
-
-#~ msgid "Shred Files"
-#~ msgstr "Faylni qirib tashlash"
-
-#~ msgid "Shred"
-#~ msgstr "Qirib tashlash"
+msgstr "Terminalni şu yerda oçiş"

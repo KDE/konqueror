@@ -2,30 +2,31 @@
 #
 # Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: fsview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2006-05-11 22:58+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Nurali Abdurahmonov"
+msgstr "Nurali Abdurahmonov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "mavnur@gmail.com"
+msgstr "mavnur@gmail.com, idiyevmh@gmail.com"
 
 #: fsview.cpp:35 fsview.cpp:413
 #, kde-format
@@ -35,7 +36,7 @@ msgstr "Nomi"
 #: fsview.cpp:36
 #, kde-format
 msgid "Size"
-msgstr "Oʻlchami"
+msgstr "Ölçami"
 
 #: fsview.cpp:37
 #, kde-format
@@ -50,7 +51,7 @@ msgstr "Jildlar soni"
 #: fsview.cpp:39
 #, kde-format
 msgid "Last Modified"
-msgstr "Oxirgi oʻzgartirish"
+msgstr "Oxirgi özgartirilgan"
 
 #: fsview.cpp:40 fsview.cpp:414
 #, kde-format
@@ -70,74 +71,76 @@ msgstr "MIME turi"
 #: fsview.cpp:283
 #, kde-format
 msgid "Go To"
-msgstr "Oʻtish"
+msgstr "Ötiş"
 
 #: fsview.cpp:284 fsview_part.cpp:108
 #, kde-format
 msgid "Stop at Depth"
-msgstr ""
+msgstr "Çuqurlikda töxtatiş"
 
 #: fsview.cpp:285 fsview_part.cpp:105
 #, kde-format
 msgid "Stop at Area"
-msgstr ""
+msgstr "Maydonda töxtatiş"
 
 #: fsview.cpp:286
-#, fuzzy, kde-format
+#, kde-format
 msgid "Stop at Name"
-msgstr "Nomlarda toʻxtash"
+msgstr "Nomda töxtatiş"
 
 #: fsview.cpp:292
 #, kde-format
 msgid "Go Up"
-msgstr "Yuqoriga oʻtish"
+msgstr "Yuqoriga çiqiş"
 
 #: fsview.cpp:294
 #, kde-format
 msgid "Stop Refresh"
-msgstr "Yangilashni toʻxtatish"
+msgstr "Yangilaşni töxtatiş"
 
 #: fsview.cpp:296
 #, kde-format
 msgid "Refresh"
-msgstr "Yangilash"
+msgstr "Yangilaş"
 
 #: fsview.cpp:301
 #, kde-format
 msgid "Refresh '%1'"
-msgstr "Yangilash '%1'"
+msgstr "'%1' ni yangilaş"
 
 #: fsview.cpp:313 fsview_part.cpp:115
 #, kde-format
 msgid "Color Mode"
-msgstr "Rangli usul"
+msgstr "Rang rejimi"
 
 #: fsview.cpp:316 fsview_part.cpp:111
 #, kde-format
 msgid "Visualization"
-msgstr "Vizuallashtirish"
+msgstr "Vizualizatsiya"
 
 #: fsview.cpp:411
 #, kde-format
 msgid "None"
-msgstr "Yoʻq"
+msgstr "Heç qanday"
 
 #: fsview.cpp:412
 #, kde-format
 msgid "Depth"
-msgstr "Chuqurligi"
+msgstr "Çuqurlik"
 
 #: fsview_part.cpp:72
-#, fuzzy, kde-format
+#, kde-format
 msgid "Read 1 folder, in %2"
 msgid_plural "Read %1 folders, in %2"
-msgstr[0] "Quyidagida bitta jild oʻqildi: %2"
+msgstr[0] "1 ta jild öqildi, %2 içida"
+msgstr[1] "%1 ta jild öqildi, %2 içida"
 
 #: fsview_part.cpp:76
-#, fuzzy, kde-format
+#, kde-format
 msgid "1 folder"
 msgid_plural "%1 folders"
-msgstr[0] "Bitta jild"
+msgstr[0] "1 ta jild"
+msgstr[1] "%1 ta jild"
 
 #: fsview_part.cpp:89
 #, kde-format
@@ -148,45 +151,51 @@ msgid ""
 "b> done.</p><p>For details on usage and options available, see the online "
 "help under menu 'Help/FSView Manual'.</p>"
 msgstr ""
+"<p>Bu FSView plagini bölib, daraxt xaritasi vizualizatsiyasidan foydalangan "
+"holda fayl tizimidan foydalanişni körsatuvçi grafik közdan keçiriş rejimidir."
+"</p><p>Şuni yodda tutingki, uşbu rejimda fayl tizimida özgarişlar qilinganda "
+"avtomatik yangilaş ataylab <b>bajarilmaydi</b>.</p><p>Foydalaniş va mavjud "
+"parametrlar haqida batafsil maʼlumot oliş uçun 'Yordam/FSView qöllanmasi' "
+"menyusidagi onlayn yordamga qarang.</p>"
 
 #: fsview_part.cpp:121
 #, kde-format
 msgid "&FSView Manual"
-msgstr "FSView u&chun qoʻllanma"
+msgstr "&FSView qöllanmasi"
 
 #: fsview_part.cpp:123
 #, kde-format
 msgid "Show FSView manual"
-msgstr "FSView uchun qoʻllanmani koʻrish"
+msgstr "FSView qöllanmasini körsatiş"
 
 #: fsview_part.cpp:124
 #, kde-format
 msgid "Opens the help browser with the FSView documentation"
-msgstr ""
+msgstr "FSView hujjatlari bilan yordam brauzerini oçadi"
 
 #: fsview_part.cpp:156
 #, kde-format
 msgctxt "@action:inmenu File"
 msgid "Move to Trash"
-msgstr ""
+msgstr "Çiqindi qutisiga taşlaş"
 
 #: fsview_part.cpp:163
 #, kde-format
 msgctxt "@action:inmenu File"
 msgid "Delete"
-msgstr ""
+msgstr "Öçiriş"
 
 #: fsview_part.cpp:168
 #, kde-format
 msgctxt "@action:inmenu Edit"
 msgid "&Edit File Type..."
-msgstr ""
+msgstr "Fayl turini &tahrirlaş..."
 
 #: fsview_part.cpp:172
 #, kde-format
 msgctxt "@action:inmenu File"
 msgid "Properties"
-msgstr ""
+msgstr "Xususiyatlar"
 
 #: fsview_part.cpp:205
 #, kde-format
@@ -196,24 +205,27 @@ msgid ""
 "outside.\n"
 "For details, see the 'Help/FSView Manual'."
 msgstr ""
+"FSView hozirda FSView da körinib turgan fayl yoki jildlarga taşqaridan "
+"özgarişlar kiritilganda avtomatik yangilaşni ataylab qöllab-quvvatlamaydi.\n"
+"Tafsilotlar uçun 'Yordam/FSView qöllanmasi' ga qarang."
 
 #. i18n: ectx: Menu (edit)
 #: fsview_part.rc:4
 #, kde-format
 msgid "&Edit"
-msgstr ""
+msgstr "&Tahrirlaş"
 
 #. i18n: ectx: Menu (view)
 #: fsview_part.rc:13
-#, fuzzy, kde-format
+#, kde-format
 msgid "&View"
-msgstr "FSView"
+msgstr "&Köriniş"
 
 #. i18n: ectx: Menu (help)
 #: fsview_part.rc:20
 #, kde-format
 msgid "&Help"
-msgstr ""
+msgstr "&Yordam"
 
 #: main.cpp:23
 #, kde-format
@@ -223,17 +235,17 @@ msgstr "FSView"
 #: main.cpp:24
 #, kde-format
 msgid "Filesystem Viewer"
-msgstr "Fayl tizimini koʻrish"
+msgstr "Fayl tizimi köruvçisi"
 
 #: main.cpp:26
 #, kde-format
 msgid "(c) 2002, Josef Weidendorfer"
-msgstr "(c) 2002, Jozef Vaydendorfer (Josef Weidendorfer)"
+msgstr "(c) 2002, Josef Weidendorfer"
 
 #: main.cpp:33
 #, kde-format
 msgid "View filesystem starting from this folder"
-msgstr "Ushbu jilddan boshlab fayl tizimini koʻrsatish"
+msgstr "Uşbu jilddan boşlab fayl tizimini köriş"
 
 #: treemap.cpp:1435
 #, kde-format
@@ -243,7 +255,7 @@ msgstr "Matn %1"
 #: treemap.cpp:3168
 #, kde-format
 msgid "Recursive Bisection"
-msgstr ""
+msgstr "Rekursiv ikkiga böliş"
 
 #: treemap.cpp:3170
 #, kde-format
@@ -253,52 +265,52 @@ msgstr "Ustunlar"
 #: treemap.cpp:3172
 #, kde-format
 msgid "Rows"
-msgstr "Satrlar"
+msgstr "Qatorlar"
 
 #: treemap.cpp:3174
 #, kde-format
 msgid "Always Best"
-msgstr "Doimo sifatli"
+msgstr "Har doim eng yaxşisi"
 
 #: treemap.cpp:3176
 #, kde-format
 msgid "Best"
-msgstr "Sifatli"
+msgstr "Eng yaxşisi"
 
 #: treemap.cpp:3178
 #, kde-format
 msgid "Alternate (V)"
-msgstr ""
+msgstr "Navbatma-navbat (V)"
 
 #: treemap.cpp:3180
 #, kde-format
 msgid "Alternate (H)"
-msgstr ""
+msgstr "Navbatma-navbat (G)"
 
 #: treemap.cpp:3182
 #, kde-format
 msgid "Horizontal"
-msgstr ""
+msgstr "Gorizontal"
 
 #: treemap.cpp:3184
 #, kde-format
 msgid "Vertical"
-msgstr ""
+msgstr "Vertikal"
 
 #: treemap.cpp:3236
 #, kde-format
 msgid "Nesting"
-msgstr ""
+msgstr "Içma-içlik"
 
 #: treemap.cpp:3240
 #, kde-format
 msgid "Border"
-msgstr ""
+msgstr "Ramka"
 
 #: treemap.cpp:3243
 #, kde-format
 msgid "Correct Borders Only"
-msgstr ""
+msgstr "Faqat töğri çegaralar"
 
 #: treemap.cpp:3246
 #, kde-format
@@ -308,111 +320,106 @@ msgstr "Kenglik %1"
 #: treemap.cpp:3249
 #, kde-format
 msgid "Allow Rotation"
-msgstr "Burishga ruxsat berish"
+msgstr "Burişga ruxsat beriş"
 
 #: treemap.cpp:3250
 #, kde-format
 msgid "Shading"
-msgstr ""
+msgstr "Soyalaş"
 
 #: treemap.cpp:3261
 #, kde-format
 msgid "Visible"
-msgstr "Koʻrinadigan"
+msgstr "Körinadigan"
 
 #: treemap.cpp:3262
 #, kde-format
 msgid "Take Space From Children"
-msgstr ""
+msgstr "Joyni quyi elementlardan oliş"
 
 #: treemap.cpp:3266
 #, kde-format
 msgid "Top Left"
-msgstr "Yuqori chapda"
+msgstr "Yuqori Çap"
 
 #: treemap.cpp:3269
 #, kde-format
 msgid "Top Center"
-msgstr "Yuqori oʻrtada"
+msgstr "Yuqori markaz"
 
 #: treemap.cpp:3272
 #, kde-format
 msgid "Top Right"
-msgstr "Yuqori oʻngda"
+msgstr "Yuqori Öng"
 
 #: treemap.cpp:3275
 #, kde-format
 msgid "Bottom Left"
-msgstr "Past chapda"
+msgstr "Pastki Çap"
 
 #: treemap.cpp:3278
 #, kde-format
 msgid "Bottom Center"
-msgstr "Past oʻrtada"
+msgstr "Pastki markaz"
 
 #: treemap.cpp:3281
 #, kde-format
 msgid "Bottom Right"
-msgstr "Past oʻngda"
+msgstr "Pastki Öng"
 
 #: treemap.cpp:3348
-#, fuzzy, kde-format
+#, kde-format
 msgid "No %1 Limit"
-msgstr "Cheklanmagan %1"
+msgstr "%1 çegarasi yöq"
 
 #: treemap.cpp:3407
 #, kde-format
 msgid "No Area Limit"
-msgstr ""
+msgstr "Maydon çegarasi yöq"
 
 #: treemap.cpp:3413
 #, kde-format
 msgid "Area of '%1' (%2)"
-msgstr ""
+msgstr "'%1' maydoni (%2)"
 
 #: treemap.cpp:3425 treemap.cpp:3438
 #, kde-format
 msgid "1 Pixel"
 msgid_plural "%1 Pixels"
-msgstr[0] ""
+msgstr[0] "1 piksel"
+msgstr[1] "%1 piksel"
 
 #: treemap.cpp:3442
 #, kde-format
 msgid "Double Area Limit (to %1)"
-msgstr ""
+msgstr "Maydon çegarasini ikki baravar oşiriş (%1 gaça)"
 
 #: treemap.cpp:3444
 #, kde-format
 msgid "Halve Area Limit (to %1)"
-msgstr ""
+msgstr "Maydon çegarasini ikki baravar kamaytiriş (%1 gaça)"
 
 #: treemap.cpp:3480
 #, kde-format
 msgid "No Depth Limit"
-msgstr ""
+msgstr "Çuqurlik çegarasi yöq"
 
 #: treemap.cpp:3486
 #, kde-format
 msgid "Depth of '%1' (%2)"
-msgstr ""
+msgstr "'%1' çuqurligi (%2)"
 
 #: treemap.cpp:3498 treemap.cpp:3511
 #, kde-format
 msgid "Depth %1"
-msgstr ""
+msgstr "Çuqurlik %1"
 
 #: treemap.cpp:3515
-#, fuzzy, kde-format
+#, kde-format
 msgid "Decrement (to %1)"
-msgstr "Qisqartirish (to %1)"
+msgstr "Kamaytiriş (%1 gaça)"
 
 #: treemap.cpp:3517
 #, kde-format
 msgid "Increment (to %1)"
-msgstr ""
-
-#~ msgid "Filesystem Utilization Viewer"
-#~ msgstr "Fayl tizimidan foydalanganlik darajasini koʻruvchisi"
-
-#~ msgid "(c) 2003-2005, Josef Weidendorfer"
-#~ msgstr "(c) 2003-2005, Jozef Vaydendorfer (Josef Weidendorfer)"
+msgstr "Oşiriş (%1 gaça)"

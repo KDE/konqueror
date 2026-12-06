@@ -1,0 +1,442 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: webarchiver\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:51+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: app/archivedialog.cpp:82
+#, kde-format
+msgid "Create Archive"
+msgstr "Arxiv yaratiş"
+
+#: app/archivedialog.cpp:98
+#, kde-format
+msgid "The URL of the page that is to be archived"
+msgstr "Arxivlanadigan sahifaning URL manzili"
+
+#: app/archivedialog.cpp:101
+#, kde-format
+msgid "Source &URL:"
+msgstr "Manba &URL manzili:"
+
+#: app/archivedialog.cpp:110
+#, kde-format
+msgid "Web archive (*.war)"
+msgstr "Veb-arxiv (*.war)"
+
+#: app/archivedialog.cpp:111
+#, kde-format
+msgid "Tar archive (*.tar)"
+msgstr "Tar arxiv (*.tar)"
+
+#: app/archivedialog.cpp:112
+#, kde-format
+msgid "Zip archive (*.zip)"
+msgstr "Zip arxivi (*.zip)"
+
+#: app/archivedialog.cpp:113
+#, kde-format
+msgid "Directory"
+msgstr "Katalog"
+
+#: app/archivedialog.cpp:118
+#, kde-format
+msgid "The file or directory where the archived page will be saved"
+msgstr "Arxivlangan sahifa saqlanadigan fayl yoki katalog"
+
+#: app/archivedialog.cpp:119
+#, kde-format
+msgid "&Save to:"
+msgstr "&Saqlaş joyi:"
+
+#: app/archivedialog.cpp:121
+#, kde-format
+msgid "Options"
+msgstr "Parametrlar"
+
+#: app/archivedialog.cpp:131
+#, kde-format
+msgid " second"
+msgid_plural " seconds"
+msgstr[0] " soniya"
+msgstr[1] " soniya"
+
+#: app/archivedialog.cpp:132
+#, kde-format
+msgid "None"
+msgstr "Heç qanday"
+
+#: app/archivedialog.cpp:210
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The web archive download cannot use the current proxy settings. No proxy "
+"will be used."
+msgstr ""
+"Veb-arxivni yuklab oliş joriy proksi sozlamalaridan foydalana olmaydi. Heç "
+"qanday proksi işlatilmaydi."
+
+#: app/archivedialog.cpp:349
+#, kde-format
+msgctxt "@info"
+msgid "The save location is not valid."
+msgstr "Saqlaş joyi yaroqsiz."
+
+#: app/archivedialog.cpp:369
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot find the wget(1) command,<nl/>see <link>%1</link>."
+msgstr "wget(1) buyruği topilmadi,<nl/><link>%1</link> ga qarang."
+
+#: app/archivedialog.cpp:391
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot verify destination<nl/><filename>%1</filename><nl/>%2"
+msgstr "Maqsad joyini tekşirib bölmadi<nl/><filename>%1</filename><nl/>%2"
+
+#: app/archivedialog.cpp:408
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The archive directory<nl/><filename>%1</filename><nl/>already exists as a "
+"file."
+msgstr ""
+"<nl/><filename>%1</filename><nl/>arxiv katalogi allaqaçon fayl sifatida "
+"mavjud."
+
+#: app/archivedialog.cpp:409
+#, kde-kuit-format
+msgctxt "@info"
+msgid "The archive directory<nl/><filename>%1</filename><nl/>already exists."
+msgstr "<nl/><filename>%1</filename><nl/>arxiv katalogi allaqaçon mavjud."
+
+#: app/archivedialog.cpp:413
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The archive file<nl/><filename>%1</filename><nl/>already exists as a "
+"directory."
+msgstr ""
+"<nl/><filename>%1</filename><nl/>arxiv fayli allaqaçon katalog sifatida "
+"mavjud."
+
+#: app/archivedialog.cpp:414
+#, kde-kuit-format
+msgctxt "@info"
+msgid "The archive file <nl/><filename>%1</filename><nl/>already exists."
+msgstr "<nl/><filename>%1</filename><nl/>arxiv fayli allaqaçon mavjud."
+
+#: app/archivedialog.cpp:418
+#, kde-format
+msgid "Archive Already Exists"
+msgstr "Arxiv allaqaçon mavjud"
+
+#: app/archivedialog.cpp:448
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot delete original archive<nl/><filename>%1</filename><nl/>%2"
+msgstr "Asl arxivni öçirib bölmadi<nl/><filename>%1</filename><nl/>%2"
+
+#: app/archivedialog.cpp:465
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot create a temporary directory<nl/><filename>%1</filename><nl/>"
+msgstr "Vaqtinçalik katalog yaratib bölmadi<nl/><filename>%1</filename><nl/>"
+
+#: app/archivedialog.cpp:537
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot start the archiver process <filename>%1</filename>"
+msgstr "<filename>%1</filename> arxivlaş jarayonini işga tuşirib bölmadi"
+
+#: app/archivedialog.cpp:553
+#, kde-kuit-format
+msgctxt "@info"
+msgid "The download process was interrupted."
+msgstr "Yuklab oliş jarayoni uzildi."
+
+#: app/archivedialog.cpp:554
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>The download process <filename>%1</filename> failed with signal %2.</"
+"para>"
+msgstr ""
+"<para><filename>%1</filename> yuklab oliş jarayoni %2 signali bilan amalga "
+"oşmadi.</para>"
+
+#: app/archivedialog.cpp:559
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>The download process <filename>%1</filename> failed with status %2.</"
+"para>"
+msgstr ""
+"<para><filename>%1</filename> yuklab oliş jarayoni %2 holati bilan amalga "
+"oşmadi.</para>"
+
+#: app/archivedialog.cpp:563
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>This may simply indicate a 404 error for some of the page elements.</"
+"para>"
+msgstr ""
+"<para>Bu şunçaki sahifa elementlarining baʼzilari uçun 404 xatoligini "
+"bildirişi mumkin.</para>"
+
+#: app/archivedialog.cpp:569
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<para>Retain the partial web archive?</para>"
+msgstr "<para>Qisman veb-arxiv saqlab qolinsinmi?</para>"
+
+#: app/archivedialog.cpp:570
+#, kde-format
+msgid "Retain Archive?"
+msgstr "Arxiv saqlansinmi?"
+
+#: app/archivedialog.cpp:571
+#, kde-format
+msgid "Retain"
+msgstr "Saqlab qoliş"
+
+#: app/archivedialog.cpp:575
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Creating the web archive failed."
+msgstr "Veb-arxivni yaratiş amalga oşmadi."
+
+#: app/archivedialog.cpp:718
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot copy archive to<nl/><filename>%1</filename><nl/>%2"
+msgstr "Arxivni<nl/><filename>%1</filename><nl/>ga nusxalab bölmadi: %2"
+
+#: app/archivedialog.cpp:748
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot set permissions on<nl/><filename>%1</filename><nl/>%2"
+msgstr "<nl/><filename>%1</filename><nl/>uçun ruxsatlarni belgilab bölmadi: %2"
+
+#: app/archivedialog.cpp:756
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Web archive saved as<nl/><filename><link>%1</link></filename>"
+msgstr "Veb-arxiv<nl/><filename><link>%1</link></filename> sifatida saqlandi"
+
+#: app/main.cpp:26
+#, kde-format
+msgid "Web Archiver"
+msgstr "Veb-arxivlovçi"
+
+#: app/main.cpp:27
+#, kde-format
+msgid "0.0.1"
+msgstr "0.0.1"
+
+#: app/main.cpp:28
+#, kde-format
+msgid "Archive a web page"
+msgstr "Veb-sahifani arxivlaş"
+
+#: app/main.cpp:30
+#, kde-format
+msgid "Copyright (c) 2020 Jonathan Marten"
+msgstr "Mualliflik huquqi (c) 2020 Jonathan Marten"
+
+#: app/main.cpp:31
+#, kde-format
+msgid "Jonathan Marten"
+msgstr "Jonathan Marten"
+
+#: app/main.cpp:43
+#, kde-format
+msgid "URL of the web page to archive"
+msgstr "Arxivlanadigan veb-sahifaning URL manzili"
+
+#: app/main.cpp:43
+#, kde-format
+msgid "url"
+msgstr "url"
+
+#. i18n: ectx: label, entry (WaitTime), group (Options)
+#: app/settings.kcfg:10
+#, kde-format
+msgid "Wait time:"
+msgstr "Kutiş vaqti:"
+
+#. i18n: ectx: tooltip, entry (WaitTime), group (Options)
+#: app/settings.kcfg:11
+#, kde-format
+msgid "The wait time between item requests, to reduce web server load"
+msgstr ""
+"Veb-server yuklamasini kamaytiriş uçun element sörovlari orasidagi kutiş "
+"vaqti"
+
+#. i18n: ectx: label, entry (NoProxy), group (Options)
+#: app/settings.kcfg:18
+#, kde-format
+msgid "Do not use proxy"
+msgstr "Proksidan foydalanmaslik"
+
+#. i18n: ectx: tooltip, entry (NoProxy), group (Options)
+#: app/settings.kcfg:19
+#, kde-format
+msgid "Do not use the system proxy settings to fetch the web page"
+msgstr "Veb-sahifani oliş uçun tizim proksi sozlamalaridan foydalanmaslik"
+
+#. i18n: ectx: label, entry (RandomWait), group (Options)
+#: app/settings.kcfg:24
+#, kde-format
+msgid "Randomise wait time"
+msgstr "Kutiş vaqtini tasodifiy qiliş"
+
+#. i18n: ectx: tooltip, entry (RandomWait), group (Options)
+#: app/settings.kcfg:25
+#, kde-format
+msgid "Vary the wait time between requests, to confuse server log analysis"
+msgstr ""
+"Server jurnali tahlilini çalğitiş uçun sörovlar orasidagi kutiş vaqtini "
+"özgartiriş"
+
+#. i18n: ectx: label, entry (FixExtensions), group (Options)
+#: app/settings.kcfg:30
+#, kde-format
+msgid "Save in standard web archive format"
+msgstr "Standart veb-arxiv formatida saqlaş"
+
+#. i18n: ectx: tooltip, entry (FixExtensions), group (Options)
+#: app/settings.kcfg:37
+#, kde-format
+msgid ""
+"<p>Save downloaded files all in a single directory, with file name "
+"extensions suitable for local browsing.\n"
+"                        For example, the main HTML page will always be "
+"called \"index.html\" and a remote .php page will be saved with the "
+"standard .html extension.</p>\n"
+"               <p>Leave this option turned on to produce a standard web "
+"archive (.war) file.</p>\n"
+"               <p>If this option is turned off, then the files will be saved "
+"exactly as downloaded.\n"
+"                        This means that they may be in subdirectories "
+"reflecting the structure of the original web site, and extensions will not "
+"be adjusted.\n"
+"                        Note that the download may not work correctly if the "
+"original URL refers to a directory but does not end with a slash.</p>\n"
+"      "
+msgstr ""
+"<p>Yuklab olingan barça fayllarni mahalliy közdan keçirişga mos fayl "
+"kengaytmalari bilan bitta katalogga saqlaş.\n"
+"Masalan, asosiy HTML sahifa har doim \"index.html\" deb nomlanadi va "
+"masofaviy .php sahifa standart .html kengaytmasi bilan saqlanadi.</p>\n"
+"<p>Standart veb-arxiv (.war) faylini yaratiş uçun uşbu parametrni yoqilgan "
+"holda qoldiring.</p>\n"
+"<p>Agar uşbu parametr öçirilgan bölsa, fayllar xuddi yuklab olinganidek "
+"saqlanadi.\n"
+"Bu ular asl veb-sayt tuzilişini aks ettiruvçi quyi kataloglarda bölişi "
+"mumkinligini va kengaytmalar moslaştirilmasligini anglatadi.\n"
+"Agar asl URL manzil katalogga işora qilsa, lekin sleş (/) bilan tugamasa, "
+"yuklab oliş töğri işlamasligi mumkinligini unutmang.</p>"
+
+#. i18n: ectx: label, entry (RunInTerminal), group (Options)
+#: app/settings.kcfg:42
+#, kde-format
+msgid "Run in terminal"
+msgstr "Terminalda işga tuşiriş"
+
+#. i18n: ectx: tooltip, entry (RunInTerminal), group (Options)
+#: app/settings.kcfg:45
+#, kde-format
+msgid ""
+"<p>Run the download process in a terminal window. Close the terminal window "
+"when the download has finished.</p>\n"
+"               <p>If this option is turned off then the download will run in "
+"the background. Its progress output should appear in the session log file.</"
+"p>\n"
+"      "
+msgstr ""
+"<p>Yuklab oliş jarayonini terminal oynasida işga tuşiriş. Yuklab oliş "
+"tugagandan söng terminal oynasini yoping.</p>\n"
+"<p>Agar uşbu parametr öçirilgan bölsa, yuklab oliş orqa fonda işlaydi. Uning "
+"bajariliş jarayoni seans jurnali faylida körinişi kerak.</p>"
+
+#. i18n: ectx: label, entry (CloseWhenFinished), group (Options)
+#: app/settings.kcfg:50
+#, kde-format
+msgid "Close when finished"
+msgstr "Tugaganda yopiş"
+
+#. i18n: ectx: tooltip, entry (CloseWhenFinished), group (Options)
+#: app/settings.kcfg:51
+#, kde-format
+msgid "Close this window when the download has finished successfully"
+msgstr "Yuklab oliş muvaffaqiyatli yakunlanganda uşbu oynani yopiş"
+
+#. i18n: ectx: label, entry (ArchiveType), group (Options)
+#: app/settings.kcfg:56
+#, kde-format
+msgid "Archive &type:"
+msgstr "Arxiv &turi:"
+
+#. i18n: ectx: tooltip, entry (ArchiveType), group (Options)
+#: app/settings.kcfg:57
+#, kde-format
+msgid "The type of web archive to save"
+msgstr "Saqlanadigan veb-arxiv turi"
+
+#: plugin_webarchiver.cpp:32
+#, kde-format
+msgid "Archive Web Page..."
+msgstr "Veb-sahifani arxivlaş..."
+
+#: plugin_webarchiver.cpp:50
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Cannot find the <command>kcreatewebarchive</command> executable,<nl/>check "
+"the plugin and helper installation."
+msgstr ""
+"<command>kcreatewebarchive</command> bajariladigan fayli topilmadi,<nl/"
+">plagin va yordamçi dastur örnatilişini tekşiring."
+
+#: plugin_webarchiver.cpp:51
+#, kde-format
+msgid "Cannot Create Web Archive"
+msgstr "Veb-arxivni yaratib bölmadi"
+
+#. i18n: ectx: Menu (tools)
+#: webarchiverplugin.rc:4
+#, kde-format
+msgid "&Tools"
+msgstr "&Asboblar"
+
+#. i18n: ectx: ToolBar (extraToolBar)
+#: webarchiverplugin.rc:8
+#, kde-format
+msgid "Extra Toolbar"
+msgstr "Qöşimça asboblar paneli"

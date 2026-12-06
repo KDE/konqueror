@@ -1,0 +1,1941 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: webenginepart\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:57+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: kcms/permissions/permissions.cpp:116
+#, kde-format
+msgctxt "Permission to access the microphone"
+msgid "Microphone access"
+msgstr "Mikrofonga kiriş"
+
+#: kcms/permissions/permissions.cpp:118
+#, kde-format
+msgctxt "Permission to access the webcam"
+msgid "Webcam access"
+msgstr "Veb-kameraga kiriş"
+
+#: kcms/permissions/permissions.cpp:120
+#, kde-format
+msgctxt "Permission to access the microphone and the webcam"
+msgid "Microphone and webcam access"
+msgstr "Mikrofon va veb-kameraga kiriş"
+
+#: kcms/permissions/permissions.cpp:122
+#, kde-format
+msgctxt "Permission to access the user's screen"
+msgid "Screen access"
+msgstr "Ekranga kiriş"
+
+#: kcms/permissions/permissions.cpp:124
+#, kde-format
+msgctxt "Permission to access the user's screen and application audio"
+msgid "Screen and application audio access"
+msgstr "Ekran va ilova audiosiga kiriş"
+
+#: kcms/permissions/permissions.cpp:126
+#, kde-format
+msgctxt "Permission to lock the mouse pointer inside the page"
+msgid "Mouse pointer locking"
+msgstr "Siçqonça körsatkiçini qulflaş"
+
+#: kcms/permissions/permissions.cpp:128
+#, kde-format
+msgctxt "Permission to send notifications"
+msgid "Notifications"
+msgstr "Xabarnomalar"
+
+#: kcms/permissions/permissions.cpp:130
+#, kde-format
+msgctxt "Permission to access the user's physical location"
+msgid "Physical location access"
+msgstr "Jismoniy joylaşuvga kiriş"
+
+#: kcms/permissions/permissions.cpp:132
+#, kde-format
+msgctxt "Permission to read and write the user's clipboard"
+msgid "Clipboard access"
+msgstr "Almaşuv buferiga kiriş"
+
+#: kcms/permissions/permissions.cpp:134
+#, kde-format
+msgctxt "Permission to access the user's local fonts"
+msgid "Local fonts access"
+msgstr "Mahalliy şriftlarga kiriş"
+
+#: kcms/permissions/permissions.cpp:145
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Permission to access audio sources such as a microphone"
+msgstr "Mikrofon kabi audio manbalarga kiriş ruxsati"
+
+#: kcms/permissions/permissions.cpp:147
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Permission to access video sources such as a webcam"
+msgstr "Veb-kamera kabi video manbalarga kiriş ruxsati"
+
+#: kcms/permissions/permissions.cpp:149
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Permission to access audio sources such as a microphone and video sources "
+"such a webcam"
+msgstr ""
+"Mikrofon kabi audio manbalarga va veb-kamera kabi video manbalarga kiriş "
+"ruxsati"
+
+#: kcms/permissions/permissions.cpp:151
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Permission to access screen contents"
+msgstr "Ekran tarkibiga kiriş ruxsati"
+
+#: kcms/permissions/permissions.cpp:153
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Permission to access screen contents and application audio"
+msgstr "Ekran tarkibi va ilova audiosiga kiriş ruxsati"
+
+#: kcms/permissions/permissions.cpp:155
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Permission to lock the mouse pointer inside a specific part of the page"
+msgstr ""
+"Siçqonça körsatkiçini sahifaning maʼlum bir qismi içida qulflaş ruxsati"
+
+#: kcms/permissions/permissions.cpp:157
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Permission to send notifications"
+msgstr "Bildirişnomalar yuboriş ruxsati"
+
+#: kcms/permissions/permissions.cpp:159
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Permission to access your physical location"
+msgstr "Jismoniy joylaşuvingizga kiriş ruxsati"
+
+#: kcms/permissions/permissions.cpp:161
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Permission to read and modify the contents of the clipboard"
+msgstr "Almaşuv buferi tarkibini öqiş va özgartiriş ruxsati"
+
+#: kcms/permissions/permissions.cpp:163
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Permission to access the fonts installed on your machine"
+msgstr "Maşinangizda örnatilgan şriftlarga kiriş ruxsati"
+
+#: kcms/permissions/permissions.cpp:175
+#, kde-format
+msgctxt "@item:inlistbox Ask for permission next time"
+msgid "Ask next time"
+msgstr "Keyingi safar söraş"
+
+#: kcms/permissions/permissions.cpp:177
+#, kde-format
+msgctxt "@item:inlistbox Ask for permission every time"
+msgid "Ask every time"
+msgstr "Har safar söraş"
+
+#: kcms/permissions/permissions.cpp:180
+#, kde-format
+msgctxt "@item:inlistbox The permission has been granted"
+msgid "Granted"
+msgstr "Ruxsat berilgan"
+
+#: kcms/permissions/permissions.cpp:182
+#, kde-format
+msgctxt "@item:inlistbox The permission has been denied"
+msgid "Denied"
+msgstr "Rad etilgan"
+
+#: kcms/permissions/permissions.cpp:194
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"The permission has never been asked before. You'll be asked the next time "
+"the web page requires it"
+msgstr ""
+"Ruxsat ilgari heç qaçon söralmagan. Keyingi safar veb-sahifa talab qilganda "
+"söralsin"
+
+#: kcms/permissions/permissions.cpp:196
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "You'll be asked for the permission every time a page requires it"
+msgstr "Sahifa talab qilgan har safar sizdan ruxsat söraladi"
+
+#: kcms/permissions/permissions.cpp:199
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "You have already granted this permission"
+msgstr "Siz uşbu ruxsatni allaqaçon bergansiz"
+
+#: kcms/permissions/permissions.cpp:201
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "You have already denied this permission"
+msgstr "Siz uşbu ruxsatni allaqaçon rad etgansiz"
+
+#: kcms/permissions/permissions.cpp:278
+#, kde-format
+msgctxt "@title:column The type of permission"
+msgid "Permission type"
+msgstr "Ruxsat turi"
+
+#: kcms/permissions/permissions.cpp:279 kcms/permissions/permissions.cpp:306
+#, kde-format
+msgctxt "@title:column The status of a permission permission"
+msgid "Status"
+msgstr "Holati"
+
+#: kcms/permissions/permissions.cpp:305
+#, kde-format
+msgctxt "@title:column the origin the permission was granted to"
+msgid "Origin"
+msgstr "Kelib çiqişi"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, Permissions)
+#: kcms/permissions/permissions.ui:14
+#, kde-format
+msgid "Form"
+msgstr "Şakl"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: kcms/permissions/permissions.ui:20
+#, kde-format
+msgid "Persistent permission policy"
+msgstr "Doimiy ruxsat siyosati"
+
+#. i18n: ectx: property (toolTip), widget (QComboBox, defaultPermissionPolicy)
+#: kcms/permissions/permissions.ui:33
+#, kde-format
+msgid ""
+"<html><head/><body><p>What to do when a page requires a permission:</p>\n"
+"<ul>\n"
+"<li><strong>ask every time</strong>: ask every time the page requires the "
+"permission whether to grant or deny permission</li>\n"
+"<li><strong>only ask once per session</strong>: only ask the first time the "
+"page requires the permission, then reuse the same answer until Konqueror is "
+"closed</li>\n"
+"<li><strong>only ask once</strong>: only ask the first time the page "
+"requires the permission, then reuse the same answer</li>\n"
+"</ul>\n"
+"<p><strong>Note:</strong> for security reasons, some permissions (for "
+"example, permission to access microphones or webcams) are always asked every "
+"time, regardless of this setting.</p>\n"
+"</body></html>"
+msgstr ""
+"<html><head/><body><p>Sahifa ruxsat talab qilganda nima qiliş kerak:</p>\n"
+"<ul>\n"
+"<li><strong>har safar söraş</strong>: sahifa ruxsat talab qilgan har safar "
+"ruxsat beriş yoki rad etişni söraş</li>\n"
+"<li><strong>seansda faqat bir marta söraş</strong>: faqat sahifa birinçi "
+"marta ruxsat talab qilganda söraş, söng Konqueror yopilgunça xuddi şu "
+"javobdan foydalaniş</li>\n"
+"<li><strong>faqat bir marta söraş</strong>: faqat sahifa birinçi marta "
+"ruxsat talab qilganda söraş, söng xuddi şu javobdan foydalaniş</li>\n"
+"</ul>\n"
+"<p><strong>Eslatma:</strong> xavfsizlik sabablariga köra, baʼzi ruxsatlar "
+"(masalan, mikrofon yoki veb-kameraga kiriş ruxsati) uşbu sozlamadan qatʼi "
+"nazar har doim har safar söraladi.</p>\n"
+"</body></html>"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, defaultPermissionPolicy)
+#: kcms/permissions/permissions.ui:37
+#, kde-format
+msgid "Ask every time"
+msgstr "Har safar söraş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, defaultPermissionPolicy)
+#: kcms/permissions/permissions.ui:42
+#, kde-format
+msgid "Only ask once per session"
+msgstr "Seansda faqat bir marta söraş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, defaultPermissionPolicy)
+#: kcms/permissions/permissions.ui:47
+#, kde-format
+msgid "Only ask once"
+msgstr "Faqat bir marta söraş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: kcms/permissions/permissions.ui:58
+#, kde-format
+msgid "Existing permissions"
+msgstr "Mavjud ruxsatlar"
+
+#. i18n: ectx: property (text), widget (QPushButton, resetAllPermissionsBtn)
+#: kcms/permissions/permissions.ui:79
+#, kde-format
+msgid "Reset all permissions"
+msgstr "Barça ruxsatlarni tiklaş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, groupByOrigin)
+#: kcms/permissions/permissions.ui:103
+#, kde-format
+msgid "By origin"
+msgstr "Manba böyiça"
+
+#. i18n: ectx: property (text), widget (QRadioButton, groupByType)
+#: kcms/permissions/permissions.ui:113
+#, kde-format
+msgid "By type"
+msgstr "Turi böyiça"
+
+#: src/about/konq_aboutpage.cpp:84
+#, kde-format
+msgctxt "KDE 4 tag line"
+msgid "Be free."
+msgstr "Erkin böling."
+
+#: src/about/konq_aboutpage.cpp:89
+#, kde-format
+msgid "Konqueror is a web browser, file manager and universal document viewer."
+msgstr "Konqueror — veb-brauzer, fayl menejeri va universal hujjat köruvçisi."
+
+#: src/about/konq_aboutpage.cpp:94
+#, kde-format
+msgctxt ""
+"Link that points to the first page of the Konqueror 'about page', Starting "
+"Points contains links to Home, Network Folders, Trash, etc."
+msgid "Starting Points"
+msgstr "Boşlanğiç nuqtalar"
+
+#: src/about/konq_aboutpage.cpp:138 src/about/konq_aboutpage.cpp:192
+#: src/about/konq_aboutpage.cpp:246 src/about/konq_aboutpage.cpp:333
+#, kde-format
+msgid "Introduction"
+msgstr "Kiriş"
+
+#: src/about/konq_aboutpage.cpp:139 src/about/konq_aboutpage.cpp:193
+#: src/about/konq_aboutpage.cpp:247 src/about/konq_aboutpage.cpp:334
+#, kde-format
+msgid "Tips"
+msgstr "Maslahatlar"
+
+#: src/about/konq_aboutpage.cpp:144
+#, kde-format
+msgid "Home Folder"
+msgstr "Uy jildi"
+
+#: src/about/konq_aboutpage.cpp:145
+#, kde-format
+msgid "Your personal files"
+msgstr "Şaxsiy fayllaringiz"
+
+#: src/about/konq_aboutpage.cpp:148
+#, kde-format
+msgid "Trash"
+msgstr "Çiqindi qutisi"
+
+#: src/about/konq_aboutpage.cpp:149
+#, kde-format
+msgid "Browse and restore the trash"
+msgstr "Çiqindini köriş va tiklaş"
+
+#: src/about/konq_aboutpage.cpp:152
+#, kde-format
+msgid "Network Folders"
+msgstr "Tarmoq jildlari"
+
+#: src/about/konq_aboutpage.cpp:153
+#, kde-format
+msgid "Shared files and folders"
+msgstr "Ulaşilgan fayl va jildlar"
+
+#: src/about/konq_aboutpage.cpp:156
+#, kde-format
+msgid "Bookmarks"
+msgstr "Xatçöplar"
+
+#: src/about/konq_aboutpage.cpp:157
+#, kde-format
+msgid "Quick access to your bookmarks"
+msgstr "Xatçöplaringizga tezkor kiriş"
+
+#: src/about/konq_aboutpage.cpp:160
+#, kde-format
+msgid "Next: An Introduction to Konqueror"
+msgstr "Keyingisi: Konqueror’ga kiriş"
+
+#: src/about/konq_aboutpage.cpp:161 src/about/konq_aboutpage.cpp:212
+#: src/about/konq_aboutpage.cpp:277
+#, kde-format
+msgctxt "link to the speed dial"
+msgid "Speed Dial"
+msgstr "Tezkor kiriş (Speed Dial)"
+
+#: src/about/konq_aboutpage.cpp:163
+#, kde-format
+msgid "Search the Web"
+msgstr "Vebda qidiriş"
+
+#: src/about/konq_aboutpage.cpp:194
+#, kde-format
+msgid ""
+"Konqueror makes working with and managing your files easy. You can browse "
+"both local and networked folders while enjoying advanced features such as "
+"the powerful sidebar and file previews."
+msgstr ""
+"Konqueror fayllaringiz bilan işlaş va ularni boşqarişni osonlaştiradi. Kuçli "
+"yon panel va fayllarni oldindan köriş kabi ilğor imkoniyatlardan bahramand "
+"bölib, ham mahalliy, ham tarmoq jildlarini körişingiz mumkin."
+
+#: src/about/konq_aboutpage.cpp:198
+#, kde-format
+msgid ""
+"Konqueror is also a full featured and easy to use web browser which you can "
+"use to explore the Internet. Enter the address (e.g. <a href=\"http://www."
+"kde.org\">http://www.kde.org</a>) of a web page you would like to visit in "
+"the location bar and press Enter, or choose an entry from the Bookmarks menu."
+msgstr ""
+"Konqueror şuningdek Internetni keziş uçun işlatişingiz mumkin bölgan töliq "
+"funksiyali va foydalanişga qulay veb-brauzerdir. Joylaşuv paneliga taşrif "
+"buyurmoqçi bölgan veb-sahifa manzilini (masalan, <a href=\"http://www.kde.org"
+"\">http://www.kde.org</a>) kiriting va Enter tugmasini bosing yoki Xatçöplar "
+"menyusidan yozuvni tanlang."
+
+#: src/about/konq_aboutpage.cpp:203
+#, kde-format
+msgid ""
+"To return to the previous location, press the back button <img width='16' "
+"height='16' src=\"%1\"></img> in the toolbar. "
+msgstr ""
+"Oldingi joylaşuvga qaytiş uçun asboblar panelidagi orqaga tugmasini <img "
+"width='16' height='16' src=\"%1\"></img> bosing. "
+
+#: src/about/konq_aboutpage.cpp:206
+#, kde-format
+msgid ""
+"To quickly go to your Home folder press the home button <img width='16' "
+"height='16' src=\"%1\"></img>."
+msgstr ""
+"Uy jildingizga tezda ötiş uçun uy tugmasini <img width='16' height='16' src="
+"\"%1\"></img> bosing."
+
+#: src/about/konq_aboutpage.cpp:208
+#, kde-format
+msgid ""
+"For more detailed documentation on Konqueror click <a href=\"%1\">here</a>."
+msgstr ""
+"Konqueror haqida batafsilroq hujjatlar uçun <a href=\"%1\">şu yerga</a> "
+"bosing."
+
+#: src/about/konq_aboutpage.cpp:211
+#, kde-format
+msgid "Next: Tips & Tricks"
+msgstr "Keyingisi: Maslahatlar va hiylalar"
+
+#: src/about/konq_aboutpage.cpp:248
+#, kde-format
+msgid "Tips & Tricks"
+msgstr "Maslahatlar va hiylalar"
+
+#: src/about/konq_aboutpage.cpp:249
+#, kde-format
+msgid ""
+"Use Web-Shortcuts: by typing \"gg: KDE\" one can search the Internet, using "
+"Google, for the search phrase \"KDE\". There are a lot of Web-Shortcuts "
+"predefined to make searching for software or looking up certain words in an "
+"encyclopedia a breeze. You can even <a href=\"%1\">create your own</a> Web-"
+"Shortcuts."
+msgstr ""
+"Veb-qisqartmalardan foydalaning: \"gg: KDE\" deb teriş orqali Google "
+"yordamida Internetda \"KDE\" qidiruv iborasini qidiriş mumkin. Dasturlarni "
+"qidiriş yoki ensiklopediyada maʼlum sözlarni izlaşni osonlaştiriş uçun "
+"köplab veb-qisqartmalar oldindan belgilangan. Hatto <a href="
+"\"%1\">özingiznikini yaratişingiz</a> ham mumkin."
+
+#: src/about/konq_aboutpage.cpp:254
+#, kde-format
+msgid ""
+"When you want to paste a new address into the Location toolbar you might "
+"want to clear the current entry by pressing the black arrow with the white "
+"cross <img width='16' height='16' src=\"%1\"></img> in the toolbar."
+msgstr ""
+"Joylaşuv asboblar paneliga yangi manzil qöymoqçi bölganingizda, asboblar "
+"panelidagi oq xoçli qora öqni <img width='16' height='16' src=\"%1\"></img> "
+"bosiş orqali joriy yozuvni tozalaşingiz mumkin."
+
+#: src/about/konq_aboutpage.cpp:258
+#, kde-format
+msgid ""
+"To create a link on your desktop pointing to the current page, simply drag "
+"the icon (favicon) that is to the left of the Location toolbar, drop it on "
+"to the desktop, and choose \"Icon\"."
+msgstr ""
+"Iş stolingizda joriy sahifaga işora qiluvçi havola yaratiş uçun şunçaki "
+"Joylaşuv asboblar panelining çap tomonidagi nişonçani (favicon) surib iş "
+"stoliga taşlang va \"Nişonça\" ni tanlang."
+
+#: src/about/konq_aboutpage.cpp:261
+#, kde-format
+msgid ""
+"You can also find <img width='16' height='16' src=\"%1\" /> \"Full-Screen "
+"Mode\" in the Settings menu. This feature is very useful for \"Talk\" "
+"sessions."
+msgstr ""
+"Şuningdek, Sozlamalar menyusida <img width='16' height='16' src=\"%1\" /> "
+"\"Töliq ekran rejimi\" ni topişingiz mumkin. Bu funksiya taqdimotlar uçun "
+"juda foydali."
+
+#: src/about/konq_aboutpage.cpp:264
+#, kde-format
+msgid ""
+"Divide et impera (lat. \"Divide and conquer\") - by splitting a window into "
+"two parts (e.g. Window -> <img width='16' height='16' src=\"%1\" /> Split "
+"View Left/Right) you can make Konqueror appear the way you like."
+msgstr ""
+"Divide et impera (lot. \"Bölib taşla va hukmronlik qil\") — oynani ikki "
+"qismga böliş orqali (masalan, Oyna -> <img width='16' height='16' src="
+"\"%1\" /> Körinişni çap/öngga böliş) Konqueror’ni özingiz xohlagandek "
+"körsatişingiz mumkin."
+
+#: src/about/konq_aboutpage.cpp:267
+#, kde-format
+msgid ""
+"Use the <a href=\"%1\">user-agent</a> feature if the website you are "
+"visiting asks you to use a different browser (and do not forget to send a "
+"complaint to the webmaster!)"
+msgstr ""
+"Agar siz taşrif buyurayotgan veb-sayt boşqa brauzerdan foydalanişni sörasa, "
+"<a href=\"%1\">user-agent</a> funksiyasidan foydalaning (va veb-masterga "
+"şikoyat yuborişni unutmang!)"
+
+#: src/about/konq_aboutpage.cpp:270
+#, kde-format
+msgid ""
+"The <img width='16' height='16' src=\"%1\"></img> History in your Sidebar "
+"ensures that you can keep track of the pages you have visited recently."
+msgstr ""
+"Yon panelingizdagi <img width='16' height='16' src=\"%1\"></img> Tarix "
+"yaqinda taşrif buyurgan sahifalaringizni kuzatib borişingizni taʼminlaydi."
+
+#: src/about/konq_aboutpage.cpp:272
+#, kde-format
+msgid ""
+"Advanced users will appreciate the Konsole which you can embed into "
+"Konqueror (Settings -> <img width='16' height='16' SRC=\"%1\"></img> Show "
+"Terminal Emulator)."
+msgstr ""
+"Ilğor foydalanuvçilar Konqueror içiga qöyişingiz mumkin bölgan Konsole’ni "
+"qadrlaydilar (Sozlamalar -> <img width='16' height='16' SRC=\"%1\"></img> "
+"Terminal emulyatorini körsatiş)."
+
+#: src/about/konq_aboutpage.cpp:291
+#, kde-format
+msgid "Installed Plugins"
+msgstr "Örnatilgan plaginlar"
+
+#: src/about/konq_aboutpage.cpp:292
+#, kde-format
+msgid "<td>Plugin</td><td>Description</td><td>File</td><td>Types</td>"
+msgstr "<td>Plagin</td><td>Tavsif</td><td>Fayl</td><td>Turlar</td>"
+
+#: src/about/konq_aboutpage.cpp:293
+#, kde-format
+msgid "Installed"
+msgstr "Örnatilgan"
+
+#: src/about/konq_aboutpage.cpp:294
+#, kde-format
+msgid "<td>Mime Type</td><td>Description</td><td>Suffixes</td><td>Plugin</td>"
+msgstr "<td>MIME turi</td><td>Tavsif</td><td>Suffikslar</td><td>Plagin</td>"
+
+#: src/about/konq_aboutpage.cpp:335
+#, kde-format
+msgid "Speed Dial"
+msgstr "Tezkor kiriş (Speed Dial)"
+
+#: src/actondownloadedfilebar.cpp:91
+#, kde-format
+msgctxt "@label:part of the text: 'url' was saved as 'file'"
+msgid "was saved as"
+msgstr "sifatida saqlandi:"
+
+#: src/actondownloadedfilebar.cpp:123
+#, kde-format
+msgctxt "@label location where a remote URL was downloaded"
+msgid "<tt>%1</tt> was saved as <tt>%2</tt>"
+msgstr "<tt>%1</tt> <tt>%2</tt> sifatida saqlandi"
+
+#: src/actondownloadedfilebar.cpp:144 src/actondownloadedfilebar.cpp:169
+#, kde-format
+msgctxt "@action:inmenu Open downloaded file choosing application"
+msgid "Open With..."
+msgstr "Bilan oçiş..."
+
+#: src/actondownloadedfilebar.cpp:149
+#, kde-format
+msgctxt "@action:inmenu Open downloaded file"
+msgid "Open"
+msgstr "Oçiş"
+
+#: src/actondownloadedfilebar.cpp:158
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open &with %1"
+msgstr "%1 &bilan oçiş"
+
+#: src/actondownloadedfilebar.cpp:187
+#, kde-format
+msgctxt "@action:button"
+msgid "Show in new tab"
+msgstr "Yangi varaqda körsatiş"
+
+#: src/actondownloadedfilebar.cpp:187
+#, kde-format
+msgctxt "@action:button"
+msgid "Show here"
+msgstr "Şu yerda körsatiş"
+
+#: src/actondownloadedfilebar.cpp:203
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show &with %1"
+msgstr "%1 &bilan körsatiş"
+
+#: src/actondownloadedfilebar.cpp:231
+#, kde-format
+msgctxt "@action:button Display the folder which contains the downloaded file"
+msgid "Show containing folder"
+msgstr "Saqlovçi jildni körsatiş"
+
+#: src/actondownloadedfilebar.cpp:232
+#, kde-format
+msgctxt ""
+"@action:menu Display the folder which contains the downloaded file in a new "
+"tab"
+msgid "Show containing folder in new tab"
+msgstr "Saqlovçi jildni yangi varaqda körsatiş"
+
+#: src/actondownloadedfilebar.cpp:233
+#, kde-format
+msgctxt ""
+"@action:menu Display the folder which contains the downloaded file in this "
+"tab"
+msgid "Show containing folder here"
+msgstr "Saqlovçi jildni uşbu varaqda körsatiş"
+
+#: src/capturesourcechooserdlg.cpp:27
+#, kde-format
+msgid ""
+"Do you want to allow <tt>%1</tt> to capture the contents of your screen?"
+msgstr ""
+"<tt>%1</tt> ga ekraningiz tarkibini yozib olişga ruxsat berişni xohlaysizmi?"
+
+#: src/capturesourcechooserdlg.cpp:29
+#, kde-format
+msgctxt "Choose to share a screen"
+msgid "Share Screen"
+msgstr "Ekranni ulaşiş"
+
+#: src/capturesourcechooserdlg.cpp:31
+#, kde-format
+msgctxt "Choose to share a window"
+msgid "Share Window"
+msgstr "Oynani ulaşiş"
+
+#: src/capturesourcechooserdlg.cpp:35
+#, kde-format
+msgctxt "Don't share any part of the screen"
+msgid "Share nothing"
+msgstr "Heç narsani ulaşmaslik"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, WebEngine::CaptureSourceChooserDlg)
+#: src/capturesourcechooserdlg.ui:14
+#, kde-format
+msgid "Choose Capture Source"
+msgstr "Yozib oliş manbasini tanlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: src/capturesourcechooserdlg.ui:20
+#, kde-format
+msgid "Which part of your screen do you want to share?"
+msgstr "Ekraningizning qaysi qismini ulaşişni xohlaysiz?"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: src/capturesourcechooserdlg.ui:44
+#, kde-format
+msgid "Window"
+msgstr "Oyna"
+
+#. i18n: ectx: property (placeholderText), widget (QComboBox, windowCombo)
+#: src/capturesourcechooserdlg.ui:51
+#, kde-format
+msgid "Choose window"
+msgstr "Oynani tanlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, Screen)
+#: src/capturesourcechooserdlg.ui:75
+#, kde-format
+msgid "Screen"
+msgstr "Ekran"
+
+#. i18n: ectx: property (placeholderText), widget (QComboBox, screenCombo)
+#: src/capturesourcechooserdlg.ui:82
+#, kde-format
+msgid "Choose screen"
+msgstr "Ekranni tanlaş"
+
+#: src/choosepagesaveformatdlg.cpp:37
+#, kde-format
+msgid ""
+"The page will be saved as a single HTML file. Only the text of the page will "
+"be saved. External resources such as images won't be saved"
+msgstr ""
+"Sahifa bitta HTML fayl sifatida saqlanadi. Faqat sahifa matni saqlanadi. "
+"Rasmlar kabi taşqi resurslar saqlanmaydi"
+
+#: src/choosepagesaveformatdlg.cpp:40
+#, kde-format
+msgid ""
+"The page will be saved as an HTML file. Any external resources the page "
+"requires, such as images, will be saved inside an apposite directory"
+msgstr ""
+"Sahifa HTML fayl sifatida saqlanadi. Sahifa talab qiladigan rasmlar kabi har "
+"qanday taşqi resurslar tegişli jild içida saqlanadi"
+
+#: src/choosepagesaveformatdlg.cpp:43
+#, kde-format
+msgid ""
+"The page will be saved as a MTHML file which contains both the text of the "
+"page and any external resources it requires, such as images. "
+"<br><strong>Note</strong>: not all browsers are able to display this kind of "
+"files"
+msgstr ""
+"Sahifa ham sahifa matnini, ham u talab qiladigan rasmlar kabi har qanday "
+"taşqi resurslarni öz içiga olgan MHTML fayl sifatida saqlanadi. "
+"<br><strong>Eslatma</strong>: barça brauzerlar ham bunday turdagi fayllarni "
+"körsata olmaydi"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, ChoosePageSaveFormatDlg)
+#: src/choosepagesaveformatdlg.ui:14
+#, kde-format
+msgid "Choose Save Format"
+msgstr "Saqlaş formatini tanlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: src/choosepagesaveformatdlg.ui:20
+#, kde-format
+msgid "How would you like to save the page?"
+msgstr "Sahifani qanday saqlaşni xohlaysiz?"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_singleHTMLPage)
+#: src/choosepagesaveformatdlg.ui:27
+#, kde-format
+msgid "As an HTML file &without external resources"
+msgstr "Taşqi resurslarsiz HTML fayl &sifatida"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_asDirectory)
+#: src/choosepagesaveformatdlg.ui:37
+#, kde-format
+msgid "As a &complete HTML page"
+msgstr "&Töliq HTML sahifa sifatida"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_asMHTMLPage)
+#: src/choosepagesaveformatdlg.ui:44
+#, kde-format
+msgid "As a &MHTML file"
+msgstr "&MHTML fayl sifatida"
+
+#. i18n: ectx: property (text), widget (QLabel, m_info)
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: src/choosepagesaveformatdlg.ui:57 src/webenginepartcertificateerrordlg.ui:23
+#, kde-format
+msgid "TextLabel"
+msgstr "Matn yorliği"
+
+#: src/cookies/cookiealertdlg.cpp:22
+#, kde-format
+msgctxt "@label the cookie expires when the browser session ends"
+msgid "End of Session"
+msgstr "Seans oxirida"
+
+#: src/cookies/cookiealertdlg.cpp:29
+#, kde-format
+msgctxt "@label exposure string - the cookie may only be used by https servers"
+msgid "Secure servers only"
+msgstr "Faqat xavfsiz serverlar"
+
+#: src/cookies/cookiealertdlg.cpp:31
+#, kde-format
+msgctxt ""
+"@label exposure string - the cookie may be used by https servers AND client-"
+"side javascripts"
+msgid "Secure servers, page scripts"
+msgstr "Xavfsiz serverlar, sahifa skriptlari"
+
+#: src/cookies/cookiealertdlg.cpp:35
+#, kde-format
+msgctxt "@label exposure string - the cookie may only be used by http servers"
+msgid "Servers"
+msgstr "Serverlar"
+
+#: src/cookies/cookiealertdlg.cpp:37
+#, kde-format
+msgctxt ""
+"@label exposure string - the cookie may be used by http servers AND client-"
+"side javascripts"
+msgid "Servers, page scripts"
+msgstr "Serverlar, sahifa skriptlari"
+
+#: src/cookies/cookiealertdlg.cpp:41
+#, kde-format
+msgctxt "@label accept cookie"
+msgid "Accept"
+msgstr "Qabul qiliş"
+
+#: src/cookies/cookiealertdlg.cpp:42
+#, kde-format
+msgctxt "@label accept cookie for this session only"
+msgid "Accept for this session"
+msgstr "Uşbu seans uçun qabul qiliş"
+
+#: src/cookies/cookiealertdlg.cpp:45
+#, kde-format
+msgctxt "@label reject cookie"
+msgid "Reject"
+msgstr "Rad etiş"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, CookieAlertDlg)
+#: src/cookies/cookiealertdlg.ui:14
+#, kde-format
+msgid "CookieAlertDlg"
+msgstr "CookieAlertDlg"
+
+#. i18n: ectx: property (text), widget (QLabel, header)
+#: src/cookies/cookiealertdlg.ui:20
+#, no-c-format, kde-format
+msgid ""
+"<html><head/><body><p>You received a cookie from %1</p><p>Do you want to "
+"accept or reject this cookie?</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Siz %1 dan kuki oldingiz</p><p>Uşbu kukini qabul "
+"qilişni yoki rad etişni xohlaysizmi?</p></body></html>"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: src/cookies/cookiealertdlg.ui:30
+#, kde-format
+msgid "Cookie details"
+msgstr "Kuki tafsilotlari"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: src/cookies/cookiealertdlg.ui:36
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: src/cookies/cookiealertdlg.ui:50
+#, kde-format
+msgid "Value"
+msgstr "Qiymat"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: src/cookies/cookiealertdlg.ui:64
+#, kde-format
+msgid "Expires"
+msgstr "Muddati tugaydi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: src/cookies/cookiealertdlg.ui:78
+#, kde-format
+msgid "Path"
+msgstr "Qöyiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: src/cookies/cookiealertdlg.ui:99
+#, kde-format
+msgid "Exposure"
+msgstr "Ekspozitsiya"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: src/cookies/cookiealertdlg.ui:113
+#, kde-format
+msgid "Domain"
+msgstr "Domen"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: src/cookies/cookiealertdlg.ui:123
+#, kde-format
+msgid "Apply choice to"
+msgstr "Tanlovni qöllaş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, applyToThis)
+#: src/cookies/cookiealertdlg.ui:129
+#, kde-format
+msgid "Only this cookie"
+msgstr "Faqat uşbu kuki"
+
+#. i18n: ectx: property (text), widget (QRadioButton, applyToDomain)
+#: src/cookies/cookiealertdlg.ui:136
+#, kde-format
+msgid "All cookies from this domain"
+msgstr "Uşbu domendagi barça kukilar"
+
+#. i18n: ectx: property (text), widget (QRadioButton, applyToAll)
+#: src/cookies/cookiealertdlg.ui:143
+#, kde-format
+msgid "All cookies"
+msgstr "Barça kukilar"
+
+#: src/schemehandlers/errorschemehandler.cpp:97
+#, kde-format
+msgid ""
+"<html><body><h3>Unable to display error message</h3><p>The error template "
+"file <em>error.html</em> could not be found.</p></body></html>"
+msgstr ""
+"<html><body><h3>Xato xabarini körsatib bölmadi</h3><p>Xato şabloni fayli "
+"<em>error.html</em> topilmadi.</p></body></html>"
+
+#: src/schemehandlers/errorschemehandler.cpp:106
+#, kde-format
+msgid "The requested operation could not be completed"
+msgstr "Söralgan amalni bajarib bölmadi"
+
+#: src/schemehandlers/errorschemehandler.cpp:113
+#, kde-format
+msgid "Technical Reason: %1"
+msgstr "Texnik sabab: %1"
+
+#: src/schemehandlers/errorschemehandler.cpp:118
+#, kde-format
+msgid "Details of the Request:"
+msgstr "Sörov tafsilotlari:"
+
+#. i18n, and once for HTML.
+#: src/schemehandlers/errorschemehandler.cpp:121
+#, kde-format
+msgid "URL: %1"
+msgstr "URL: %1"
+
+#. i18n, and once for HTML.
+#: src/schemehandlers/errorschemehandler.cpp:127
+#, kde-format
+msgid "Protocol: %1"
+msgstr "Protokol: %1"
+
+#: src/schemehandlers/errorschemehandler.cpp:131
+#, kde-format
+msgid "Date and Time: %1"
+msgstr "Sana va vaqt: %1"
+
+#. i18n, and once for HTML.
+#: src/schemehandlers/errorschemehandler.cpp:135
+#, kde-format
+msgid "Additional Information: %1"
+msgstr "Qöşimça maʼlumot: %1"
+
+#: src/schemehandlers/errorschemehandler.cpp:137
+#, kde-format
+msgid "Description:"
+msgstr "Tavsifi:"
+
+#: src/schemehandlers/errorschemehandler.cpp:144
+#, kde-format
+msgid "Possible Causes:"
+msgstr "Mumkin bölgan sabablar:"
+
+#: src/schemehandlers/errorschemehandler.cpp:152
+#, kde-format
+msgid "Possible Solutions:"
+msgstr "Mumkin bölgan yeçimlar:"
+
+#: src/schemehandlers/errorschemehandler.cpp:158
+#, kde-format
+msgid "Error: %1"
+msgstr "Xato: %1"
+
+#: src/settings/webenginesettings.cpp:898
+#, kde-format
+msgid "Filter error"
+msgstr "Filtr xatosi"
+
+#: src/spellcheckermanager.cpp:98
+#, kde-format
+msgid "Spelling"
+msgstr "Imlo"
+
+#: src/spellcheckermanager.cpp:102
+#, kde-format
+msgid "Spell Checking Enabled"
+msgstr "Imloni tekşiriş yoqilgan"
+
+#: src/spellcheckermanager.cpp:120
+#, kde-format
+msgid "&Languages"
+msgstr "&Tillar"
+
+#. i18n: ectx: property (text), widget (QCheckBox, showPasswords)
+#: src/ui/credentialsdetailswidget.ui:34
+#, kde-format
+msgid "&Show passwords"
+msgstr "&Parollarni körsatiş"
+
+#: src/ui/featurepermissionbar.cpp:22
+#, kde-format
+msgctxt "@action:deny permission"
+msgid "&Deny permission"
+msgstr "Ruxsatni &rad etiş"
+
+#: src/ui/featurepermissionbar.cpp:26
+#, kde-format
+msgctxt "@action:grant permission"
+msgid "&Grant permission"
+msgstr "Ruxsat &beriş"
+
+#: src/ui/featurepermissionbar.cpp:51
+#, kde-format
+msgid ""
+"<html><b>%1</b> would like to access your microphone and other audio capture "
+"devices"
+msgstr ""
+"<html><b>%1</b> mikrofoningizga va boşqa audio yozib oliş qurilmalaringizga "
+"kirişni xohlaydi"
+
+#: src/ui/featurepermissionbar.cpp:53
+#, kde-format
+msgid ""
+"<html><b>%1</b> would like to access your camera and other video capture "
+"devices"
+msgstr ""
+"<html><b>%1</b> kamerangizga va boşqa video yozib oliş qurilmalaringizga "
+"kirişni xohlaydi"
+
+#: src/ui/featurepermissionbar.cpp:55
+#, kde-format
+msgid ""
+"<html><b>%1</b> would like to access to your microphone, camera and other "
+"audio and video capture devices"
+msgstr ""
+"<html><b>%1</b> mikrofoningiz, kamerangiz va boşqa audio hamda video yozib "
+"oliş qurilmalaringizga kirişni xohlaydi"
+
+#: src/ui/featurepermissionbar.cpp:57
+#, kde-format
+msgid "<html><b>%1</b> would like to record your screen"
+msgstr "<html><b>%1</b> ekraningizni yozib olişni xohlaydi"
+
+#: src/ui/featurepermissionbar.cpp:59
+#, kde-format
+msgid "<html><b>%1</b> would like to record your screen and your audio"
+msgstr "<html><b>%1</b> ekraningiz va audioingizni yozib olişni xohlaydi"
+
+#: src/ui/featurepermissionbar.cpp:61
+#, kde-format
+msgid "<html><b>%1</b> would like to lock your mouse inside the web page"
+msgstr "<html><b>%1</b> siçqonçangizni veb-sahifa içida qulflaşni xohlaydi"
+
+#: src/ui/featurepermissionbar.cpp:63
+#, kde-format
+msgid "<html><b>%1</b> would like to send you notifications"
+msgstr "<html><b>%1</b> sizga bildirişnomalar yuborişni xohlaydi"
+
+#: src/ui/featurepermissionbar.cpp:65
+#, kde-format
+msgid ""
+"<html><b>%1</b> would like to access information about your current physical "
+"location"
+msgstr ""
+"<html><b>%1</b> joriy jismoniy joylaşuvingiz haqidagi maʼlumotlarga kirişni "
+"xohlaydi"
+
+#: src/ui/featurepermissionbar.cpp:67
+#, kde-format
+msgid "<html><b>%1</b> would like to access your clipboard"
+msgstr "<html><b>%1</b> almaşuv buferingizga kirişni xohlaydi"
+
+#: src/ui/featurepermissionbar.cpp:69
+#, kde-format
+msgid ""
+"<html><b>%1</b> would like to access the fonts installed on your machine"
+msgstr "<html><b>%1</b> maşinangizda örnatilgan şriftlarga kirişni xohlaydi"
+
+#: src/ui/featurepermissionbar.cpp:71
+#, kde-format
+msgid "<html><b>%1</b> would like to do something we don't know about"
+msgstr "<html><b>%1</b> biz bilmagan biror narsa qilişni xohlaydi"
+
+#: src/ui/passwordbar.cpp:28
+#, kde-format
+msgctxt "@action:remember password"
+msgid "&Remember"
+msgstr "&Eslab qoliş"
+
+#: src/ui/passwordbar.cpp:32
+#, kde-format
+msgctxt "@action:never for this site"
+msgid "Ne&ver for this site"
+msgstr "Bu sayt uçun &heç qaçon"
+
+#: src/ui/passwordbar.cpp:36
+#, kde-format
+msgctxt "@action:not now"
+msgid "N&ot now"
+msgstr "&Hozir emas"
+
+#: src/ui/passwordbar.cpp:40 src/ui/passwordbar.cpp:124
+#, kde-format
+msgctxt "@action:display details about credentials to store"
+msgid "&Show details"
+msgstr "Tafsilotlarni &körsatiş"
+
+#: src/ui/passwordbar.cpp:122
+#, kde-format
+msgctxt "@action:hide details about credentials to store"
+msgid "&Hide details"
+msgstr "Tafsilotlarni &yaşiriş"
+
+#: src/ui/searchbar.cpp:38
+#, kde-format
+msgid "Find..."
+msgstr "Topiş..."
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, closeButton)
+#: src/ui/searchbar.ui:23
+#, kde-format
+msgid "Close the search bar"
+msgstr "Qidiruv panelini yopiş"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, nextButton)
+#: src/ui/searchbar.ui:49
+#, kde-format
+msgid "Find the next match for the current search phrase"
+msgstr "Joriy qidiruv iborasi uçun keyingi moslikni topiş"
+
+#. i18n: ectx: property (text), widget (QToolButton, nextButton)
+#: src/ui/searchbar.ui:52
+#, kde-format
+msgid "&Next"
+msgstr "&Keyingi"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, previousButton)
+#. i18n: ectx: property (toolTip), widget (QPushButton, optionsButton)
+#: src/ui/searchbar.ui:68 src/ui/searchbar.ui:84
+#, kde-format
+msgid "Find the previous match for the current search phrase"
+msgstr "Joriy qidiruv iborasi uçun oldingi moslikni topiş"
+
+#. i18n: ectx: property (text), widget (QToolButton, previousButton)
+#: src/ui/searchbar.ui:71
+#, kde-format
+msgid "&Previous"
+msgstr "&Oldingi"
+
+#. i18n: ectx: property (text), widget (QPushButton, optionsButton)
+#: src/ui/searchbar.ui:87
+#, kde-format
+msgid "&Options"
+msgstr "&Parametrlar"
+
+#. i18n: ectx: property (text), item, widget (QPushButton, optionsButton)
+#: src/ui/searchbar.ui:116
+#, kde-format
+msgid "&Match Case"
+msgstr "&Registrga moslaş"
+
+#. i18n: ectx: property (text), item, widget (QPushButton, optionsButton)
+#: src/ui/searchbar.ui:127
+#, kde-format
+msgid "&Search As You Type"
+msgstr "&Terilayotganda qidiriş"
+
+#. i18n: ectx: property (text), item, widget (QPushButton, optionsButton)
+#: src/ui/searchbar.ui:135
+#, kde-format
+msgid "&Highlight All Matches"
+msgstr "Barça mosliklarni &yoritiş"
+
+#. i18n: ectx: property (toolTip), item, widget (QPushButton, optionsButton)
+#: src/ui/searchbar.ui:138
+#, kde-format
+msgid "Highlight Matches"
+msgstr "Mosliklarni yoritiş"
+
+#: src/wallet/webenginewallet.cpp:105
+#, kde-format
+msgctxt "Web field with type 'text'"
+msgid "text"
+msgstr "matn"
+
+#: src/wallet/webenginewallet.cpp:106
+#, kde-format
+msgctxt "Web field with type 'password'"
+msgid "password"
+msgstr "parol"
+
+#: src/wallet/webenginewallet.cpp:107
+#, kde-format
+msgctxt "Web field with type 'e-mail'"
+msgid "e-mail"
+msgstr "e-poçta"
+
+#: src/wallet/webenginewallet.cpp:108
+#, kde-format
+msgctxt "Web field with type different from 'text', 'password' or 'e-mail'"
+msgid "other"
+msgstr "boşqa"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, WebEngineCustomizeCacheableFieldsDlg)
+#: src/webenginecustomizecacheablefieldsdlg.ui:14
+#, kde-format
+msgid "Customize Fields To Store"
+msgstr "Saqlanadigan maydonlarni sozlaş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, showPasswords)
+#: src/webenginecustomizecacheablefieldsdlg.ui:41
+#, kde-format
+msgid "Switch between displaying passwords or placeholders"
+msgstr "Parollarni yoki örin egallovçilarni körsatiş örtaşida almaşiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, showPasswords)
+#: src/webenginecustomizecacheablefieldsdlg.ui:44
+#, kde-format
+msgid "Show &passwords"
+msgstr "&Parollarni körsatiş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, showDetails)
+#: src/webenginecustomizecacheablefieldsdlg.ui:64
+#, kde-format
+msgid "Show advanced information about the fields"
+msgstr "Maydonlar haqida kengaytirilgan maʼlumotlarni körsatiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, showDetails)
+#: src/webenginecustomizecacheablefieldsdlg.ui:67
+#, kde-format
+msgid "Show field &details"
+msgstr "Maydon &tafsilotlarini körsatiş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: src/webenginecustomizecacheablefieldsdlg.ui:89
+#, kde-format
+msgid "Available &fields"
+msgstr "Mavjud &maydonlar"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, immediatelyCacheData)
+#: src/webenginecustomizecacheablefieldsdlg.ui:101
+#, kde-format
+msgid "Store form data in KWallet when closing the dialog"
+msgstr "Oynani yopayotganda forma maʼlumotlarini KWallet’da saqlaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, immediatelyCacheData)
+#: src/webenginecustomizecacheablefieldsdlg.ui:104
+#, kde-format
+msgid "&Store the contents of selected fields when closing the dialog"
+msgstr "Oynani yopayotganda tanlangan maydonlar tarkibini &saqlaş"
+
+#: src/webenginepage.cpp:220
+#, kde-format
+msgid "The download manager (%1) could not be found in your installation."
+msgstr "Yuklab oliş menejeri (%1) örnatmangizda topilmadi."
+
+#: src/webenginepage.cpp:221
+#, kde-format
+msgid ""
+"Try to reinstall it and make sure that it is available in $PATH. \n"
+"\n"
+"The integration will be disabled."
+msgstr ""
+"Uni qayta örnatişga harakat qiling va $PATH da mavjudligiga işonç hosil "
+"qiling. \n"
+"\n"
+"Integratsiya öçiriladi."
+
+#: src/webenginepage.cpp:622
+#, kde-format
+msgid ""
+"Warning: This is a secure form but it is attempting to send your data back "
+"unencrypted.\n"
+"A third party may be able to intercept and view this information.\n"
+"Are you sure you want to send the data unencrypted?"
+msgstr ""
+"Ogohlantiriş: Bu xavfsiz forma, lekin u maʼlumotlaringizni şifrlanmagan "
+"holda qayta yuborişga urinmoqda.\n"
+"Uçinçi tomon uşbu maʼlumotlarni tutib olişi va körişi mumkin.\n"
+"Ma’lumotlarni şifrlanmagan holda yuborişga işonçingiz komilmi?"
+
+#: src/webenginepage.cpp:629 src/webenginepage.cpp:640
+#, kde-format
+msgid "Network Transmission"
+msgstr "Tarmoq uzatişi"
+
+#: src/webenginepage.cpp:630
+#, kde-format
+msgid "&Send Unencrypted"
+msgstr "Şifrlanmagan holda &yuboriş"
+
+#: src/webenginepage.cpp:637
+#, kde-format
+msgid ""
+"This site is attempting to submit form data via email.\n"
+"Do you want to continue?"
+msgstr ""
+"Uşbu sayt forma maʼlumotlarini elektron poçta orqali yuborişga urinmoqda.\n"
+"Davom etişni xohlaysizmi?"
+
+#: src/webenginepage.cpp:641
+#, kde-format
+msgid "&Send Email"
+msgstr "Elektron poçta &yuboriş"
+
+#: src/webenginepage.cpp:692
+#, kde-format
+msgid ""
+"<qt>Do you want to allow this site to attach the following files to the "
+"email message?</qt>"
+msgstr ""
+"<qt>Uşbu saytga quyidagi fayllarni elektron poçta xabariga biriktirişga "
+"ruxsat berişni xohlaysizmi?</qt>"
+
+#: src/webenginepage.cpp:694
+#, kde-format
+msgid "Email Attachment Confirmation"
+msgstr "Elektron poçta biriktirmasini tasdiqlaş"
+
+#: src/webenginepage.cpp:695
+#, kde-format
+msgid "&Allow attachments"
+msgstr "Biriktirmalarga &ruxsat beriş"
+
+#: src/webenginepage.cpp:696
+#, kde-format
+msgid "&Ignore attachments"
+msgstr "Biriktirmalarni &eʼtiborsiz qoldiriş"
+
+#: src/webenginepage.cpp:709
+#, kde-format
+msgid ""
+"This site attempted to attach a file from your computer in the form "
+"submission. The attachment was removed for your protection."
+msgstr ""
+"Uşbu sayt forma yuborişda kompyuteringizdan fayl biriktirişga urindi. "
+"Himoyangiz uçun biriktirma olib taşlandi."
+
+#: src/webenginepage.cpp:712
+#, kde-format
+msgid "Attachment Removed"
+msgstr "Biriktirma olib taşlandi"
+
+#: src/webenginepage.cpp:832
+#, kde-format
+msgid "An error occurred while converting the page to PDF"
+msgstr "Sahifani PDF ga aylantirişda xatolik yuz berdi"
+
+#: src/webenginepage.cpp:837
+#, kde-format
+msgid "An error occurred while saving a PDF version of the page as %1"
+msgstr "Sahifaning PDF versiyasini %1 sifatida saqlaşda xatolik yuz berdi"
+
+#: src/webenginepage.cpp:925
+#, kde-format
+msgid ""
+"This site is requesting to open a new popup window.\n"
+"Do you want to allow this?"
+msgstr ""
+"Uşbu sayt yangi qalqib çiquvçi oynani oçişni söramoqda.\n"
+"Bunga ruxsat berişni xohlaysizmi?"
+
+#: src/webenginepage.cpp:927
+#, kde-format
+msgid ""
+"<qt>This site is requesting to open a popup window to<p>%1</p><br/>Do you "
+"want to allow this?</qt>"
+msgstr ""
+"<qt>Uşbu sayt şu manzilga qalqib çiquvçi oyna oçişni söramoqda:<p>%1</p><br/"
+">Bunga ruxsat berişni xohlaysizmi?</qt>"
+
+#: src/webenginepage.cpp:930
+#, kde-format
+msgid "Javascript Popup Confirmation"
+msgstr "JavaScript qalqib çiquvçi oynasini tasdiqlaş"
+
+#: src/webenginepage.cpp:931
+#, kde-format
+msgid "Allow"
+msgstr "Ruxsat beriş"
+
+#: src/webenginepage.cpp:931
+#, kde-format
+msgid "Do Not Allow"
+msgstr "Ruxsat bermaslik"
+
+#: src/webenginepart.cpp:210
+#, kde-format
+msgid "Save Full HTML Page As..."
+msgstr "Töliq HTML sahifani saqlaş..."
+
+#: src/webenginepart.cpp:214
+#, kde-format
+msgid "Print Preview"
+msgstr "Çop etişdan oldin köriş"
+
+#: src/webenginepart.cpp:218
+#, kde-format
+msgctxt "zoom in action"
+msgid "Zoom In"
+msgstr "Kattalaştiriş"
+
+#: src/webenginepart.cpp:223
+#, kde-format
+msgctxt "zoom out action"
+msgid "Zoom Out"
+msgstr "Kiçraytiriş"
+
+#: src/webenginepart.cpp:228
+#, kde-format
+msgctxt "reset zoom action"
+msgid "Actual Size"
+msgstr "Haqiqiy ölçam"
+
+#: src/webenginepart.cpp:233
+#, kde-format
+msgid "Zoom Text Only"
+msgstr "Faqat matnni kattalaştiriş"
+
+#: src/webenginepart.cpp:241
+#, kde-format
+msgid "Zoom To DPI"
+msgstr "DPI ga moslaş"
+
+#: src/webenginepart.cpp:254
+#, kde-format
+msgid "Set &Encoding"
+msgstr "&Kodlaş usulini belgilaş"
+
+#: src/webenginepart.cpp:257
+#, kde-format
+msgid "View Do&cument Source"
+msgstr "&Hujjat manba kodini köriş"
+
+#: src/webenginepart.cpp:262 src/webenginepart.cpp:643
+#, kde-format
+msgctxt "Secure Sockets Layer"
+msgid "SSL"
+msgstr "SSL"
+
+#: src/webenginepart.cpp:268
+#, kde-format
+msgctxt "find action \"whats this\" text"
+msgid ""
+"<h3>Find text</h3>Shows a dialog that allows you to find text on the "
+"displayed page."
+msgstr ""
+"<h3>Matnni qidiriş</h3>Körsatilayotgan sahifada matnni qidiriş imkonini "
+"beruvçi oynani körsatadi."
+
+#: src/webenginepart.cpp:641
+#, kde-format
+msgid "The SSL information for this site appears to be corrupt."
+msgstr "Uşbu sayt uçun SSL maʼlumotlari buzilganga öxşaydi."
+
+#: src/webenginepart.cpp:722
+#, kde-format
+msgctxt ""
+"status bar text when hovering email links; looks like \"Email: xy@kde.org - "
+"CC: z@kde.org -BCC: x@kde.org - Subject: Hi translator\""
+msgid "Email: "
+msgstr "E-poçta: "
+
+#: src/webenginepart.cpp:751
+#, kde-format
+msgctxt ""
+"status bar text when hovering email links; looks like \"Email: xy@kde.org - "
+"CC: z@kde.org -BCC: x@kde.org - Subject: Hi translator\""
+msgid " - CC: "
+msgstr " - Nusxa (CC): "
+
+#: src/webenginepart.cpp:753
+#, kde-format
+msgctxt ""
+"status bar text when hovering email links; looks like \"Email: xy@kde.org - "
+"CC: z@kde.org -BCC: x@kde.org - Subject: Hi translator\""
+msgid " - BCC: "
+msgstr " - Yaşirin nusxa (BCC): "
+
+#: src/webenginepart.cpp:755
+#, kde-format
+msgctxt ""
+"status bar text when hovering email links; looks like \"Email: xy@kde.org - "
+"CC: z@kde.org -BCC: x@kde.org - Subject: Hi translator\""
+msgid " - Subject: "
+msgstr " - Mavzu: "
+
+#: src/webenginepart.cpp:759 src/webenginepart.cpp:770
+#, kde-format
+msgid " (In new window)"
+msgstr " (Yangi oynada)"
+
+#: src/webenginepart.cpp:768
+#, kde-format
+msgid " (In parent frame)"
+msgstr " (Ota freymda)"
+
+#: src/webenginepart.cpp:834
+#, kde-format
+msgid "<qt>Do you want to search for <b>%1</b>?</qt>"
+msgstr "<qt><b>%1</b> ni qidirişni xohlaysizmi?</qt>"
+
+#: src/webenginepart.cpp:835
+#, kde-format
+msgid "Internet Search"
+msgstr "Internetdan qidiriş"
+
+#: src/webenginepart.cpp:835
+#, kde-format
+msgid "&Search"
+msgstr "&Qidiruv"
+
+#: src/webenginepart.cpp:948
+#, kde-format
+msgid "Close window?"
+msgstr "Oyna yopilsinmi?"
+
+#: src/webenginepart.cpp:948
+#, kde-format
+msgid "Confirmation Required"
+msgstr "Tasdiq talab qilinadi"
+
+#: src/webenginepart.cpp:1013
+#, kde-format
+msgid ""
+"<html>Do you want %1 to remember the login information for <b>%2</b>?</html>"
+msgstr ""
+"<html>%1 <b>%2</b> uçun kiriş maʼlumotlarini eslab qolişini xohlaysizmi?</"
+"html>"
+
+#: src/webenginepart.cpp:1084
+#, kde-format
+msgctxt "Fill the Forms with Data from KWallet"
+msgid "&Fill In Credentials"
+msgstr "Hisob maʼlumotlarini &töldiriş"
+
+#: src/webenginepart.cpp:1089
+#, kde-format
+msgctxt "Scans again the page to detect forms to fill"
+msgid "&Search Page for Credential Requests"
+msgstr "Hisob maʼlumotlari sörovlari uçun sahifani &qidiriş"
+
+#: src/webenginepart.cpp:1093
+#, kde-format
+msgctxt "Store in KWallet the current content of the fields"
+msgid "&Store Credentials Now"
+msgstr "Hisob maʼlumotlarini hozir &saqlaş"
+
+#: src/webenginepart.cpp:1097
+#, kde-format
+msgctxt "Shows a dialog where the use can choose which fields to store"
+msgid "&Customize Credentials Settings for Page..."
+msgstr "Sahifa uçun hisob maʼlumotlari sozlamalarini &moslaş..."
+
+#: src/webenginepart.cpp:1101
+#, kde-format
+msgid "Reset Custom Credential Settings for Page"
+msgstr "Sahifa uçun maxsus hisob maʼlumotlari sozlamalarini tiklaş"
+
+#: src/webenginepart.cpp:1105
+#, kde-format
+msgid "&Allow Credential Caching for This Page"
+msgstr "Uşbu sahifa uçun hisob maʼlumotlarini keşlaşga &ruxsat beriş"
+
+#: src/webenginepart.cpp:1109
+#, kde-format
+msgid "Remove All Stored Passwords for This Site"
+msgstr "Uşbu sayt uçun barça saqlangan parollarni olib taşlaş"
+
+#: src/webenginepart.cpp:1113
+#, kde-format
+msgid "&Launch Wallet Manager"
+msgstr "Hamyon menejerini &işga tuşiriş"
+
+#: src/webenginepart.cpp:1117
+#, kde-format
+msgid "&Close Wallet"
+msgstr "Hamyonni &yopiş"
+
+#. i18n: ectx: Menu (file)
+#: src/webenginepart.rc:5
+#, kde-format
+msgid "&File"
+msgstr "&Fayl"
+
+#. i18n: ectx: Menu (edit)
+#: src/webenginepart.rc:12
+#, kde-format
+msgid "&Edit"
+msgstr "&Tahrirlaş"
+
+#. i18n: ectx: Menu (view)
+#: src/webenginepart.rc:18
+#, kde-format
+msgid "&View"
+msgstr "&Köriniş"
+
+#. i18n: ectx: Menu (tools)
+#: src/webenginepart.rc:30
+#, kde-format
+msgid "&Tools"
+msgstr "&Asboblar"
+
+#. i18n: ectx: Menu (wallet)
+#: src/webenginepart.rc:32
+#, kde-format
+msgid "&Credential management"
+msgstr "&Hisob maʼlumotlarini boşqariş"
+
+#. i18n: ectx: ToolBar (htmlToolBar)
+#: src/webenginepart.rc:49
+#, kde-format
+msgid "HTML Toolbar"
+msgstr "HTML asboblar paneli"
+
+#: src/webenginepart_ext.cpp:307
+#, kde-format
+msgid "Print Document"
+msgstr "Hujjatni çop etiş"
+
+#: src/webenginepart_ext.cpp:526
+#, kde-format
+msgid "Add URL to Filter"
+msgstr "Filtrga URL qöşiş"
+
+#: src/webenginepart_ext.cpp:527
+#, kde-format
+msgid "Enter the URL:"
+msgstr "URL manzilini kiriting:"
+
+#: src/webenginepartcertificateerrordlg.cpp:44
+#, kde-format
+msgctxt "Ignore the certificate error for this URL only for now"
+msgid "Yes, &once"
+msgstr "Ha, &bir marta"
+
+#: src/webenginepartcertificateerrordlg.cpp:45
+#, kde-format
+msgctxt "Ignore the certificate error for this URL now and in the future"
+msgid "Yes, &forever"
+msgstr "Ha, &doim"
+
+#: src/webenginepartcertificateerrordlg.cpp:50
+#, kde-format
+msgid ""
+"<p>The server <tt>%1</tt> failed the authenticity check. The error is:</"
+"p><p><tt>%2</tt></p>Do you want to ignore this error?"
+msgstr ""
+"<p><tt>%1</tt> serveri haqiqiylik tekşiruvidan öta olmadi. Xato:</p><p><tt>"
+"%2</tt></p>Uşbu xatoni eʼtiborsiz qoldirişni xohlaysizmi?"
+
+#: src/webenginepartcertificateerrordlg.cpp:56
+#, kde-format
+msgctxt "title of a dialog asking what to do about a SSL certificate error"
+msgid "Certificate error"
+msgstr "Sertifikat xatosi"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, WebEnginePartCertificateErrorDlg)
+#: src/webenginepartcertificateerrordlg.ui:14
+#, kde-format
+msgid "Dialog"
+msgstr "Muloqot oynasi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, showDetails)
+#: src/webenginepartcertificateerrordlg.ui:30
+#, kde-format
+msgid "&Show details"
+msgstr "Tafsilotlarni &körsatiş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, details)
+#: src/webenginepartcertificateerrordlg.ui:50
+#, kde-format
+msgid "Certificate details"
+msgstr "Sertifikat tafsilotlari"
+
+#. i18n: ectx: attribute (title), widget (QWidget, subjectTab)
+#: src/webenginepartcertificateerrordlg.ui:63
+#, kde-format
+msgid "&Subject"
+msgstr "&Subyekt"
+
+#. i18n: ectx: attribute (title), widget (QWidget, issuerTab)
+#: src/webenginepartcertificateerrordlg.ui:73
+#, kde-format
+msgid "&Issuer"
+msgstr "&Beruvçi"
+
+#: src/webenginepartcontrols.cpp:285
+#, kde-format
+msgid ""
+"Couldn't open the file <tt>%1</tt> containing the user style sheet. The "
+"default style sheet will be used"
+msgstr ""
+"Foydalanuvçi uslublar jadvalini öz içiga olgan <tt>%1</tt> faylini oçib "
+"bölmadi. Standart uslublar jadvali işlatiladi"
+
+#: src/webenginepartdownloadmanager.cpp:304
+#, kde-format
+msgid "An error occurred while saving the file: %1"
+msgstr "Faylni saqlaşda xatolik yuz berdi: %1"
+
+#: src/webenginepartdownloadmanager.cpp:315
+#, kde-format
+msgctxt "Notification about downloading a file"
+msgid "Downloading"
+msgstr "Yuklab olinmoqda"
+
+#: src/webenginepartdownloadmanager.cpp:316
+#, kde-format
+msgctxt "Source of a file being downloaded"
+msgid "Source"
+msgstr "Manba"
+
+#: src/webenginepartdownloadmanager.cpp:317
+#, kde-format
+msgctxt "Destination of a file download"
+msgid "Destination"
+msgstr "Manzil"
+
+#: src/webenginepartdownloadmanager.cpp:339
+#, kde-format
+msgctxt "Finished saving URL"
+msgid "Saved %1 as %2"
+msgstr "%1 %2 sifatida saqlandi"
+
+#: src/webengineview.cpp:351
+#, kde-format
+msgid "Save Image As..."
+msgstr "Rasmni saqlaş..."
+
+#: src/webengineview.cpp:356
+#, kde-format
+msgid "Send Image..."
+msgstr "Rasmni yuboriş..."
+
+#: src/webengineview.cpp:361
+#, kde-format
+msgid "Copy Image URL"
+msgstr "Rasm URL manzilini nusxalaş"
+
+#: src/webengineview.cpp:367
+#, kde-format
+msgid "Copy Image"
+msgstr "Rasmdan nusxa oliş"
+
+#: src/webengineview.cpp:374
+#, kde-format
+msgid "View Image (%1)"
+msgstr "Rasmni köriş (%1)"
+
+#: src/webengineview.cpp:380
+#, kde-format
+msgid "Block Image..."
+msgstr "Rasmni bloklaş..."
+
+#: src/webengineview.cpp:388
+#, kde-format
+msgid "Block Images From %1"
+msgstr "%1 dan rasmlarni bloklaş"
+
+#: src/webengineview.cpp:418 src/webengineview.cpp:455
+#, kde-format
+msgid "&Copy Text"
+msgstr "&Matnni nusxalaş"
+
+#: src/webengineview.cpp:428
+#, kde-format
+msgctxt "open selected url"
+msgid "Open '%1'"
+msgstr "'%1' ni oçiş"
+
+#: src/webengineview.cpp:461
+#, kde-format
+msgid "&Copy Email Address"
+msgstr "E-poçta manzilini &nusxalaş"
+
+#: src/webengineview.cpp:467
+#, kde-format
+msgid "Copy Link &Text"
+msgstr "Havola &matnini nusxalaş"
+
+#: src/webengineview.cpp:473
+#, kde-format
+msgid "Copy Link &URL"
+msgstr "Havola &URL manzilini nusxalaş"
+
+#: src/webengineview.cpp:478
+#, kde-format
+msgid "&Save Link As..."
+msgstr "Havolani &saqlaş..."
+
+#: src/webengineview.cpp:498
+#, kde-format
+msgid "&Play/Pause"
+msgstr "&Ijro/Pauza"
+
+#: src/webengineview.cpp:503
+#, kde-format
+msgid "Un&mute/&Mute"
+msgstr "Ovozni &yoqiş/öçiriş"
+
+#: src/webengineview.cpp:508
+#, kde-format
+msgid "Toggle &Loop"
+msgstr "&Takrorlaşni yoqiş/öçiriş"
+
+#: src/webengineview.cpp:513
+#, kde-format
+msgid "Toggle &Controls"
+msgstr "&Boşqaruv elementlarini yoqiş/öçiriş"
+
+#: src/webengineview.cpp:524
+#, kde-format
+msgid "Sa&ve Video As..."
+msgstr "Videoni &saqlaş..."
+
+#: src/webengineview.cpp:525
+#, kde-format
+msgid "C&opy Video URL"
+msgstr "Video URL manzilini &nusxalaş"
+
+#: src/webengineview.cpp:527
+#, kde-format
+msgid "Sa&ve Audio As..."
+msgstr "Audioni &saqlaş..."
+
+#: src/webengineview.cpp:528
+#, kde-format
+msgid "C&opy Audio URL"
+msgstr "Audio URL manzilini &nusxalaş"
+
+#: src/webengineview.cpp:530
+#, kde-format
+msgid "Sa&ve Media As..."
+msgstr "Mediani &saqlaş..."
+
+#: src/webengineview.cpp:531
+#, kde-format
+msgid "C&opy Media URL"
+msgstr "Media URL manzilini &nusxalaş"
+
+#: src/webengineview.cpp:584
+#, kde-format
+msgctxt "Search \"search provider\" for \"text\""
+msgid "Search %1 for '%2'"
+msgstr "%1 da '%2' ni qidiriş"
+
+#: src/webengineview.cpp:595
+#, kde-format
+msgctxt "Search for \"text\" with"
+msgid "Search for '%1' with"
+msgstr "«%1» ni quyidagi bilan qidiriş"
+
+#: src/webengineview.cpp:608
+#, kde-format
+msgid "Configure Web Shortcuts..."
+msgstr "Veb-qisqartmalarni sozlaş..."
+
+#: src/webfieldsdataview.cpp:61
+#, kde-format
+msgctxt "Label of a web field"
+msgid "Field name"
+msgstr "Maydon nomi"
+
+#: src/webfieldsdataview.cpp:62
+#, kde-format
+msgctxt "Value of a web field"
+msgid "Field value"
+msgstr "Maydon qiymati"
+
+#: src/webfieldsdataview.cpp:63
+#, kde-format
+msgctxt "Name attribute of a web field"
+msgid "Internal field name"
+msgstr "Içki maydon nomi"
+
+#: src/webfieldsdataview.cpp:64
+#, kde-format
+msgctxt "Type of a web field"
+msgid "Field type"
+msgstr "Maydon turi"
+
+#: src/webfieldsdataview.cpp:65
+#, kde-format
+msgctxt "The id of a web field"
+msgid "Field id"
+msgstr "Maydon ID si"
+
+#: src/webfieldsdataview.cpp:66
+#, kde-format
+msgctxt "Other details about a web field"
+msgid "Details"
+msgstr "Tafsilotlar"
+
+#: src/webfieldsdataview.cpp:125
+#, kde-format
+msgctxt "web field has the readonly attribute"
+msgid "read only"
+msgstr "faqat öqiş"
+
+#: src/webfieldsdataview.cpp:128
+#, kde-format
+msgctxt "web field has the autocomplete attribute set to off"
+msgid "auto-completion off"
+msgstr "avtotöldiriş öçirilgan"
+
+#: src/webfieldsdataview.cpp:131
+#, kde-format
+msgctxt "web field is disabled"
+msgid "disabled"
+msgstr "öçirilgan"
+
+#: src/webfieldsdataview.cpp:159
+#, kde-format
+msgctxt "A statement about a field is true"
+msgid "yes"
+msgstr "ha"
+
+#: src/webfieldsdataview.cpp:160
+#, kde-format
+msgctxt "A statement about a field is false"
+msgid "no"
+msgstr "yöq"
+
+#: src/webfieldsdataview.cpp:163
+#, kde-format
+msgid ""
+"<ul><li><b>Field internal name: </b>%1</li><li><b>Field type: </b>%2</"
+"li><li><b>Field id: </b>%3</li><li><b>Field is read only: </b>%4</"
+"li><li><b>Field is enabled: </b>%5</li><li><b>Autocompletion is enabled: </b>"
+"%6</li></ul>"
+msgstr ""
+"<ul><li><b>Maydon içki nomi: </b>%1</li><li><b>Maydon turi: </b>%2</"
+"li><li><b>Maydon ID si: </b>%3</li><li><b>Maydon faqat öqiş uçun: </b>%4</"
+"li><li><b>Maydon yoqilgan: </b>%5</li><li><b>Avtotöldiriş yoqilgan: </b>%6</"
+"li></ul>"

@@ -2,87 +2,86 @@
 #
 # Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: imgalleryplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-12 00:44+0000\n"
-"PO-Revision-Date: 2006-10-01 21:44+0000\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: imgallerydialog.cpp:36
-#, fuzzy, kde-format
-#| msgid "Create Image Gallery"
+#, kde-format
 msgctxt "@title:window"
 msgid "Create Image Gallery"
-msgstr "Tasvirlar galereyasini yaratish"
+msgstr "Tasvirlar galereyasini yaratiş"
 
 #: imgallerydialog.cpp:37
 #, kde-format
 msgid "Create"
-msgstr "Yaratish"
+msgstr "Yaratiş"
 
 #: imgallerydialog.cpp:47 imgallerydialog.cpp:83
 #, kde-format
 msgid "Image Gallery for %1"
-msgstr "%1 uchun tasvirlar galereyasi"
+msgstr "%1 uçun tasvirlar galereyasi"
 
 #: imgallerydialog.cpp:75
 #, kde-format
 msgid "Look"
-msgstr "Koʻrinishi"
+msgstr "Köriniş"
 
 #: imgallerydialog.cpp:76
 #, kde-format
 msgid "Page Look"
-msgstr "Sahifaning koʻrinishi"
+msgstr "Sahifa körinişi"
 
 #: imgallerydialog.cpp:84
 #, kde-format
 msgid "&Page title:"
-msgstr "&Sahifaning sarlavhasi:"
+msgstr "&Sahifa sarlavhasi:"
 
 #: imgallerydialog.cpp:92
 #, kde-format
 msgid "I&mages per row:"
-msgstr "Bir qatordagi t&asvirlar soni:"
+msgstr "Qatordagi &tasvirlar:"
 
 #: imgallerydialog.cpp:94
 #, kde-format
 msgid "Show image file &name"
-msgstr "Tasvir faylining &nomini koʻrsatish"
+msgstr "Tasvir fayli &nomini körsatiş"
 
 #: imgallerydialog.cpp:98
 #, kde-format
 msgid "Show image file &size"
-msgstr "Tasvir faylining &hajmini koʻrsatish"
+msgstr "Tasvir fayli ö&lçamini körsatiş"
 
 #: imgallerydialog.cpp:102
 #, kde-format
 msgid "Show image &dimensions"
-msgstr "Tasvirning oʻl&chamini koʻrsatish"
+msgstr "Tasvir &ölçamlarini körsatiş"
 
 #: imgallerydialog.cpp:113
 #, kde-format
 msgid "Fon&t name:"
-msgstr "Shriftning &nomi:"
+msgstr "Şrif&t nomi:"
 
 #: imgallerydialog.cpp:121
 #, kde-format
 msgid "Font si&ze:"
-msgstr "Shri&ftning oʻlchami:"
+msgstr "Şrift ö&lçami:"
 
 #: imgallerydialog.cpp:125
 #, kde-format
 msgid "&Foreground color:"
-msgstr "Oldin fon ran&gi:"
+msgstr "&Old fon rangi:"
 
 #: imgallerydialog.cpp:129
 #, kde-format
@@ -97,17 +96,17 @@ msgstr "Jildlar"
 #: imgallerydialog.cpp:144
 #, kde-format
 msgid "&Save to HTML file:"
-msgstr "HTML faylda &saqlash:"
+msgstr "HTML faylga &saqlaş:"
 
 #: imgallerydialog.cpp:146
 #, kde-format
 msgid "<p>The name of the HTML file this gallery will be saved to.</p>"
-msgstr ""
+msgstr "<p>Uşbu galereya saqlanadigan HTML fayl nomi.</p>"
 
 #: imgallerydialog.cpp:149
 #, kde-format
 msgid "&Recurse subfolders"
-msgstr ""
+msgstr "&Içki jildlarni ham qamrab oliş"
 
 #: imgallerydialog.cpp:151
 #, kde-format
@@ -115,11 +114,13 @@ msgid ""
 "<p>Whether subfolders should be included for the image gallery creation or "
 "not.</p>"
 msgstr ""
+"<p>Tasvirlar galereyasini yaratişda içki jildlar kiritilişi kerakmi yoki "
+"yöqmi.</p>"
 
 #: imgallerydialog.cpp:162
 #, kde-format
 msgid "Endless"
-msgstr "Toʻxtovsiz"
+msgstr "Çeksiz"
 
 #: imgallerydialog.cpp:164
 #, kde-format
@@ -127,16 +128,19 @@ msgid ""
 "<p>You can limit the number of folders the image gallery creator will "
 "traverse to by setting an upper bound for the recursion depth.</p>"
 msgstr ""
+"<p>Rekursiya çuqurligi uçun yuqori çegarani belgilaş orqali tasvirlar "
+"galereyasini yaratuvçi aylanib çiqadigan jildlar sonini çegaralaşingiz "
+"mumkin.</p>"
 
 #: imgallerydialog.cpp:167
 #, kde-format
 msgid "Rec&ursion depth:"
-msgstr ""
+msgstr "Rek&ursiya çuqurligi:"
 
 #: imgallerydialog.cpp:171
 #, kde-format
 msgid "Copy or&iginal files"
-msgstr "&Asl fallardan nusxa olish"
+msgstr "&Asl fayllarni nusxalaş"
 
 #: imgallerydialog.cpp:173
 #, kde-format
@@ -144,11 +148,13 @@ msgid ""
 "<p>This makes a copy of all images and the gallery will refer to these "
 "copies instead of the original images.</p>"
 msgstr ""
+"<p>Bu barça tasvirlarning nusxasini yaratadi va galereya asl tasvirlar "
+"örniga uşbu nusxalarga murojaat qiladi.</p>"
 
 #: imgallerydialog.cpp:178
 #, kde-format
 msgid "Use &comment file"
-msgstr "&Izoh faylidan foydalanish"
+msgstr "&Izoh faylidan foydalaniş"
 
 #: imgallerydialog.cpp:180
 #, kde-format
@@ -157,6 +163,9 @@ msgid ""
 "used for generating subtitles for the images.</p><p>For details about the "
 "file format please see the \"What's This?\" help below.</p>"
 msgstr ""
+"<p>Agar uşbu parametrni yoqsangiz, tasvirlar uçun taglavhalar yaratişda "
+"işlatiladigan izoh faylini körsatişingiz mumkin.</p><p>Fayl formati haqida "
+"batafsil maʼlumot oliş uçun quyidagi \"Bu nima?\" yordamiga qarang.</p>"
 
 #: imgallerydialog.cpp:189
 #, kde-format
@@ -166,62 +175,65 @@ msgid ""
 "p><p>FILENAME1:<br />Description<br /><br />FILENAME2:<br />Description<br /"
 "><br />and so on</p>"
 msgstr ""
+"<p>Bu yerda izoh faylining nomini körsatişingiz mumkin. Izoh faylida "
+"tasvirlar uçun taglavhalar saqlanadi. Uşbu fayl formati quyidagiça:</"
+"p><p>FAYL_NOMI_1:<br />Tavsif<br /><br />FAYL_NOMI_2:<br />Tavsif<br /><br /"
+">va hokazo</p>"
 
 #: imgallerydialog.cpp:199
 #, kde-format
 msgid "Comments &file:"
-msgstr "Izoh &fayli:"
+msgstr "Izohlar &fayli:"
 
 #: imgallerydialog.cpp:209 imgallerydialog.cpp:210
 #, kde-format
 msgid "Thumbnails"
-msgstr "Miniatyuralar"
+msgstr "Eskizlar"
 
 #: imgallerydialog.cpp:223
 #, kde-format
 msgid "Image f&ormat:"
-msgstr ""
+msgstr "Tasvir f&ormati:"
 
 #: imgallerydialog.cpp:231
 #, kde-format
 msgid "Thumbnail size:"
-msgstr "Miniatyuraning oʻlchami:"
+msgstr "Eskiz ölçami:"
 
 #: imgallerydialog.cpp:234
 #, kde-format
 msgid "&Set different color depth:"
-msgstr ""
+msgstr "&Boşqa rang çuqurligini belgilaş:"
 
 #: imgallerydialog.cpp:245
 #, kde-format
 msgid "Color depth:"
-msgstr ""
+msgstr "Rang çuqurligi:"
 
 #: imgalleryplugin.cpp:44
 #, kde-format
 msgid "&Create Image Gallery..."
-msgstr "Tasvirlar galereyasini &yaratish..."
+msgstr "Tasvirlar galereyasini &yaratiş..."
 
 #: imgalleryplugin.cpp:54
 #, kde-format
 msgid "Could not create the plugin, please report a bug."
-msgstr "Plaginni yaratib boʻlmadi, iltimos xato haqida xabar bering."
+msgstr "Plaginni yaratib bölmadi, iltimos xatolik haqida xabar bering."
 
 #: imgalleryplugin.cpp:60
 #, kde-format
 msgid "Creating an image gallery works only on local folders."
-msgstr "Tasvir galereyasini yaratish faqat lokal jildlarda bajariladi."
+msgstr "Tasvirlar galereyasini yaratiş faqat mahalliy jildlarda işlaydi."
 
 #: imgalleryplugin.cpp:80
 #, kde-format
 msgid "Creating thumbnails"
-msgstr "Miniatyuralarni yaratish"
+msgstr "Eskizlar yaratilmoqda"
 
 #: imgalleryplugin.cpp:103 imgalleryplugin.cpp:270
-#, fuzzy, kde-format
-#| msgid "Couldn't create folder: %1"
+#, kde-format
 msgid "Could not create folder: %1"
-msgstr "Quyidagi jildni yaratib boʻlmadi: %1"
+msgstr "Jild yaratib bölmadi: %1"
 
 #: imgalleryplugin.cpp:168
 #, kde-format
@@ -231,12 +243,12 @@ msgstr "<i>Tasvirlar soni</i>: %1"
 #: imgalleryplugin.cpp:169
 #, kde-format
 msgid "<i>Created on</i>: %1"
-msgstr "<i>Yaratilgan sana</i>: %1"
+msgstr "<i>Yaratilgan vaqti</i>: %1"
 
 #: imgalleryplugin.cpp:174
 #, kde-format
 msgid "<i>Subfolders</i>:"
-msgstr "<i>Tub jildlar</i>:"
+msgstr "<i>Içki jildlar</i>:"
 
 #: imgalleryplugin.cpp:207
 #, kde-format
@@ -244,7 +256,7 @@ msgid ""
 "Created thumbnail for: \n"
 "%1"
 msgstr ""
-"Quyidagi uchun miniatyura yaratildi:\n"
+"Eskiz yaratildi: \n"
 "%1"
 
 #: imgalleryplugin.cpp:210
@@ -254,26 +266,21 @@ msgid ""
 "%1\n"
 " failed"
 msgstr ""
-"Quyidagi uchun miniatyura yaratish muvaffaqiyatsiz tugadi:\n"
+"Eskiz yaratiş amalga oşmadi: \n"
 "%1"
 
 #: imgalleryplugin.cpp:225
-#, fuzzy, kde-format
-#| msgid "KB"
+#, kde-format
 msgid "KiB"
 msgstr "Kb"
 
 #: imgalleryplugin.cpp:343 imgalleryplugin.cpp:443
-#, fuzzy, kde-format
-#| msgid "Couldn't open file: %1"
+#, kde-format
 msgid "Could not open file: %1"
-msgstr "Quyidagi faylni ochib boʻlmadi: %1"
+msgstr "Faylni oçib bölmadi: %1"
 
 #. i18n: ectx: Menu (tools)
 #: kimgallery.rc:4
 #, kde-format
 msgid "&Tools"
-msgstr ""
-
-#~ msgid "Image format f&or the thumbnails:"
-#~ msgstr "Miniatyuraning &turi:"
+msgstr "&Asboblar"

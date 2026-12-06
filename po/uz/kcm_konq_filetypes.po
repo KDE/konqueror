@@ -1,0 +1,445 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_konq_filetypes\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-11 10:45+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: filegroupdetails.cpp:22
+#, kde-format
+msgid "Left Click Action"
+msgstr "Çap tugma bosilgandagi amal"
+
+#: filegroupdetails.cpp:26 filetypedetails.cpp:134
+#, kde-format
+msgid "Show file in embedded viewer"
+msgstr "Faylni içki köruvçida körsatiş"
+
+#: filegroupdetails.cpp:27 filetypedetails.cpp:135
+#, kde-format
+msgid "Show file in separate viewer"
+msgstr "Faylni alohida köruvçida körsatiş"
+
+#: filegroupdetails.cpp:36
+#, kde-format
+msgid ""
+"<p>Here you can configure what Konqueror should do when you click on a file "
+"belonging to this group in a file manager view.</p><p>The file can either be "
+"displayed in Konqueror itself or in a separate application. You can change "
+"this setting for a specific file type in the 'Embedding' tab of the file "
+"type configuration.</p>"
+msgstr ""
+"<p>Bu yerda fayl boşqaruvçisi körinişida uşbu guruhga tegişli faylga "
+"bosganingizda Konqueror nima qilişini sozlaşingiz mumkin.</p><p>Fayl "
+"Konqueror'ning özida yoki alohida ilovada körsatilişi mumkin. Muayyan fayl "
+"turi uçun bu sozlamani fayl turi sozlamalarining 'Joylaştiriş' varağida "
+"özgartirişingiz mumkin.</p>"
+
+#: filetypedetails.cpp:61
+#, kde-format
+msgid ""
+"This button displays the icon associated with the selected file type. Click "
+"on it to choose a different icon."
+msgstr ""
+"Bu tugma tanlangan fayl turiga boğlangan belgiçani körsatadi. Boşqa belgiça "
+"tanlaş uçun unga bosing."
+
+#: filetypedetails.cpp:67
+#, kde-format
+msgid "Filename Patterns"
+msgstr "Fayl nomi andozalari"
+
+#: filetypedetails.cpp:79
+#, kde-format
+msgid ""
+"This box contains a list of patterns that can be used to identify files of "
+"the selected type. For example, the pattern *.txt is associated with the "
+"file type 'text/plain'; all files ending in '.txt' are recognized as plain "
+"text files."
+msgstr ""
+"Bu maydonda tanlangan turdagi fayllarni aniqlaş uçun işlatiladigan andozalar "
+"röyxati joylaşgan. Masalan, *.txt andozasi 'text/plain' fayl turiga "
+"boğlangan; '.txt' bilan tugaydigan barça fayllar oddiy matn fayli sifatida "
+"tan olinadi."
+
+#: filetypedetails.cpp:87 filetypesview.cpp:86 kservicelistwidget.cpp:105
+#, kde-format
+msgid "Add..."
+msgstr "Qöşiş..."
+
+#: filetypedetails.cpp:92
+#, kde-format
+msgid "Add a new pattern for the selected file type."
+msgstr "Tanlangan fayl turi uçun yangi andoza qöşiş."
+
+#: filetypedetails.cpp:94 kservicelistwidget.cpp:119
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: filetypedetails.cpp:99
+#, kde-format
+msgid "Remove the selected filename pattern."
+msgstr "Tanlangan fayl nomi andozasini olib taşlaş."
+
+#: filetypedetails.cpp:110
+#, kde-format
+msgid "Description:"
+msgstr "Tavsifi:"
+
+#: filetypedetails.cpp:115
+#, kde-format
+msgid ""
+"You can enter a short description for files of the selected file type (e.g. "
+"'HTML Page'). This description will be used by applications like Konqueror "
+"to display directory content."
+msgstr ""
+"Tanlangan fayl turidagi fayllar uçun qisqaça tavsif kiritişingiz mumkin "
+"(masalan, 'HTML sahifa'). Bu tavsif Konqueror kabi ilovalar tomonidan jild "
+"tarkibini körsatişda işlatiladi."
+
+#: filetypedetails.cpp:129
+#, kde-format
+msgid "Left Click Action in Konqueror"
+msgstr "Konqueror'da çap tugma bosilgandagi amal"
+
+#: filetypedetails.cpp:138
+#, kde-format
+msgid "Ask whether to save to disk instead (only for Konqueror browser)"
+msgstr ""
+"Buning örniga diskka saqlaş-saqlamaslikni söraş (faqat Konqueror brauzeri "
+"uçun)"
+
+#: filetypedetails.cpp:154
+#, kde-format
+msgid ""
+"<p>Here you can configure what Konqueror should do when you click on a file "
+"of this type in a file manager view.</p><p>The file can either be displayed "
+"in Konqueror itself or in a separate application. If set to \"Use settings "
+"for '&hellip;' group\", the file manager will behave according to the "
+"settings for the group this type belongs to (for instance, '<tt>image</tt>' "
+"if the current file type is <tt>image/png</tt>).</p>"
+msgstr ""
+"<p>Bu yerda fayl boşqaruvçisi körinişida uşbu turdagi faylga bosganingizda "
+"Konqueror nima qilişini sozlaşingiz mumkin.</p><p>Fayl Konqueror'ning özida "
+"yoki alohida ilovada körsatilişi mumkin. Agar \"'&hellip;' guruhi "
+"sozlamalaridan foydalaniş\" tanlansa, fayl boşqaruvçisi uşbu tur tegişli "
+"bölgan guruh sozlamalariga muvofiq işlaydi (masalan, agar joriy fayl turi "
+"<tt>image/png</tt> bölsa, '<tt>image</tt>').</p>"
+
+#: filetypedetails.cpp:167
+#, kde-format
+msgid "&General"
+msgstr "&Umumiy"
+
+#: filetypedetails.cpp:168
+#, kde-format
+msgid "&Embedding"
+msgstr "&Içki körsatiş"
+
+#: filetypedetails.cpp:209
+#, kde-format
+msgid "Add New Extension"
+msgstr "Yangi kengaytma qöşiş"
+
+#: filetypedetails.cpp:209
+#, kde-format
+msgid "Extension:"
+msgstr "Kengaytma:"
+
+#: filetypedetails.cpp:328
+#, kde-format
+msgid "File type %1"
+msgstr "%1 fayl turi"
+
+#: filetypedetails.cpp:336
+#, kde-format
+msgid "Use settings for '%1' group"
+msgstr "'%1' guruhi sozlamalaridan foydalaniş"
+
+#: filetypesview.cpp:57
+#, kde-format
+msgid "Search for file type or filename pattern..."
+msgstr "Fayl turi yoki fayl nomi andozasini qidiriş..."
+
+#: filetypesview.cpp:63
+#, kde-format
+msgid ""
+"Enter a part of a filename pattern, and only file types with a matching file "
+"pattern will appear in the list. Alternatively, enter a part of a file type "
+"name as it appears in the list."
+msgstr ""
+"Fayl nomi andozasining bir qismini kiriting, şunda röyxatda faqat mos "
+"andozali fayl turlari paydo böladi. Yoki röyxatda körinadigan fayl turi "
+"nomining bir qismini kiriting."
+
+#: filetypesview.cpp:71 multiapplydialog.cpp:27
+#, kde-format
+msgid "Known Types"
+msgstr "Maʼlum turlar"
+
+#: filetypesview.cpp:77
+#, kde-format
+msgid ""
+"Here you can see a hierarchical list of the file types which are known on "
+"your system. Click on the '+' sign to expand a category, or the '-' sign to "
+"collapse it. Select a file type (e.g. text/html for HTML files) to view/edit "
+"the information for that file type using the controls on the right."
+msgstr ""
+"Bu yerda tizimingizda maʼlum bölgan fayl turlarining iyerarxik röyxatini "
+"körişingiz mumkin. Turkumni yoyiş uçun '+' belgisiga, yiğiş uçun '-' "
+"belgisiga bosing. Öng tarafdagi boşqaruv elementlari yordamida maʼlumotlarni "
+"köriş/tahrirlaş uçun fayl turini (masalan, HTML fayllari uçun text/html) "
+"tanlang."
+
+#: filetypesview.cpp:91
+#, kde-format
+msgid "Click here to add a new file type."
+msgstr "Yangi fayl turi qöşiş uçun şu yerga bosing."
+
+#: filetypesview.cpp:93 filetypesview.cpp:389
+#, kde-format
+msgid "&Remove"
+msgstr "&Olib taşlaş"
+
+#: filetypesview.cpp:119
+#, kde-format
+msgid "Select a file type by name or by extension"
+msgstr "Fayl turini nomi yoki kengaytmasi böyiça tanlang"
+
+#: filetypesview.cpp:382
+#, kde-format
+msgid "&Revert"
+msgstr "&Qaytariş"
+
+#: filetypesview.cpp:383
+#, kde-format
+msgid "Revert this file type to its initial system-wide definition"
+msgstr "Uşbu fayl turini tizim böyiça dastlabki taʼrifiga qaytariş"
+
+#: filetypesview.cpp:385
+#, kde-format
+msgid ""
+"Click here to revert this file type to its initial system-wide definition, "
+"which undoes any changes made to the file type. Note that system-wide file "
+"types cannot be deleted. You can however empty their pattern list, to "
+"minimize the chances of them being used (but the file type determination "
+"from file contents can still end up using them)."
+msgstr ""
+"Uşbu fayl turini tizim böyiça dastlabki taʼrifiga qaytariş uçun şu yerga "
+"bosing, bu fayl turiga kiritilgan barça özgartirişlarni bekor qiladi. "
+"Eʼtibor bering, tizim darajasidagi fayl turlarini öçirib bölmaydi. Biroq "
+"ularning işlatiliş ehtimolini kamaytiriş uçun andozalar röyxatini "
+"böşatişingiz mumkin (lekin fayl tarkibidan fayl turini aniqlaş baribir "
+"ulardan foydalanişi mumkin)."
+
+#: filetypesview.cpp:390
+#, kde-format
+msgid "Delete this file type definition completely"
+msgstr "Uşbu fayl turi taʼrifini butunlay öçiriş"
+
+#: filetypesview.cpp:392
+#, kde-format
+msgid ""
+"Click here to delete this file type definition completely. This is only "
+"possible for user-defined file types. System-wide file types cannot be "
+"deleted. You can however empty their pattern list, to minimize the chances "
+"of them being used (but the file type determination from file contents can "
+"still end up using them)."
+msgstr ""
+"Uşbu fayl turi taʼrifini butunlay öçiriş uçun şu yerga bosing. Bu faqat "
+"foydalanuvçi tomonidan yaratilgan fayl turlari uçun mumkin. Tizim "
+"darajasidagi fayl turlarini öçirib bölmaydi. Biroq ularning işlatiliş "
+"ehtimolini kamaytiriş uçun andozalar röyxatini böşatişingiz mumkin (lekin "
+"fayl tarkibidan fayl turini aniqlaş baribir ulardan foydalanişi mumkin)."
+
+#: kservicelistwidget.cpp:46
+#, kde-format
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: kservicelistwidget.cpp:51
+#, kde-format
+msgid "Application Preference Order"
+msgstr "Ilovalar ustuvorlik tartibi"
+
+#: kservicelistwidget.cpp:51
+#, kde-format
+msgid "Services Preference Order"
+msgstr "Xizmatlar ustuvorlik tartibi"
+
+#: kservicelistwidget.cpp:63
+#, kde-format
+msgid ""
+"This is a list of applications associated with files of the selected file "
+"type. This list is shown in Konqueror's context menus when you select \"Open "
+"With...\". If more than one application is associated with this file type, "
+"then the list is ordered by priority with the uppermost item taking "
+"precedence over the others."
+msgstr ""
+"Bu tanlangan fayl turidagi fayllarga boğlangan ilovalar röyxati. Bu röyxat "
+"Konqueror kontekst menyusida \"Bu bilan oçiş...\" tanlanganda körsatiladi. "
+"Agar bu fayl turiga bittadan köp ilova boğlangan bölsa, röyxat ustuvorlik "
+"böyiça tartiblanadi va eng yuqoridagi band boşqalaridan ustun turadi."
+
+#: kservicelistwidget.cpp:68
+#, kde-format
+msgid ""
+"This is a list of services associated with files of the selected file type. "
+"This list is shown in Konqueror's context menus when you select a \"Preview "
+"with...\" option. If more than one service is associated with this file "
+"type, then the list is ordered by priority with the uppermost item taking "
+"precedence over the others."
+msgstr ""
+"Bu tanlangan fayl turidagi fayllarga boğlangan xizmatlar röyxati. Bu röyxat "
+"Konqueror kontekst menyusida \"Bu bilan oldindan köriş...\" bandi "
+"tanlanganda körsatiladi. Agar bu fayl turiga bittadan köp xizmat boğlangan "
+"bölsa, röyxat ustuvorlik böyiça tartiblanadi va eng yuqoridagi band "
+"boşqalaridan ustun turadi."
+
+#: kservicelistwidget.cpp:80
+#, kde-format
+msgid "Move &Up"
+msgstr "&Yuqoriga"
+
+#: kservicelistwidget.cpp:86
+#, kde-format
+msgid ""
+"Assigns a higher priority to the selected\n"
+"application, moving it up in the list. Note:  This\n"
+"only affects the selected application if the file type is\n"
+"associated with more than one application."
+msgstr ""
+"Tanlangan ilovaga yuqoriroq ustuvorlik beradi,\n"
+"uni röyxatda yuqoriga siljitadi. Eslatma: Bu faqat\n"
+"fayl turi bittadan köp ilovaga boğlangan bölsa,\n"
+"tanlangan ilovaga taʼsir qiladi."
+
+#: kservicelistwidget.cpp:90
+#, kde-format
+msgid ""
+"Assigns a higher priority to the selected\n"
+"service, moving it up in the list."
+msgstr ""
+"Tanlangan xizmatga yuqoriroq ustuvorlik beradi,\n"
+"uni röyxatda yuqoriga siljitadi."
+
+#: kservicelistwidget.cpp:93
+#, kde-format
+msgid "Move &Down"
+msgstr "&Pastga"
+
+#: kservicelistwidget.cpp:98
+#, kde-format
+msgid ""
+"Assigns a lower priority to the selected\n"
+"application, moving it down in the list. Note: This \n"
+"only affects the selected application if the file type is\n"
+"associated with more than one application."
+msgstr ""
+"Tanlangan ilovaga pastroq ustuvorlik beradi,\n"
+"uni röyxatda pastga siljitadi. Eslatma: Bu faqat\n"
+"fayl turi bittadan köp ilovaga boğlangan bölsa,\n"
+"tanlangan ilovaga taʼsir qiladi."
+
+#: kservicelistwidget.cpp:102
+#, kde-format
+msgid ""
+"Assigns a lower priority to the selected\n"
+"service, moving it down in the list."
+msgstr ""
+"Tanlangan xizmatga pastroq ustuvorlik beradi,\n"
+"uni röyxatda pastga siljitadi."
+
+#: kservicelistwidget.cpp:110
+#, kde-format
+msgid "Add a new application for this file type."
+msgstr "Bu fayl turi uçun yangi ilova qöşiş."
+
+#: kservicelistwidget.cpp:112
+#, kde-format
+msgid "Edit..."
+msgstr "Tahrirlaş..."
+
+#: kservicelistwidget.cpp:117
+#, kde-format
+msgid "Edit command line of the selected application."
+msgstr "Tanlangan ilovaning buyruq satrini tahrirlaş."
+
+#: kservicelistwidget.cpp:124
+#, kde-format
+msgid "Remove the selected application from the list."
+msgstr "Tanlangan ilovani röyxatdan olib taşlaş."
+
+#: kservicelistwidget.cpp:126 multiapplydialog.cpp:19
+#, kde-format
+msgid "Apply To..."
+msgstr "Qöllaş..."
+
+#: kservicelistwidget.cpp:131
+#, kde-format
+msgid "Apply the current preference order to other file types."
+msgstr "Joriy ustuvorlik tartibini boşqa fayl turlariga qöllaş."
+
+#: kservicelistwidget.cpp:154
+#, kde-format
+msgctxt "No applications associated with this file type"
+msgid "None"
+msgstr "Yöq"
+
+#: kservicelistwidget.cpp:167
+#, kde-format
+msgctxt "No components associated with this file type"
+msgid "None"
+msgstr "Yöq"
+
+#: kserviceselectdlg.cpp:26
+#, kde-format
+msgid "Add Service"
+msgstr "Xizmat qöşiş"
+
+#: kserviceselectdlg.cpp:30
+#, kde-format
+msgid "Select service:"
+msgstr "Xizmatni tanlang:"
+
+#: newtypedlg.cpp:25
+#, kde-format
+msgid "Create New File Type"
+msgstr "Yangi fayl turi yaratiş"
+
+#: newtypedlg.cpp:30
+#, kde-format
+msgid "Group:"
+msgstr "Guruh:"
+
+#: newtypedlg.cpp:39
+#, kde-format
+msgid "Select the category under which the new file type should be added."
+msgstr "Yangi fayl turi qaysi turkum ostida qöşilişini tanlang."
+
+#: newtypedlg.cpp:44
+#, kde-format
+msgid "Type name:"
+msgstr "Tur nomi:"
+
+#: newtypedlg.cpp:50
+#, kde-format
+msgid ""
+"Type the name of the file type. For instance, if you selected 'image' as "
+"category and you type 'custom' here, the file type 'image/custom' will be "
+"created."
+msgstr ""
+"Fayl turi nomini kiriting. Masalan, agar turkum sifatida 'image' ni tanlab, "
+"bu yerga 'custom' deb yozsangiz, 'image/custom' fayl turi yaratiladi."
