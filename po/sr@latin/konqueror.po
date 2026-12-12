@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: konqueror\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 00:59+0000\n"
-"PO-Revision-Date: 2026-11-15 19:34+0100\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
@@ -668,17 +668,10 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip Toggling the check box links this view to another view"
 msgid "Link this view to another one"
-msgstr ""
+msgstr "Poveži ovaj prikaz sa drugim"
 
 #: src/konqframestatusbar.cpp:83
-#, fuzzy, kde-format
-#| msgid ""
-#| "Checking this box on at least two views sets those views as 'linked'. "
-#| "Then, when you change directories in one view, the other views linked "
-#| "with it will automatically update to show the current directory. This is "
-#| "especially useful with different types of views, such as a directory tree "
-#| "with an icon view or detailed view, and possibly a terminal emulator "
-#| "window."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Checking this box on at least two views sets those views as 'linked'. Then, "
@@ -694,13 +687,12 @@ msgstr ""
 "ikonicama ili detaljima, i možda prozor emulatora terminala."
 
 #: src/konqframestatusbar.cpp:92
-#, fuzzy, kde-format
-#| msgid "Lock to Current Location"
+#, kde-format
 msgctxt ""
 "@info:tooltip Toggling the check box prevents the view from navigating away "
 "from the current URL"
 msgid "Lock this view to the current location"
-msgstr "Zaključaj na trenutnoj lokaciji"
+msgstr "Zaključaj ovaj prikaz na trenutnoj lokaciji"
 
 #: src/konqframestatusbar.cpp:93
 #, kde-format
@@ -711,6 +703,9 @@ msgid ""
 "location to be opened in a linked view or in a new tab if there are no "
 "linked views"
 msgstr ""
+"Popunjavanjem ove kućice sprečavate da prikaz ode sa trenutne lokacije. "
+"Pokušaj odlaska na drugu lokaciju otvoriće novu lokaciju u povezanom "
+"prikazu, ili u novom jezičku ako povezanih prikaza nema"
 
 #: src/konqframestatusbar.cpp:104
 #, kde-format
