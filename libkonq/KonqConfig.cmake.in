@@ -1,11 +1,14 @@
 @PACKAGE_INIT@
 
 include(CMakeFindDependencyMacro)
-find_dependency(KF${KF_MAJOR_VERSION}XmlGui)
-find_dependency(KF${KF_MAJOR_VERSION}Config)
-find_dependency(KF${KF_MAJOR_VERSION}KIO)
-find_dependency(KF${KF_MAJOR_VERSION}CoreAddons)
-find_dependency(KF${KF_MAJOR_VERSION}Service)
-find_dependency(KF${KF_MAJOR_VERSION}Parts)
+find_dependency(Qt@QT_MAJOR_VERSION@WebEngineWidgets)
+find_dependency(KF@KF_MAJOR_VERSION@XmlGui)
+find_dependency(KF@KF_MAJOR_VERSION@Config)
+find_dependency(KF@KF_MAJOR_VERSION@KIO)
+find_dependency(KF@KF_MAJOR_VERSION@CoreAddons)
+find_dependency(KF@KF_MAJOR_VERSION@Service)
+find_dependency(KF@KF_MAJOR_VERSION@Parts)
+find_dependency(KF@KF_MAJOR_VERSION@TextWidgets)
+find_dependency(KF@KF_MAJOR_VERSION@KonqSettings)
 
-include("${CMAKE_CURRENT_LIST_DIR}/KF${KF_MAJOR_VERSION}KonqTargets.cmake")
+include("${CMAKE_CURRENT_LIST_DIR}/KF@KF_MAJOR_VERSION@KonqTargets.cmake")

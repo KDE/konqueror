@@ -19,7 +19,7 @@ add_subdirectory(src)
 # endif()
 
 # CMake files
-set(CMAKECONFIG_INSTALL_DIR "${KDE_INSTALL_CMAKEPACKAGEDIR}/KF${KF_MAJOR_VERSION}Konq")
+set(CMAKECONFIG_INSTALL_DIR "${KDE_INSTALL_CMAKEPACKAGEDIR}/KF${KF_MAJOR_VERSION}KonqSettings")
 
 configure_package_config_file(
   "${CMAKE_CURRENT_SOURCE_DIR}/KonqSettingsConfig.cmake.in"
@@ -42,6 +42,6 @@ install(EXPORT KF${KF_MAJOR_VERSION}KonqSettingsTargets
 
 install(FILES
     ${CMAKE_CURRENT_BINARY_DIR}/konqsettings_version.h
-    DESTINATION ${KDE_INSTALL_INCLUDEDIR_KF}
+    DESTINATION ${KDE_INSTALL_INCLUDEDIR_KF}/KonqSettings
     COMPONENT Devel
 )

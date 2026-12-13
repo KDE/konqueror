@@ -66,4 +66,4 @@ install(TARGETS konq_sidebar DESTINATION ${KDE_INSTALL_PLUGINDIR}/kf${KF_MAJOR_V
 ########### install files ###############
 
 install( FILES konqsidebartngrc  DESTINATION  ${KDE_INSTALL_CONFDIR} )
-install( FILES konqsidebarplugin.h DESTINATION ${KDE_INSTALL_INCLUDEDIR_KF} COMPONENT Devel )
+install( FILES konqsidebarplugin.h DESTINATION ${KDE_INSTALL_INCLUDEDIR}/konqsidebar COMPONENT Devel )

@@ -29,6 +29,6 @@ install(TARGETS KF${KF_MAJOR_VERSION}KonqSettings EXPORT KF${KF_MAJOR_VERSION}Ko
 install(FILES
   settingsmanager.h
   ${LibKonqSettings_BINARY_DIR}/src/libkonqsettings_export.h
-  DESTINATION ${KDE_INSTALL_INCLUDEDIR_KF} COMPONENT Devel)
+  DESTINATION ${KDE_INSTALL_INCLUDEDIR_KF}/KonqSettings COMPONENT Devel)
 
 

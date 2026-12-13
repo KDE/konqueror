@@ -60,6 +60,7 @@ target_link_libraries(KF${KF_MAJOR_VERSION}Konq PRIVATE KF${KF_MAJOR_VERSION}::B
 # For crc32 in konq_historyloader.cpp
 target_include_directories(KF${KF_MAJOR_VERSION}Konq PRIVATE ${ZLIB_INCLUDE_DIR})
 
+target_include_directories(KF${KF_MAJOR_VERSION}Konq INTERFACE "$<INSTALL_INTERFACE:${KDE_INSTALL_INCLUDEDIR_KF}/Konq>")
 
 set_target_properties(KF${KF_MAJOR_VERSION}Konq PROPERTIES
     VERSION ${KONQ_VERSION}
@@ -81,7 +82,7 @@ install(FILES
     ${LibKonq_BINARY_DIR}/src/libkonq_export.h
     interfaces/selectorinterface.h
 
-    DESTINATION ${KDE_INSTALL_INCLUDEDIR_KF}
+    DESTINATION ${KDE_INSTALL_INCLUDEDIR_KF}/Konq
     COMPONENT Devel
 )
 

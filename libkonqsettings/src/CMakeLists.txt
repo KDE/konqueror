@@ -14,6 +14,8 @@ generate_export_header(KF${KF_MAJOR_VERSION}KonqSettings BASE_NAME libkonqsettin
 
 add_library(KF${KF_MAJOR_VERSION}::KonqSettings ALIAS KF${KF_MAJOR_VERSION}KonqSettings)
 
+target_include_directories(KF${KF_MAJOR_VERSION}KonqSettings INTERFACE "$<INSTALL_INTERFACE:${KDE_INSTALL_INCLUDEDIR_KF}/KonqSettings>")
+
 target_link_libraries(KF${KF_MAJOR_VERSION}KonqSettings
     PUBLIC
     KF${KF_MAJOR_VERSION}::ConfigCore
@@ -32,9 +34,10 @@ install(TARGETS KF${KF_MAJOR_VERSION}KonqSettings EXPORT KF${KF_MAJOR_VERSION}Ko
 ########### install files ###############
 
 install(FILES
+    konqsettingsbase.h
     ${LibKonqSettings_BINARY_DIR}/src/konqsettings.h
     ${LibKonqSettings_BINARY_DIR}/src/libkonqsettings_export.h
-    DESTINATION ${KDE_INSTALL_INCLUDEDIR_KF}
+    DESTINATION ${KDE_INSTALL_INCLUDEDIR_KF}/KonqSettings
     COMPONENT Devel
 )
 
