@@ -8,13 +8,14 @@
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011.
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2024-04-05 17:24+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -57,9 +58,9 @@ msgid ""
 "It looks less nice but it may help if you have a very big folder you want to "
 "spread in two columns."
 msgstr ""
-"Pēc noklusējums apakšmapes tiek rādītas iekšā to vecāka mapē. Ieslēdzot šo "
-"iespēju, apakšmapes tiek rādītas neatkarīgi no vecāka mapēm.\n"
-"Tas izskatās nesmukāk, bet var palīdzēt, ja jums ir ļoti liela mape, ko "
+"Pēc noklusējuma apakšmapes tiek rādītas to vecākmapē. Ieslēdzot šo iespēju, "
+"apakšmapes tiek rādītas atsevišķi.\n"
+"Tas izskatās mazāk glīti, bet var palīdzēt, ja jums ir ļoti liela mape, ko "
 "vēlaties parādīt divās kolonnās."
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbFlattenTree)
@@ -98,20 +99,20 @@ msgid ""
 "of columns depends on the width of the konqueror window and the number of "
 "bookmarks you have."
 msgstr ""
-"Mapes tiek automātiski sadalītas vairākās kolonās. Optimālais kolonu skaits "
-"ir atkarīgs no „Konqueror“ loga platuma un grāmatzīmju skaita."
+"Mapes tiek automātiski sadalītas vairākās kolonnās. Optimālais kolonnu "
+"skaits ir atkarīgs no „Konqueror“ loga platuma un grāmatzīmju skaita."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: bookmarks.ui:74
 #, kde-format
 msgid "Number of columns to show:"
-msgstr "Rādāmo kolonu skaits:"
+msgstr "Rādāmo kolonnu skaits:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, cbShowBackgrounds)
 #: bookmarks.ui:109
 #, kde-format
 msgid "Disable it on slow system to disable background images."
-msgstr "Atslēdziet šo uz lēniem datoriem, lai nerādītu fona attēlus."
+msgstr "Izslēdziet šo lēnās sistēmās, lai nerādītu fona attēlus."
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbShowBackgrounds)
 #: bookmarks.ui:112
@@ -147,13 +148,13 @@ msgstr " kB"
 #: bookmarks.ui:173
 #, kde-format
 msgid "Clear the pixmap cache"
-msgstr "Tīrīt attēlu kešatmiņu"
+msgstr "Notīrīt attēlu kešatmiņu"
 
 #. i18n: ectx: property (text), widget (QPushButton, clearCacheButton)
 #: bookmarks.ui:176
 #, kde-format
 msgid "&Clear Cache"
-msgstr "&Tīrīt kešatmiņu"
+msgstr "&Notīrīt kešatmiņu"
 
 #~ msgid ""
 #~ "<h1>My Bookmarks</h1><p>This module lets you configure the bookmarks home "

@@ -8,13 +8,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: konqueror\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2024-04-06 14:43+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -45,8 +46,8 @@ msgstr "&Izpildīt čaulas komandu..."
 msgid ""
 "KShellCmdPlugin::slotExecuteShellCommand: Program error, please report a bug."
 msgstr ""
-"„KShellCmdPlugin::slotExecuteShellCommand:“ Programmas kļūda. Lūdzu ziņojiet "
-"par to."
+"KShellCmdPlugin::slotExecuteShellCommand: programmas kļūda. Lūdzu, ziņojiet "
+"par kļūdu."
 
 #: kshellcmdplugin.cpp:51
 #, kde-format
@@ -67,7 +68,7 @@ msgstr "Izpildīt čaulas komandu pašreizējā mapē:"
 #: kshellcmdplugin.cpp:85
 #, kde-format
 msgid "Output from command: \"%1\""
-msgstr "Izvade no komandas: „%1“"
+msgstr "Komandas izvade: „%1“"
 
 #~ msgid "no name"
 #~ msgstr "bez nosaukuma"

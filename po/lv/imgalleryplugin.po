@@ -5,13 +5,14 @@
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011.
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: imgalleryplugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-12 00:44+0000\n"
-"PO-Revision-Date: 2024-04-05 17:21+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -70,7 +71,7 @@ msgstr "Rādīt attēla datnes &izmēru"
 #: imgallerydialog.cpp:102
 #, kde-format
 msgid "Show image &dimensions"
-msgstr "Rādīt attēla i&zmēru"
+msgstr "Rādīt attēla &dimensijas"
 
 #: imgallerydialog.cpp:113
 #, kde-format
@@ -151,8 +152,8 @@ msgid ""
 "<p>This makes a copy of all images and the gallery will refer to these "
 "copies instead of the original images.</p>"
 msgstr ""
-"<p>Šis izveido oriģinālo attēlu kopijas un izveidotā galerija atsauksies uz "
-"šīm kopijām, bet ne uz oriģinālajiem attēliem.</p>"
+"<p>Tiek izveidotas visu attēlu kopijas, un galerija atsauksies uz šīm "
+"kopijām, nevis uz oriģinālajiem attēliem.</p>"
 
 #: imgallerydialog.cpp:178
 #, kde-format
@@ -179,8 +180,8 @@ msgid ""
 "><br />and so on</p>"
 msgstr ""
 "<p>Šeit varat norādīt komentāru datni. Komentāru datne satur attēlu "
-"aprakstus. Datnes formāts ir šāds:</p><p> DATNES_NOSAUKUMS1:<br /"
-">Apraksts<br /><br /> DATNES_NOSAUKUMS2:<br />Apraksts<br /><br />un tā "
+"aprakstus. Datnes formāts ir šāds:</p><p>DATNES_NOSAUKUMS1:<br /"
+">Apraksts<br /><br />DATNES_NOSAUKUMS2:<br />Apraksts<br /><br />un tā "
 "tālāk</p>"
 
 #: imgallerydialog.cpp:199
@@ -211,7 +212,7 @@ msgstr "&Lietot citu krāsu dziļumu:"
 #: imgallerydialog.cpp:245
 #, kde-format
 msgid "Color depth:"
-msgstr "Krāsu dziļums"
+msgstr "Krāsu dziļums:"
 
 #: imgalleryplugin.cpp:44
 #, kde-format
@@ -241,7 +242,7 @@ msgstr "Neizdevās izveidot mapi: %1"
 #: imgalleryplugin.cpp:168
 #, kde-format
 msgid "<i>Number of images</i>: %1"
-msgstr "<i> Attēlu skaits</i>: %1"
+msgstr "<i>Attēlu skaits</i>: %1"
 
 #: imgalleryplugin.cpp:169
 #, kde-format

@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the konqueror package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: konqueror\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2025-03-03 16:59+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -40,7 +41,7 @@ msgstr "Noklusējuma darbība"
 #: history_module/history_dlg.ui:23
 #, kde-format
 msgid "Default action when double clicking an URL"
-msgstr "Noklusējuma darbība, klikšķinot uz URL"
+msgstr "Noklusējuma darbība, dubultklikšķinot uz URL"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbLimits)
 #: history_module/history_dlg.ui:36
@@ -58,7 +59,7 @@ msgstr "&URL derīgums beidzas pēc"
 #: history_module/history_dlg.ui:71
 #, kde-format
 msgid "Maximum &number of URLs:"
-msgstr "&Maksimālais URL skaits"
+msgstr "&Maksimālais URL skaits:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbFonts)
 #: history_module/history_dlg.ui:87
@@ -97,7 +98,8 @@ msgstr "Informācija"
 msgid ""
 "Shows the number of times visited and the dates of the first and last "
 "visits, in addition to the URL"
-msgstr "Parāda, URL, apmeklējumu skaitu un pirmā/pēdējā apmeklējuma datumu"
+msgstr ""
+"Papildus URL parāda apmeklējumu skaitu un pirmā un pēdējā apmeklējuma datumu"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbDetailedTips)
 #: history_module/history_dlg.ui:157
@@ -115,7 +117,7 @@ msgstr "Notīrīt vēsturi"
 #, kde-format
 msgctxt "@action:inmenu Add"
 msgid "History Sidebar Module"
-msgstr "Notīrīt vēstures sānu moduli"
+msgstr "Vēstures sānu joslas modulis"
 
 #: history_module/history_module.cpp:162
 #, kde-format
@@ -190,13 +192,13 @@ msgstr[2] "Dienu"
 #: history_module/kcmhistory.cpp:245
 #, kde-format
 msgid "Do you really want to clear the entire history?"
-msgstr "Vai tiešām vēlaties dzēst visu vēsturi?"
+msgstr "Vai tiešām vēlaties notīrīt visu vēsturi?"
 
 #: history_module/kcmhistory.cpp:247
 #, kde-format
 msgctxt "@title:window"
 msgid "Clear History?"
-msgstr "Vai dzēst vēsturi?"
+msgstr "Vai notīrīt vēsturi?"
 
 #: places_module/places_module.cpp:76
 #, kde-format
@@ -213,7 +215,7 @@ msgstr "Vietas"
 #: sidebar_widget.cpp:84
 #, kde-format
 msgid "Restore All Removed Default Buttons"
-msgstr "Atjaunot visas noņemtā noklusējuma pogas"
+msgstr "Atjaunot visas noņemtās noklusējuma pogas"
 
 #: sidebar_widget.cpp:85
 #, kde-format
@@ -263,7 +265,7 @@ msgid ""
 "to proceed?</qt>"
 msgstr ""
 "<qt>Šī darbība noņems visus sānu joslā šobrīd esošos ierakstus un pievienos "
-"noklusējuma ierakstus.<br /><b>This procedure is irreversible.</b><br />Vai "
+"noklusējuma ierakstus.<br /><b>Šo darbību nevar atsaukt.</b><br />Vai "
 "vēlaties turpināt?</qt>"
 
 #: sidebar_widget.cpp:269
@@ -275,7 +277,7 @@ msgstr "Rādīt cilnes pa labi"
 #, kde-format
 msgctxt "@title:window"
 msgid "Set Name"
-msgstr "Nosaukums"
+msgstr "Iestatīt nosaukumu"
 
 #: sidebar_widget.cpp:281
 #, kde-format
@@ -299,24 +301,24 @@ msgid ""
 "click the right mouse button on any of the sidebar buttons and select \"Show "
 "Configuration Button\"."
 msgstr ""
-"Programma ir paslēptas sānu joslas pogas. Lai tās atkal varētu redzēt, "
-"klikšķiniet ar peles labo pogu uz jebkuras sānu joslas pogas un atlasiet "
+"Jūs paslēpāt sānu joslas konfigurācijas pogu. Lai to atkal padarītu redzamu, "
+"ar peles labo pogu noklikšķiniet uz jebkuras sānu joslas pogas un atlasiet "
 "„Rādīt konfigurācijas pogu“."
 
 #: sidebar_widget.cpp:574
 #, kde-format
 msgid "Set Name..."
-msgstr "Norādiet nosaukumu..."
+msgstr "Iestatīt nosaukumu..."
 
 #: sidebar_widget.cpp:575
 #, kde-format
 msgid "Set URL..."
-msgstr "Norādiet URL..."
+msgstr "Iestatīt URL..."
 
 #: sidebar_widget.cpp:576
 #, kde-format
 msgid "Set Icon..."
-msgstr "Norādiet ikonu..."
+msgstr "Iestatīt ikonu..."
 
 #: sidebar_widget.cpp:578
 #, kde-format
@@ -381,7 +383,7 @@ msgstr "Iestatīt &automātisku pārlādēšanu"
 #, kde-format
 msgctxt "@title:window"
 msgid "Set Refresh Timeout (0 disables)"
-msgstr "Iestatīt pārlādēšanas noildzi (0 to izslēdz)"
+msgstr "Iestatīt pārlādēšanas noildzi (0 — izslēgt)"
 
 #: web_module/web_module.cpp:132
 #, kde-format

@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the konqueror package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: konqueror\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2024-04-08 15:38+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -117,7 +118,7 @@ msgstr "Nevar atrast „wget(1)“ komandu,<nl/>lasiet <link>%1</link>."
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot verify destination<nl/><filename>%1</filename><nl/>%2"
-msgstr "Nevar pārbaudīt<nl/><filename>%1</filename><nl/>%2"
+msgstr "Nevar pārbaudīt galamērķi<nl/><filename>%1</filename><nl/>%2"
 
 #: app/archivedialog.cpp:408
 #, kde-kuit-format
@@ -125,13 +126,13 @@ msgctxt "@info"
 msgid ""
 "The archive directory<nl/><filename>%1</filename><nl/>already exists as a "
 "file."
-msgstr "Arhīva mape<nl/><filename>%1</filename><nl/>jau eksistē kā datne."
+msgstr "Arhīva mape<nl/><filename>%1</filename><nl/>jau pastāv kā datne."
 
 #: app/archivedialog.cpp:409
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The archive directory<nl/><filename>%1</filename><nl/>already exists."
-msgstr "Arhīva mape<nl/><filename>%1</filename><nl/>jau eksistē."
+msgstr "Arhīva mape<nl/><filename>%1</filename><nl/>jau pastāv."
 
 #: app/archivedialog.cpp:413
 #, kde-kuit-format
@@ -139,18 +140,18 @@ msgctxt "@info"
 msgid ""
 "The archive file<nl/><filename>%1</filename><nl/>already exists as a "
 "directory."
-msgstr "Arhīva datne<nl/><filename>%1</filename><nl/>jau eksistē kā mape."
+msgstr "Arhīva datne<nl/><filename>%1</filename><nl/>jau pastāv kā mape."
 
 #: app/archivedialog.cpp:414
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The archive file <nl/><filename>%1</filename><nl/>already exists."
-msgstr "Arhīva datne <nl/><filename>%1</filename><nl/>jau eksistē."
+msgstr "Arhīva datne <nl/><filename>%1</filename><nl/>jau pastāv."
 
 #: app/archivedialog.cpp:418
 #, kde-format
 msgid "Archive Already Exists"
-msgstr "Arhīvs jau eksistē"
+msgstr "Arhīvs jau pastāv"
 
 #: app/archivedialog.cpp:448
 #, kde-kuit-format
@@ -162,7 +163,7 @@ msgstr "Nevar izdzēst sākotnējo arhīvu<nl/><filename>%1</filename><nl/>%2"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Cannot create a temporary directory<nl/><filename>%1</filename><nl/>"
-msgstr "Neizdodas izveidot pagaidu mapi <nl/><filename>%1</filename><nl/>"
+msgstr "Neizdodas izveidot pagaidu mapi<nl/><filename>%1</filename><nl/>"
 
 #: app/archivedialog.cpp:537
 #, kde-kuit-format
@@ -250,7 +251,7 @@ msgstr ""
 #: app/main.cpp:26
 #, kde-format
 msgid "Web Archiver"
-msgstr "Tīmekļa arhīvs"
+msgstr "Tīmekļa arhivētājs"
 
 #: app/main.cpp:27
 #, kde-format
@@ -260,7 +261,7 @@ msgstr "0.0.1"
 #: app/main.cpp:28
 #, kde-format
 msgid "Archive a web page"
-msgstr "Arhīva tīmekļa vietne"
+msgstr "Arhivēt tīmekļa lapu"
 
 #: app/main.cpp:30
 #, kde-format
@@ -304,7 +305,8 @@ msgstr "Neizmantot starpniekserveri"
 #: app/settings.kcfg:19
 #, kde-format
 msgid "Do not use the system proxy settings to fetch the web page"
-msgstr "Neizmantot starpniekserveri, lai iegūtu tīmekļa vietni"
+msgstr ""
+"Neizmantot sistēmas starpniekservera iestatījumus tīmekļa lapas iegūšanai"
 
 #. i18n: ectx: label, entry (RandomWait), group (Options)
 #: app/settings.kcfg:24
@@ -317,7 +319,7 @@ msgstr "Nejaušs gaidīšanas laiks"
 #, kde-format
 msgid "Vary the wait time between requests, to confuse server log analysis"
 msgstr ""
-"Mainīt gaidīšanas laiku starp pieprasījumiem, lai mulsināta servera žurnāla "
+"Mainīt gaidīšanas laiku starp pieprasījumiem, lai mulsinātu servera žurnāla "
 "analīzi"
 
 #. i18n: ectx: label, entry (FixExtensions), group (Options)
@@ -347,7 +349,7 @@ msgid ""
 "      "
 msgstr ""
 "<p>Lejupielādētās datnes saglabāt vienā mapē ar tādu datnes paplašinājumu, "
-"kas ir piemērots lokālai pārlūkošanai\n"
+"kas ir piemērots lokālai pārlūkošanai.\n"
 "                        Piemēram, galvenā HTML lapa vienmēr sauksies „index."
 "html“, bet attālinātā .php lapa tiks saglabāta ar standarta .html "
 "paplašinājumu.</p>\n"
@@ -378,9 +380,9 @@ msgid ""
 "p>\n"
 "      "
 msgstr ""
-"<p>Palaist termināļa procesu termināļa logā. Pēc lejupielādes beigām "
-"termināļa logu aizvērt.</p>\n"
-"               <p>Ja šī opcija ir ieslēgta, lejupielāde notiks fonā. Tās "
+"<p>Palaist lejupielādes procesu termināļa logā. Kad lejupielāde ir pabeigta, "
+"aizveriet termināļa logu.</p>\n"
+"               <p>Ja šī opcija ir izslēgta, lejupielāde notiks fonā. Tās "
 "progress būs redzams sesijas žurnāla datnē.</p>\n"
 "      "
 
@@ -400,7 +402,7 @@ msgstr "Aizvērt šo logu pēc veiksmīgas lejupielādes"
 #: app/settings.kcfg:56
 #, kde-format
 msgid "Archive &type:"
-msgstr "Arhīvs &tips:"
+msgstr "Arhīva &tips:"
 
 #. i18n: ectx: tooltip, entry (ArchiveType), group (Options)
 #: app/settings.kcfg:57

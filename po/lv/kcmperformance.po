@@ -5,13 +5,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2007.
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmperformance\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2024-04-06 14:29+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -55,10 +56,10 @@ msgid ""
 "In some cases, it is actually possible that this will reduce perceived "
 "performance.</p>"
 msgstr ""
-"<p>Ja ieslēgts, tad „Konqueror“ vienmēr mēģinās turēt priekšielādētu vienu "
-"savu instanci instance, kas ļaus jauniem logiem atvērties ātrāk.</"
-"p><p><b>Uzmanību:</b> dažos gadījumos pastāv iespēja, ka tas tieši samazinās "
-"uzskatāmo veiktspēju.</p>"
+"<p>Ja ieslēgts, „Konqueror“ vienmēr mēģinās turēt gatavu vienu "
+"priekšielādētu instanci — ja tādas nav, fonā tiks priekšielādēta jauna, lai "
+"logi vienmēr atvērtos ātri.</p><p><b>Uzmanību:</b> dažos gadījumos tas var "
+"pat samazināt šķietamo veiktspēju.</p>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox1)
 #: konqueror_ui.ui:17
@@ -99,15 +100,15 @@ msgstr ""
 "instalētās lietojumprogrammas utt.), bet gadījumā, ja ir notikušas izmaiņas "
 "konfigurācijā kopš pēdējās pārbaudes, ir jāaktualizē sistēmas konfigurācijas "
 "kešatmiņa („KSyCoCa“).</p><p>Šī opcija aiztur pārbaudi, kā rezultātā novērš "
-"visu mapju, kas satur aprakstus par sistēmu KDE startēšanai, skenēšanu, tādā "
+"visu sistēmu aprakstošo datņu mapju skenēšanu KDE palaišanas laikā, tādā "
 "veidā padarot KDE startēšanos ātrāku. Tomēr retos gadījumos, kad sistēmas "
 "konfigurācija var būt izmainīta kopš pēdējās pārbaudes, bet šī izmaiņa ir "
 "vajadzīga vēl pirms notiek aizturētā pārbaude, šī opcija var izraisīt "
-"dažādas problēmas (iztrūkstošas lietojumprogrammas „K“ izvēlnē <i>„K Menu“</"
-"i>, paziņojumus no lietojumprogrammām par neatrastiem nepieciešamiem MIME "
-"tipiem utt.).</p><p>Sistēmas konfigurācijas izmaiņas pārsvarā notiek "
-"lietojumprogrammu (at)instalēšanas rezultātā. Tādēļ ir ieteicams izslēgt šo "
-"opciju uz laiku, kad tiek veikta lietojumprogrammu (at)instalācija.</p>"
+"dažādas problēmas (iztrūkstošas lietojumprogrammas „K“ izvēlnē, paziņojumus "
+"no lietojumprogrammām par neatrastiem nepieciešamiem MIME tipiem utt.).</"
+"p><p>Sistēmas konfigurācijas izmaiņas pārsvarā notiek lietojumprogrammu "
+"(at)instalēšanas rezultātā. Tādēļ ir ieteicams izslēgt šo opciju uz laiku, "
+"kad tiek veikta lietojumprogrammu (at)instalācija.</p>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gb_)
 #: system_ui.ui:8
@@ -119,7 +120,7 @@ msgstr "Sistēmas konfigurācija"
 #: system_ui.ui:14
 #, kde-format
 msgid "Disable &system configuration startup check"
-msgstr "Izslēgt &sistēmas konfigurācijas pārbaudi pie palaišanas"
+msgstr "Izslēgt &sistēmas konfigurācijas pārbaudi palaišanas laikā"
 
 #. i18n: ectx: property (text), widget (QLabel, label_kbuildsycoca)
 #: system_ui.ui:21
