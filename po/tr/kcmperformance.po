@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: applications-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2026-11-19 19:32+0300\n"
+"PO-Revision-Date: 2026-12-20 13:38+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: kcmperformance.cpp:32
 #, kde-format
@@ -55,28 +55,28 @@ msgid ""
 "In some cases, it is actually possible that this will reduce perceived "
 "performance.</p>"
 msgstr ""
-"<p>Etkinleştirilmişse Konqueror her zaman önyüklü bir Konqueror örneğini "
+"<p>Etkinleştirilmişse Konqueror her zaman önden yüklü bir Konqueror örneğini "
 "hazır bulundurur; bir örneğin kullanılabilir olmadığı her durumda arka "
-"planda önyükleme yapılır, bu nedenle pencereler tez açılır.</p><p><b>Uyarı:</"
-"b> Bu seçenek bazı durumlarda algılanan başarımı düşürür.</p>"
+"planda önden yükleme yapılır, bu nedenle pencereler tez açılır.</"
+"p><p><b>Uyarı:</b> Bu seçenek bazı durumlarda algılanan başarımı düşürür.</p>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox1)
 #: konqueror_ui.ui:17
 #, kde-format
 msgid "Preloading"
-msgstr "Önyükleme"
+msgstr "Önden Yükleme"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cb_preload_on_startup)
 #: konqueror_ui.ui:23
 #, kde-format
 msgid "Preload an instance after desktop startup"
-msgstr "Masaüstü başlangıcından sonra önyükleme yap"
+msgstr "Masaüstü başlangıcından sonra önden yükle"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cb_always_have_preloaded)
 #: konqueror_ui.ui:30
 #, kde-format
 msgid "Always try to have one preloaded instance"
-msgstr "En az bir önyüklü örnek bulundurmaya çalış"
+msgstr "En az bir önden yüklü örnek bulundurmaya çalış"
 
 #: system.cpp:22
 #, kde-format
@@ -103,7 +103,7 @@ msgstr ""
 "taranması işlemi atlanmış olur ve KDE'nin daha hızlı başlaması sağlanır. "
 "Bununla birlikte, sistem yapılandırması değiştirilmişse ve bu denetime "
 "değişiklik tarafından gereksinim duyuluyorsa bu ayarda yaptığınız değişiklik "
-"bazı sorunlara neden olabilir (K Menü içerisnde kayıp uygulamalar, "
+"bazı sorunlara neden olabilir (K Menü içerisinde kayıp uygulamalar, "
 "uygulamaların gerek duyduğu mime türlerinin kayıp olduğunu raporlaması vs.)."
 "</p><p>Sistem yapılandırması değişiklikleri genellikle uygulamaların "
 "kaldırılması nedeni ile oluşur. Bu nedenle, bir uygulama kaldırıldığında bu "
