@@ -3,14 +3,15 @@
 # Copyright (C) 2003, 2004, 2005, 2006, 2008 Free Software Foundation, Inc.
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006, 2008.
+# Mirzobek Idiyev <idiyevmh@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: konqueror\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2008-06-08 22:24+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,35 +28,36 @@ msgstr "&Vositalar"
 #: kshellcmdexecutor.cpp:106
 #, kde-format
 msgid "Input Required:"
-msgstr ""
+msgstr "Kiritiş talab qilinadi:"
 
 #: kshellcmdplugin.cpp:32
 #, kde-format
 msgid "&Execute Shell Command..."
-msgstr "She&ll buyrugʻini bajarish"
+msgstr "She&ll buyruğini bajariş"
 
 #: kshellcmdplugin.cpp:41
 #, kde-format
 msgid ""
 "KShellCmdPlugin::slotExecuteShellCommand: Program error, please report a bug."
 msgstr ""
+"KShellCmdPlugin::slotExecuteShellCommand: Dastur xatoligi, iltimos xato "
+"haqida xabar bering."
 
 #: kshellcmdplugin.cpp:51
 #, kde-format
 msgid "Executing shell commands works only on local directories."
-msgstr ""
+msgstr "Qobiq buyruqlarini bajariş faqat mahalliy jildlarda işlaydi."
 
 #: kshellcmdplugin.cpp:73
-#, fuzzy, kde-format
-#| msgid "Execute Shell Command"
+#, kde-format
 msgctxt "@title:window"
 msgid "Execute Shell Command"
-msgstr "Shell buyrugʻini bajarish"
+msgstr "Qobiq buyruğini bajariş"
 
 #: kshellcmdplugin.cpp:74
 #, kde-format
 msgid "Execute shell command in current directory:"
-msgstr "Joriy jildda shell buyrugʻini bajarish:"
+msgstr "Joriy jildda shell buyruğini bajariş:"
 
 #: kshellcmdplugin.cpp:85
 #, kde-format

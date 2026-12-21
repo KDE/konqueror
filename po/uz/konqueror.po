@@ -3,14 +3,15 @@
 # Copyright (C) 2003, 2004, 2005, 2006, 2008 Free Software Foundation, Inc.
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006, 2008.
+# Mirzobek Idiyev <idiyevmh@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: konqueror\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 12:50+0000\n"
 "PO-Revision-Date: 2008-06-08 22:24+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -21,110 +22,104 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #: src/configdialog.cpp:96
-#, fuzzy, kde-format
-#| msgid "File Management"
+#, kde-format
 msgctxt ""
 "@title:tab The file manager behavior tab. Also used in the list of tabs for "
 "consistency"
 msgid "File Manager Behavior"
-msgstr "Fayl boshqaruvi"
+msgstr "Fayl menejeri xatti-harakati"
 
 #: src/downloadactionquestion.cpp:160
 #, kde-format
 msgctxt "@label Type of file"
 msgid "Type: %1"
-msgstr ""
+msgstr "Turi: %1"
 
 #: src/downloadactionquestion.cpp:168
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Remember action for files of this type"
-msgstr ""
+msgstr "Uşbu turdagi fayllar uçun amalni eslab qoliş"
 
 #: src/downloadactionquestion.cpp:281
 #, kde-format
 msgctxt "@info"
 msgid "Save '%1'?"
-msgstr ""
+msgstr "'%1' saqlansinmi?"
 
 #: src/downloadactionquestion.cpp:283
-#, fuzzy, kde-format
-#| msgid "Open with %1"
+#, kde-format
 msgctxt "@info"
 msgid "Open '%1'?"
-msgstr "%1 bilan ochish"
+msgstr "'%1' oçilsinmi?"
 
 #: src/downloadactionquestion.cpp:301
-#, fuzzy, kde-format
-#| msgid "&Open With"
+#, kde-format
 msgctxt "@label:button"
 msgid "&Open with..."
-msgstr "&Bilan ochish"
+msgstr "&Bilan oçiş..."
 
 #: src/downloadactionquestion.cpp:309 src/downloadactionquestion.cpp:462
-#, fuzzy, kde-format
-#| msgid "Open with %1"
+#, kde-format
 msgctxt "@label:button"
 msgid "&Open with %1"
-msgstr "%1 bilan ochish"
+msgstr "%1 bilan &oçiş"
 
 #: src/downloadactionquestion.cpp:318
-#, fuzzy, kde-format
-#| msgid "&Open With"
+#, kde-format
 msgctxt "@label:button"
 msgid "&Open with"
-msgstr "&Bilan ochish"
+msgstr "&Bilan oçiş"
 
 #: src/downloadactionquestion.cpp:334
 #, kde-format
 msgctxt "@label:button"
 msgid "&Display in %1"
-msgstr ""
+msgstr "%1 da &körsatiş"
 
 #: src/downloadactionquestion.cpp:346
 #, kde-format
 msgctxt "@label:button"
 msgid "&Display in"
-msgstr ""
+msgstr "&Da körsatiş"
 
 #: src/downloadactionquestion.cpp:368
-#, fuzzy, kde-format
-#| msgid "Open with %1"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Open &with %1"
-msgstr "%1 bilan ochish"
+msgstr "%1 &bilan oçiş"
 
 #: src/downloadactionquestion.cpp:400
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Display &in %1"
-msgstr ""
+msgstr "%1 &da körsatiş"
 
 #: src/downloadactionquestion.cpp:422
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Viewers not supporting this file"
-msgstr ""
+msgstr "Uşbu faylni qöllab-quvvatlamaydigan köruvçilar"
 
 #: src/downloadactionquestion.cpp:426
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Viewers unlikely to display the file"
-msgstr ""
+msgstr "Faylni körsatişi ehtimoldan yiroq köruvçilar"
 
 #: src/downloadactionquestion.cpp:427
 #, kde-format
 msgctxt "The name of the file the user wants to open"
 msgid "this file"
-msgstr ""
+msgstr "uşbu fayl"
 
 #: src/downloadactionquestion.cpp:428
 #, kde-format
@@ -134,19 +129,22 @@ msgid ""
 "type is incorrect or if a viewer can display %1 even if it doesn't "
 "officially support it.</p>"
 msgstr ""
+"<p>%1 ni körsatişi kutilmaydigan köruvçilar. Ulardan foydalaniş katta "
+"ehtimol bilan muvaffaqiyatsiz tugaydi.</p><p>Uşbu tanlovlar aniqlangan fayl "
+"turi notöğri bölgan yoki köruvçi rasman qöllab-quvvatlamasa ham %1 ni "
+"körsata oladigan hollarda taqdim etiladi.</p>"
 
 #: src/downloadactionquestion.cpp:449
-#, fuzzy, kde-format
-#| msgid "Name:"
+#, kde-format
 msgctxt "@label File name"
 msgid "Name: %1"
-msgstr "Nomi:"
+msgstr "Nomi: %1"
 
 #: src/downloadactionquestion.cpp:451
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "This is the file name suggested by the server"
-msgstr ""
+msgstr "Bu server tomonidan taklif qilingan fayl nomi"
 
 #: src/konqapplication.cpp:115
 #, kde-format
@@ -154,6 +152,8 @@ msgid ""
 "<p>You're running Konqueror as root. This requires enabling a highly "
 "insecure mode in the browser component.</p><p>What do you want to do?</p>"
 msgstr ""
+"<p>Siz Konqueror’ni root sifatida işga tuşiryapsiz. Bu brauzer komponentida "
+"juda xavfli rejimni yoqişni talab qiladi.</p><p>Nima qilişni xohlaysiz?</p>"
 
 #: src/konqapplication.cpp:158
 #, kde-format
@@ -163,92 +163,90 @@ msgstr "Konqueror"
 #: src/konqapplication.cpp:159
 #, kde-format
 msgid "Web browser, file manager and document viewer."
-msgstr "Veb-brauzer, fayl boshqaruvchi va hujjat koʻruvchi."
+msgstr "Veb-brauzer, fayl boşqaruvçi va hujjat köruvçi."
 
 #: src/konqapplication.cpp:161
-#, fuzzy, kde-format
-#| msgid "(C) 1999-2007, The Konqueror developers"
+#, kde-format
 msgid "(C) 1999-2023, The Konqueror developers"
-msgstr "(C) 1999-2007, Konqueror tuzuvchilari"
+msgstr "(C) 1999-2023, Konqueror dasturçilari"
 
 #: src/konqapplication.cpp:175
 #, kde-format
 msgid "Stefano Crocco"
-msgstr ""
+msgstr "Stefano Crocco"
 
 #: src/konqapplication.cpp:175
 #, kde-format
 msgid "Current maintainer"
-msgstr ""
+msgstr "Joriy taʼminotçi"
 
 #: src/konqapplication.cpp:176
 #, kde-format
 msgid "David Faure"
-msgstr ""
+msgstr "David Faure"
 
 #: src/konqapplication.cpp:176
-#, fuzzy, kde-format
-#| msgid "Developer (framework, parts, JavaScript, I/O library) and maintainer"
+#, kde-format
 msgid ""
 "Developer (framework, parts, JavaScript, I/O library) and former maintainer"
 msgstr ""
-"Tuzuvchi (freymvork, qismlar, JavaScript, K/Ch kutubxonasi) va taʼminlovchi"
+"Dasturçi (freymvork, qismlar, JavaScript, K/Ç kutubxonasi) va sobiq saqlovçi"
 
 #: src/konqapplication.cpp:177
 #, kde-format
 msgid "Simon Hausmann"
-msgstr ""
+msgstr "Simon Hausmann"
 
 #: src/konqapplication.cpp:177
 #, kde-format
 msgid "Developer (framework, parts)"
-msgstr "Tuzuvchi (freymvork, qismlar)"
+msgstr "Tuzuvçi (freymvork, qismlar)"
 
 #: src/konqapplication.cpp:178
 #, kde-format
 msgid "Michael Reiher"
-msgstr ""
+msgstr "Michael Reiher"
 
 #: src/konqapplication.cpp:178 src/konqapplication.cpp:206
 #: src/konqapplication.cpp:212
 #, kde-format
 msgid "Developer (framework)"
-msgstr "Tuzuvchi (freymvork)"
+msgstr "Tuzuvçi (freymvork)"
 
 #: src/konqapplication.cpp:179
 #, kde-format
 msgid "Matthias Welk"
-msgstr ""
+msgstr "Matthias Welk"
 
 #: src/konqapplication.cpp:179
 #, kde-format
 msgid "Developer"
-msgstr "Tuzuvchi"
+msgstr "Tuzuvçi"
 
 #: src/konqapplication.cpp:180
 #, kde-format
 msgid "Alexander Neundorf"
-msgstr ""
+msgstr "Alexander Neundorf"
 
 #: src/konqapplication.cpp:180
 #, kde-format
 msgid "Developer (List views)"
-msgstr "Tuzuvchi (roʻyxat sifatida koʻrish)"
+msgstr "Tuzuvçi (röyxat sifatida köriş)"
 
 #: src/konqapplication.cpp:181
 #, kde-format
 msgid "Michael Brade"
-msgstr ""
+msgstr "Michael Brade"
 
 #: src/konqapplication.cpp:181
 #, kde-format
 msgid "Developer (List views, I/O library)"
-msgstr "Tuzuvchi (roʻyxat sifatida koʻrish, K/Ch kutubxonasi)"
+msgstr "Tuzuvçi (röyxat sifatida köriş, K/Ç kutubxonasi)"
 
 #: src/konqapplication.cpp:182
 #, kde-format
 msgid "Lars Knoll"
-msgstr ""
+msgstr "Lars Knoll"
 
 #: src/konqapplication.cpp:182 src/konqapplication.cpp:183
 #: src/konqapplication.cpp:184 src/konqapplication.cpp:186
@@ -257,143 +255,143 @@ msgstr ""
 #: src/konqapplication.cpp:192 src/konqapplication.cpp:194
 #, kde-format
 msgid "Developer (HTML rendering engine)"
-msgstr "Tuzuvchi (HTML qismi)"
+msgstr "Tuzuvçi (HTML qismi)"
 
 #: src/konqapplication.cpp:183
 #, kde-format
 msgid "Dirk Mueller"
-msgstr ""
+msgstr "Dirk Mueller"
 
 #: src/konqapplication.cpp:184
 #, kde-format
 msgid "Peter Kelly"
-msgstr ""
+msgstr "Peter Kelly"
 
 #: src/konqapplication.cpp:185
 #, kde-format
 msgid "Waldo Bastian"
-msgstr ""
+msgstr "Waldo Bastian"
 
 #: src/konqapplication.cpp:185
 #, kde-format
 msgid "Developer (HTML rendering engine, I/O library)"
-msgstr "Tuzuvchi (HTML qismi, K/Ch kutubxonasi)"
+msgstr "Tuzuvçi (HTML qismi, K/Ç kutubxonasi)"
 
 #: src/konqapplication.cpp:186
 #, kde-format
 msgid "Germain Garand"
-msgstr ""
+msgstr "Germain Garand"
 
 #: src/konqapplication.cpp:187 src/konqapplication.cpp:215
 #, kde-format
 msgid "Leo Savernik"
-msgstr ""
+msgstr "Leo Savernik"
 
 #: src/konqapplication.cpp:188
 #, kde-format
 msgid "Stephan Kulow"
-msgstr ""
+msgstr "Stephan Kulow"
 
 #: src/konqapplication.cpp:188
 #, kde-format
 msgid ""
 "Developer (HTML rendering engine, I/O library, regression test framework)"
-msgstr "Tuzuvchi (HTML qismi, K/Ch kutubxonasi, sinov freymvork)"
+msgstr "Tuzuvçi (HTML qismi, K/Ç kutubxonasi, sinov freymvork)"
 
 #: src/konqapplication.cpp:189
 #, kde-format
 msgid "Antti Koivisto"
-msgstr ""
+msgstr "Antti Koivisto"
 
 #: src/konqapplication.cpp:190
 #, kde-format
 msgid "Zack Rusin"
-msgstr ""
+msgstr "Zack Rusin"
 
 #: src/konqapplication.cpp:191
 #, kde-format
 msgid "Tobias Anton"
-msgstr ""
+msgstr "Tobias Anton"
 
 #: src/konqapplication.cpp:192
 #, kde-format
 msgid "Lubos Lunak"
-msgstr ""
+msgstr "Lubos Lunak"
 
 #: src/konqapplication.cpp:193
 #, kde-format
 msgid "Maks Orlovich"
-msgstr ""
+msgstr "Maks Orlovich"
 
 #: src/konqapplication.cpp:193 src/konqapplication.cpp:195
 #, kde-format
 msgid "Developer (HTML rendering engine, JavaScript)"
-msgstr "Tuzuvchi (HTML qismi, K/Ch kutubxonasi, JavaScript)"
+msgstr "Tuzuvçi (HTML qismi, K/Ç kutubxonasi, JavaScript)"
 
 #: src/konqapplication.cpp:194
 #, kde-format
 msgid "Allan Sandfeld Jensen"
-msgstr ""
+msgstr "Allan Sandfeld Jensen"
 
 #: src/konqapplication.cpp:195
 #, kde-format
 msgid "Apple Safari Developers"
-msgstr ""
+msgstr "Apple Safari dasturçilari"
 
 #: src/konqapplication.cpp:196
 #, kde-format
 msgid "Harri Porten"
-msgstr ""
+msgstr "Harri Porten"
 
 #: src/konqapplication.cpp:196
 #, kde-format
 msgid "Developer (JavaScript)"
-msgstr "Tuzuvchi (JavaScript)"
+msgstr "Tuzuvçi (JavaScript)"
 
 #: src/konqapplication.cpp:197
 #, kde-format
 msgid "Koos Vriezen"
-msgstr ""
+msgstr "Koos Vriezen"
 
 #: src/konqapplication.cpp:197
 #, kde-format
 msgid "Developer (Java applets and other embedded objects)"
-msgstr "Tuzuvchi (JavaScript va boshqa obʼektlar)"
+msgstr "Tuzuvçi (JavaScript va boşqa obʼektlar)"
 
 #: src/konqapplication.cpp:198
 #, kde-format
 msgid "Matt Koss"
-msgstr ""
+msgstr "Matt Koss"
 
 #: src/konqapplication.cpp:198 src/konqapplication.cpp:199
 #, kde-format
 msgid "Developer (I/O library)"
-msgstr "Tuzuvchi (K/Ch kutubxonasi)"
+msgstr "Tuzuvçi (K/Ç kutubxonasi)"
 
 #: src/konqapplication.cpp:199
 #, kde-format
 msgid "Alex Zepeda"
-msgstr ""
+msgstr "Alex Zepeda"
 
 #: src/konqapplication.cpp:200
 #, kde-format
 msgid "Richard Moore"
-msgstr ""
+msgstr "Richard Moore"
 
 #: src/konqapplication.cpp:200 src/konqapplication.cpp:201
 #, kde-format
 msgid "Developer (Java applet support)"
-msgstr "Tuzuvchi (Java applet imkoniyati)"
+msgstr "Tuzuvçi (Java applet imkoniyati)"
 
 #: src/konqapplication.cpp:201
 #, kde-format
 msgid "Dima Rogozin"
-msgstr ""
+msgstr "Dima Rogozin"
 
 #: src/konqapplication.cpp:202
 #, kde-format
 msgid "Wynn Wilkes"
-msgstr ""
+msgstr "Wynn Wilkes"
 
 #: src/konqapplication.cpp:202
 #, kde-format
@@ -401,58 +399,58 @@ msgid ""
 "Developer (Java 2 security manager support,\n"
 " and other major improvements to applet support)"
 msgstr ""
-"Tuzuvchi (Java 2 xavfsizlik boshqaruvchi imkoniyati va boshqa appletga doir "
+"Tuzuvçi (Java 2 xavfsizlik boşqaruvçi imkoniyati va boşqa appletga doir "
 "imkoniyatlar)"
 
 #: src/konqapplication.cpp:203
 #, kde-format
 msgid "Stefan Schimanski"
-msgstr ""
+msgstr "Stefan Schimanski"
 
 #: src/konqapplication.cpp:203
 #, kde-format
 msgid "Developer (Netscape plugin support)"
-msgstr "Tuzuvchi (Netscape plagin imkoniyati)"
+msgstr "Tuzuvçi (Netscape plagin imkoniyati)"
 
 #: src/konqapplication.cpp:204
 #, kde-format
 msgid "George Staikos"
-msgstr ""
+msgstr "(C) 2004, Jorj Staykos (George Staikos)"
 
 #: src/konqapplication.cpp:204
 #, kde-format
 msgid "Developer (SSL, Netscape plugins)"
-msgstr "Tuzuvchi (SSL, Netscape plaginlar)"
+msgstr "Tuzuvçi (SSL, Netscape plaginlar)"
 
 #: src/konqapplication.cpp:205
 #, kde-format
 msgid "Dawit Alemayehu"
-msgstr ""
+msgstr "Dawit Alemayehu"
 
 #: src/konqapplication.cpp:205
 #, kde-format
 msgid "Developer (I/O library, Authentication support)"
-msgstr "Tuzuvchi (K/Ch kutubxonasi, tasdiqlash imkoniyati)"
+msgstr "Tuzuvçi (K/Ç kutubxonasi, tasdiqlaş imkoniyati)"
 
 #: src/konqapplication.cpp:206
 #, kde-format
 msgid "Carsten Pfeiffer"
-msgstr ""
+msgstr "Carsten Pfeiffer"
 
 #: src/konqapplication.cpp:207
 #, kde-format
 msgid "Torsten Rahn"
-msgstr ""
+msgstr "Torsten Rahn"
 
 #: src/konqapplication.cpp:207
 #, kde-format
 msgid "Graphics/icons"
-msgstr "Grafika va nishonchalar"
+msgstr "Grafika va nişonçalar"
 
 #: src/konqapplication.cpp:208
 #, kde-format
 msgid "Torben Weis"
-msgstr ""
+msgstr "Torben Weis"
 
 #: src/konqapplication.cpp:208
 #, kde-format
@@ -462,47 +460,47 @@ msgstr "KFM muallifi"
 #: src/konqapplication.cpp:209
 #, kde-format
 msgid "Joseph Wenninger"
-msgstr ""
+msgstr "Joseph Wenninger"
 
 #: src/konqapplication.cpp:209
 #, kde-format
 msgid "Developer (navigation panel framework)"
-msgstr "Tuzuvchi (oʻtish paneli)"
+msgstr "Tuzuvçi (ötiş paneli)"
 
 #: src/konqapplication.cpp:210
 #, kde-format
 msgid "Stephan Binner"
-msgstr ""
+msgstr "Stephan Binner"
 
 #: src/konqapplication.cpp:210
 #, kde-format
 msgid "Developer (misc stuff)"
-msgstr "Tuzuvchi (har xil narsa)"
+msgstr "Tuzuvçi (har xil narsa)"
 
 #: src/konqapplication.cpp:211
 #, kde-format
 msgid "Ivor Hewitt"
-msgstr ""
+msgstr "Ivor Hewitt"
 
 #: src/konqapplication.cpp:211
 #, kde-format
 msgid "Developer (AdBlock filter)"
-msgstr "Tuzuvchi (AdBlock filteri)"
+msgstr "Tuzuvçi (AdBlock filteri)"
 
 #: src/konqapplication.cpp:212
 #, kde-format
 msgid "Eduardo Robles Elvira"
-msgstr ""
+msgstr "Eduardo Robles Elvira"
 
 #: src/konqapplication.cpp:213
 #, kde-format
 msgid "Matthias Kalle Dalheimer"
-msgstr ""
+msgstr "Matthias Kalle Dalheimer"
 
 #: src/konqapplication.cpp:214
 #, kde-format
 msgid "Daniel Molkentin"
-msgstr ""
+msgstr "Daniel Molkentin"
 
 #: src/konqapplication.cpp:215
 #, kde-format
@@ -510,66 +508,66 @@ msgid ""
 "JavaScript access controls\n"
 "Per-domain policies extensions"
 msgstr ""
+"JavaScript kirişni boşqariş\n"
+"Har bir domen uçun siyosat kengaytmalari"
 
 #: src/konqapplication.cpp:226
-#, fuzzy, kde-format
-#| msgid "Start without a default window"
+#, kde-format
 msgid "Start without a default window, when called without URLs"
-msgstr "Andoza oynasiz boshlash"
+msgstr "URL manzillarisiz çagirilganda standart oynasiz işga tuşiriş"
 
 #: src/konqapplication.cpp:227
 #, kde-format
 msgid ""
 "Preload for later use. This mode does not support URLs on the command line"
 msgstr ""
+"Keyinroq foydalaniş uçun oldindan yuklaş. Bu rejim buyruq satridagi URL "
+"manzillarini qöllab-quvvatlamaydi"
 
 #: src/konqapplication.cpp:228
 #, kde-format
 msgid "Profile to open (DEPRECATED, IGNORED)"
-msgstr ""
+msgstr "Oçiladigan profil (ESKIRGAN, EʼTIBORSIZ QOLDIRILADI)"
 
 #: src/konqapplication.cpp:228
 #, kde-format
 msgid "profile"
-msgstr ""
+msgstr "profil"
 
 #: src/konqapplication.cpp:229
-#, fuzzy, kde-format
-#| msgid "List available profiles"
+#, kde-format
 msgid "List available sessions and exit"
-msgstr "Mavjud boʻlgan profillarni koʻrsatish"
+msgstr "Mavjud seanslarni röyxatlaş va çiqiş"
 
 #: src/konqapplication.cpp:230
-#, fuzzy, kde-format
-#| msgid "Location to open"
+#, kde-format
 msgid "Session to open"
-msgstr "Koʻrish uchun manzil"
+msgstr "Oçiladigan seans"
 
 #: src/konqapplication.cpp:230
-#, fuzzy, kde-format
-#| msgid "Sessions"
+#, kde-format
 msgid "session"
-msgstr "Seanslar"
+msgstr "seans"
 
 #: src/konqapplication.cpp:231
 #, kde-format
 msgid "Mimetype to use for this URL (e.g. text/html or inode/directory)"
-msgstr "Bu URL uchun MIME turi (m-n text/html yoki inode/directory)"
+msgstr "Bu URL uçun MIME turi (m-n text/html yoki inode/directory)"
 
 #: src/konqapplication.cpp:231
 #, kde-format
 msgid "mimetype"
-msgstr ""
+msgstr "mime-tur"
 
 #: src/konqapplication.cpp:232
 #, kde-format
 msgid "Part to use (e.g. khtml or kwebkitpart)"
-msgstr ""
+msgstr "Işlatiladigan qism (masalan, khtml yoki kwebkitpart)"
 
 #: src/konqapplication.cpp:232
-#, fuzzy, kde-format
+#, kde-format
 msgid "service"
-msgstr "Fayllarni tanlash:"
+msgstr "xizmat"
 
 #: src/konqapplication.cpp:233
 #, kde-format
@@ -577,11 +575,14 @@ msgid ""
 "For URLs that point to files, opens the directory and selects the file, "
 "instead of opening the actual file"
 msgstr ""
+"Fayllarga işora qiluvçi URL manzillar uçun haqiqiy faylni oçiş örniga jildni "
+"oçadi va faylni tanlaydi"
 
 #: src/konqapplication.cpp:234
 #, kde-format
 msgid "The files/URLs opened by the application will be deleted after use"
 msgstr ""
+"Ilova tomonidan oçilgan fayllar/URL manzillar foydalanilgandan söng öçiriladi"
 
 #: src/konqapplication.cpp:236
 #, kde-format
@@ -589,18 +590,19 @@ msgid ""
 "Create a new Konqueror process, even if one already exists. Meant to be used "
 "only when developing Konqueror itself"
 msgstr ""
+"Agar allaqaçon mavjud bölsa ham yangi Konqueror jarayonini yaratiş. Faqat "
+"Konqueror’ning özini işlab çiqişda foydalaniş uçun möljallangan"
 
 #: src/konqapplication.cpp:238
 #, kde-format
 msgid "Location to open"
-msgstr "Koʻrish uchun manzil"
+msgstr "Köriş uçun manzil"
 
 #: src/konqapplication.cpp:353
-#, fuzzy, kde-format
-#| msgid "Location to open"
+#, kde-format
 msgctxt "The session asked by the user doesn't exist or can't be opened"
 msgid "Session %1 couldn't be opened"
-msgstr "Koʻrish uchun manzil"
+msgstr "%1 seansini oçib bölmadi"
 
 #: src/konqapplication.cpp:483
 #, kde-format
@@ -608,38 +610,38 @@ msgid ""
 "You can't pass URLs when using the --preload switch. The URLs will be "
 "ignored\n"
 msgstr ""
+"--preload parametri işlatilganda URL manzillarini berib bölmaydi. URL "
+"manzillar eʼtiborsiz qoldiriladi\n"
 
 #: src/konqapplication.cpp:580
 #, kde-format
 msgid "Are you sure you want to quit Konqueror? This will close all windows"
 msgstr ""
+"Konqueror’dan çiqişni rostdan ham xohlaysizmi? Bu barça oynalarni yopadi"
 
 #: src/konqapplication.cpp:581 src/konqmainwindow.cpp:4879
 #: src/konqmainwindow.cpp:5653
-#, fuzzy, kde-format
-#| msgid "Confirmation"
+#, kde-format
 msgctxt "@title:window"
 msgid "Confirmation"
-msgstr "Tasdiqlash"
+msgstr "Tasdiqlaş"
 
 #: src/konqapplication.cpp:583
-#, fuzzy, kde-format
-#| msgid "Open the document in current window"
+#, kde-format
 msgid "Close current window"
-msgstr "Hujjatni joriy oynada ochish"
+msgstr "Joriy oynani yopiş"
 
 #: src/konqclosedwindowsmanager.cpp:209 src/konqmainwindow.cpp:4948
 #: src/konqmainwindow.cpp:4994
 #, kde-format
 msgid "no name"
-msgstr ""
+msgstr "nomsiz"
 
 #: src/konqextensionmanager.cpp:52
-#, fuzzy, kde-format
-#| msgid "Configure Extensions..."
+#, kde-format
 msgctxt "@title:window"
 msgid "Configure Extensions"
-msgstr "Kengaytmalarni moslash"
+msgstr "Kengaytmalarni sozlaş"
 
 #: src/konqextensionmanager.cpp:72
 #, kde-format
@@ -653,7 +655,7 @@ msgid ""
 "The diagnostics is:\n"
 "%2"
 msgstr ""
-"Modulni (%1) yuklashda xato roʻy berdi.\n"
+"Modulni (%1) yuklaşda xato röy berdi.\n"
 "Sabab:\n"
 "%2"
 
@@ -666,17 +668,22 @@ msgid ""
 "useful with different types of views, such as a directory tree with an icon "
 "view or detailed view, and possibly a terminal emulator window."
 msgstr ""
+"Uşbu katakçani kamida ikkita körinişda belgilaş ularni 'boğlangan' qilib "
+"qöyadi. Şundan söng, bir körinişda katalog özgarganda, unga boğlangan boşqa "
+"körinişlar joriy katalogni körsatiş uçun avtomatik yangilanadi. Bu turli "
+"köriniş turlari, masalan, nişonça yoki batafsil körinişdagi katalog daraxti "
+"va terminal emulyatori oynasi bilan ayniqsa qulay."
 
 #: src/konqframestatusbar.cpp:146
 #, kde-format
 msgctxt "%p is the percent value, % is the percent sign"
 msgid "%p%"
-msgstr ""
+msgstr "%p%"
 
 #: src/konqframestatusbar.cpp:182
 #, kde-format
 msgid "Close View"
-msgstr "Koʻrinishni yopish"
+msgstr "Körinişni yopiş"
 
 #: src/konqframestatusbar.cpp:260
 #, kde-format
@@ -686,13 +693,12 @@ msgstr "%1/s"
 #: src/konqframestatusbar.cpp:262
 #, kde-format
 msgid "Stalled"
-msgstr "Toʻxtab qoldi"
+msgstr "Töxtab qoldi"
 
 #: src/konqguiclients.cpp:52
-#, fuzzy, kde-format
-#| msgid "Preview in %1"
+#, kde-format
 msgid "Preview &in %1"
-msgstr "%1 bilan koʻrish"
+msgstr "%1 &da oldindan köriş"
 
 #: src/konqguiclients.cpp:122
 #, kde-format
@@ -700,18 +706,16 @@ msgid "Show %1"
 msgstr "%1"
 
 #: src/konqhistorydialog.cpp:39
-#, fuzzy, kde-format
-#| msgid "History"
+#, kde-format
 msgctxt "@title:window"
 msgid "History"
 msgstr "Tarix"
 
 #: src/konqhistorydialog.cpp:55 src/konqhistoryview.cpp:142
-#, fuzzy, kde-format
-#| msgid "Sort"
+#, kde-format
 msgctxt "@action:inmenu Parent of 'By Name' and 'By Date'"
 msgid "Sort"
-msgstr "Saralash"
+msgstr "Saralaş"
 
 #: src/konqhistorymodel.cpp:223
 #, kde-format
@@ -719,14 +723,13 @@ msgid ""
 "<qt><center><b>%1</b></center><hr />Last visited: %2<br />First visited: "
 "%3<br />Number of times visited: %4</qt>"
 msgstr ""
-"<qt><center><b>%1</b></center><hr />Oxirgi marta koʻrilgan: %2<br />Birinchi "
-"marta koʻrilgan: %3<br />Necha marta koʻrilgan: %4</qt>"
+"<qt><center><b>%1</b></center><hr />Oxirgi marta körilgan: %2<br />Birinçi "
+"marta körilgan: %3<br />Neça marta körilgan: %4</qt>"
 
 #: src/konqhistorymodel.cpp:317
-#, fuzzy, kde-format
-#| msgid "Local file"
+#, kde-format
 msgid "Local"
-msgstr "Lokal fayl"
+msgstr "Mahalliy"
 
 #: src/konqhistorymodel.cpp:320
 #, kde-format
@@ -736,85 +739,79 @@ msgstr "Har xil"
 #: src/konqhistoryview.cpp:55 src/konqmainwindow.cpp:4416
 #, kde-format
 msgid "Open in New &Window"
-msgstr "&Yangi oynada ochish"
+msgstr "&Yangi oynada oçiş"
 
 #: src/konqhistoryview.cpp:60
 #, kde-format
 msgid "Open in New Tab"
-msgstr "Yangi tabda ochish"
+msgstr "Yangi tabda oçiş"
 
 #: src/konqhistoryview.cpp:65
-#, fuzzy, kde-format
-#| msgid "Open in New Tab"
+#, kde-format
 msgid "Open in Current Tab"
-msgstr "Yangi tabda ochish"
+msgstr "Joriy varaqda oçiş"
 
 #: src/konqhistoryview.cpp:69
-#, fuzzy, kde-format
-#| msgid "Copy Link Address"
+#, kde-format
 msgid "&Copy Link Address"
-msgstr "Bogʻ manzilidan nusxa olish"
+msgstr "Havola manzilini &nusxalaş"
 
 #: src/konqhistoryview.cpp:74
 #, kde-format
 msgid "&Remove Entry"
-msgstr "Bandni &olib tashlash"
+msgstr "Bandni &olib taşlaş"
 
 #: src/konqhistoryview.cpp:81
 #, kde-format
 msgid "C&lear History"
-msgstr "Tarixni &boʻshatish"
+msgstr "Tarixni &böşatiş"
 
 #: src/konqhistoryview.cpp:86
 #, kde-format
 msgid "&Preferences..."
-msgstr "&Moslash..."
+msgstr "&Moslaş..."
 
 #: src/konqhistoryview.cpp:93
 #, kde-format
 msgid "By &Name"
-msgstr "&Nomi boʻyicha"
+msgstr "&Nomi böyiça"
 
 #: src/konqhistoryview.cpp:99
 #, kde-format
 msgid "By &Date"
-msgstr "&Sana boʻyicha"
+msgstr "&Sana böyiça"
 
 #: src/konqhistoryview.cpp:109
-#, fuzzy, kde-format
-#| msgid "Clear History"
+#, kde-format
 msgid "Search in history"
-msgstr "Tarixni boʻshatish"
+msgstr "Tarixda qidiriş"
 
 #: src/konqhistoryview.cpp:170
 #, kde-format
 msgid "Do you really want to clear the entire history?"
-msgstr "Rostdan butun tarixni boʻshatmoqchimisiz?"
+msgstr "Rostdan butun tarixni böşatmoqçimisiz?"
 
 #: src/konqhistoryview.cpp:171
-#, fuzzy, kde-format
-#| msgid "Clear History?"
+#, kde-format
 msgctxt "@title:window"
 msgid "Clear History?"
-msgstr "Tarixni boʻshataymi?"
+msgstr "Tarix tozalansinmi?"
 
 #: src/konqmainwindow.cpp:764
 #, kde-format
 msgctxt "@title:tab"
 msgid "Loading..."
-msgstr ""
+msgstr "Yuklanmoqda..."
 
 #: src/konqmainwindow.cpp:796
-#, fuzzy, kde-format
-#| msgid "Accessed"
+#, kde-format
 msgid "Access denied"
-msgstr "Foydalanilgan"
+msgstr "Kiriş rad etildi"
 
 #: src/konqmainwindow.cpp:1573
-#, fuzzy, kde-format
-#| msgid "&Open File..."
+#, kde-format
 msgid "Open File"
-msgstr "&Faylni ochish..."
+msgstr "Faylni oçiş"
 
 #: src/konqmainwindow.cpp:1637
 #, kde-format
@@ -827,18 +824,17 @@ msgid ""
 "This page contains changes that have not been submitted.\n"
 "Reloading the page will discard these changes."
 msgstr ""
-"Ushbu sahifada joʻnatilmagan maʼlumot mavjud.\n"
-"Uni qaytadan yuklash natijasida maʼlumot yoʻqoladi."
+"Uşbu sahifada jönatilmagan maʼlumot mavjud.\n"
+"Uni qaytadan yuklaş natijasida maʼlumot yöqoladi."
 
 #: src/konqmainwindow.cpp:1674 src/konqmainwindow.cpp:2316
 #: src/konqmainwindow.cpp:2405 src/konqmainwindow.cpp:2437
 #: src/konqmainwindow.cpp:2480 src/konqmainwindow.cpp:2502
 #: src/konqmainwindow.cpp:4913
-#, fuzzy, kde-format
-#| msgid "Discard Changes?"
+#, kde-format
 msgctxt "@title:window"
 msgid "Discard Changes?"
-msgstr "Oʻzgarishlardan voz kechish"
+msgstr "Özgarişlar bekor qilinsinmi?"
 
 #: src/konqmainwindow.cpp:1674 src/konqmainwindow.cpp:2316
 #: src/konqmainwindow.cpp:2405 src/konqmainwindow.cpp:2437
@@ -846,7 +842,7 @@ msgstr "Oʻzgarishlardan voz kechish"
 #: src/konqmainwindow.cpp:4913
 #, kde-format
 msgid "&Discard Changes"
-msgstr "Oʻzgarish&lardan voz kechish"
+msgstr "Özgariş&lardan voz keçiş"
 
 #: src/konqmainwindow.cpp:1991 src/konqmainwindow.cpp:1997
 #, kde-format
@@ -854,34 +850,29 @@ msgid "Home Folder"
 msgstr "Uy jildi"
 
 #: src/konqmainwindow.cpp:1992 src/konqmainwindow.cpp:3429
-#, fuzzy, kde-format
-#| msgid "Home"
+#, kde-format
 msgid "Home"
-msgstr "Uy"
+msgstr "Home"
 
 #: src/konqmainwindow.cpp:1998
-#, fuzzy, kde-format
-#| msgid "Navigate to your 'Home Location'"
+#, kde-format
 msgid "Navigate to your 'Home Folder'"
-msgstr "Uy manzilingizga oʻtish"
+msgstr "'Uy jildingiz' ga ötiş"
 
 #: src/konqmainwindow.cpp:1999
-#, fuzzy, kde-format
-#| msgid "Navigate to your 'Home Location'"
+#, kde-format
 msgid "Navigate to your local 'Home Folder'"
-msgstr "Uy manzilingizga oʻtish"
+msgstr "Mahalliy 'Uy jildingiz' ga ötiş"
 
 #: src/konqmainwindow.cpp:2002
-#, fuzzy, kde-format
-#| msgid "Home"
+#, kde-format
 msgid "Home Page"
-msgstr "Uy"
+msgstr "Boş sahifa"
 
 #: src/konqmainwindow.cpp:2004
-#, fuzzy, kde-format
-#| msgid "Navigate to your 'Home Location'"
+#, kde-format
 msgid "Navigate to your 'Home Page'"
-msgstr "Uy manzilingizga oʻtish"
+msgstr "'Boş sahifangiz' ga ötiş"
 
 #: src/konqmainwindow.cpp:2005
 #, kde-format
@@ -890,6 +881,9 @@ msgid ""
 "where this button takes you under <b>Settings -> Configure Konqueror -> "
 "General</b>.</html>"
 msgstr ""
+"<html>'Boş sahifangiz' ga ötiş<br /><br />Uşbu tugma sizni olib boradigan "
+"joylaşuvni <b>Sozlamalar -> Konqueror’ni sozlaş -> Umumiy</b> bölimida "
+"sozlaşingiz mumkin.</html>"
 
 #: src/konqmainwindow.cpp:2315
 #, kde-format
@@ -897,8 +891,8 @@ msgid ""
 "This tab contains changes that have not been submitted.\n"
 "Detaching the tab will discard these changes."
 msgstr ""
-"Ushbu tabda joʻnatilmagan maʼlumot mavjud.\n"
-"Tabni ajratish natijasida maʼlumot yoʻqoladi."
+"Uşbu tabda jönatilmagan maʼlumot mavjud.\n"
+"Tabni ajratiş natijasida maʼlumot yöqoladi."
 
 #: src/konqmainwindow.cpp:2404
 #, kde-format
@@ -906,8 +900,8 @@ msgid ""
 "This view contains changes that have not been submitted.\n"
 "Closing the view will discard these changes."
 msgstr ""
-"Ushbu koʻrinishda joʻnatilmagan maʼlumot mavjud.\n"
-"Koʻrinishni yopish natijasida maʼlumot yoʻqoladi."
+"Uşbu körinişda jönatilmagan maʼlumot mavjud.\n"
+"Körinişni yopiş natijasida maʼlumot yöqoladi."
 
 #: src/konqmainwindow.cpp:2436
 #, kde-format
@@ -915,25 +909,24 @@ msgid ""
 "This tab contains changes that have not been submitted.\n"
 "Closing the tab will discard these changes."
 msgstr ""
-"Ushbu tabda joʻnatilmagan maʼlumot mavjud.\n"
-"Tabni yopish natijasida maʼlumot yoʻqoladi."
+"Uşbu tabda jönatilmagan maʼlumot mavjud.\n"
+"Tabni yopiş natijasida maʼlumot yöqoladi."
 
 #: src/konqmainwindow.cpp:2462
 #, kde-format
 msgid "Do you really want to close all other tabs?"
-msgstr "Rostdan boshqa tablarni yopmoqchimisiz?"
+msgstr "Rostdan boşqa tablarni yopmoqçimisiz?"
 
 #: src/konqmainwindow.cpp:2463 src/konqmainwindow.cpp:3509 src/konqtabs.cpp:74
 #, kde-format
 msgid "Close &Other Tabs"
-msgstr "&Boshqa tablarni yopish"
+msgstr "&Boşqa tablarni yopiş"
 
 #: src/konqmainwindow.cpp:2463
-#, fuzzy, kde-format
-#| msgid "Close Other Tabs Confirmation"
+#, kde-format
 msgctxt "@title:window"
 msgid "Close Other Tabs Confirmation"
-msgstr "Boshqa tablarni yopish"
+msgstr "Boşqa varaqlarni yopişni tasdiqlaş"
 
 #: src/konqmainwindow.cpp:2479
 #, kde-format
@@ -941,8 +934,8 @@ msgid ""
 "This tab contains changes that have not been submitted.\n"
 "Closing other tabs will discard these changes."
 msgstr ""
-"Ushbu tabda joʻnatilmagan maʼlumot mavjud.\n"
-"Boshqa tablarni yopish natijasida maʼlumot yoʻqoladi."
+"Uşbu tabda jönatilmagan maʼlumot mavjud.\n"
+"Boşqa tablarni yopiş natijasida maʼlumot yöqoladi."
 
 #: src/konqmainwindow.cpp:2501
 #, kde-format
@@ -950,49 +943,45 @@ msgid ""
 "This tab contains changes that have not been submitted.\n"
 "Reloading all tabs will discard these changes."
 msgstr ""
-"Ushbu tabda joʻnatilmagan maʼlumot mavjud.\n"
-"Hamma tablarni qaytadan yuklash natijasida maʼlumot yoʻqoladi."
+"Uşbu tabda jönatilmagan maʼlumot mavjud.\n"
+"Hamma tablarni qaytadan yuklaş natijasida maʼlumot yöqoladi."
 
 #: src/konqmainwindow.cpp:2558
-#, fuzzy, kde-format
-#| msgid "Enter Target"
+#, kde-format
 msgctxt "@title:window"
 msgid "Enter Target"
-msgstr "Moʻljalni kiriting"
+msgstr "Manzilni kiriting"
 
 #: src/konqmainwindow.cpp:2565
 #, kde-format
 msgid "<qt><b>%1</b> is not valid</qt>"
-msgstr "<qt><b>%1</b> notoʻgʻri</qt>"
+msgstr "<qt><b>%1</b> notöğri</qt>"
 
 #: src/konqmainwindow.cpp:2575
 #, kde-format
 msgid "Copy selected files from %1 to:"
-msgstr "Tanlangan fayllardan (%1) nusxa olish:"
+msgstr "Tanlangan fayllardan (%1) nusxa oliş:"
 
 #: src/konqmainwindow.cpp:2588
 #, kde-format
 msgid "Move selected files from %1 to:"
-msgstr "Tanlangan fayllarni (%1) koʻchirish:"
+msgstr "Tanlangan fayllarni (%1) köçiriş:"
 
 #: src/konqmainwindow.cpp:2753
-#, fuzzy, kde-format
-#| msgid "Empty Closed Items History"
+#, kde-format
 msgctxt "This menu entry empties the closed items history"
 msgid "Empty Closed Items History"
-msgstr "Yopilgan bandlar tarixni boʻshatish"
+msgstr "Yopilgan elementlar tarixini böşatiş"
 
 #: src/konqmainwindow.cpp:2773
-#, fuzzy, kde-format
-#| msgid "Save as.."
+#, kde-format
 msgid "Save As..."
-msgstr "...sifatida saqlash"
+msgstr "Boşqa nom bilan saqlaş..."
 
 #: src/konqmainwindow.cpp:2775
-#, fuzzy, kde-format
-#| msgid "Manage.."
+#, kde-format
 msgid "Manage..."
-msgstr "Boshqarish..."
+msgstr "Boşqariş..."
 
 #: src/konqmainwindow.cpp:3319
 #, kde-format
@@ -1002,91 +991,87 @@ msgstr "&Yangi oyna"
 #: src/konqmainwindow.cpp:3324
 #, kde-format
 msgid "&Duplicate Window"
-msgstr "&Oynani nusxasini yaratish"
+msgstr "&Oynani nusxasini yaratiş"
 
 #: src/konqmainwindow.cpp:3329
 #, kde-format
 msgid "Send &Link Address..."
-msgstr "&Bogʻ manzilini joʻnatish"
+msgstr "&Boğ manzilini jönatiş"
 
 #: src/konqmainwindow.cpp:3333
 #, kde-format
 msgid "S&end File..."
-msgstr "&Faylni joʻnatish"
+msgstr "&Faylni jönatiş"
 
 #: src/konqmainwindow.cpp:3337
 #, kde-format
 msgid "&Open Location"
-msgstr "&Manzilni koʻrish"
+msgstr "&Manzilni köriş"
 
 #: src/konqmainwindow.cpp:3343
 #, kde-format
 msgid "&Open File..."
-msgstr "&Faylni ochish..."
+msgstr "&Faylni oçiş..."
 
 #: src/konqmainwindow.cpp:3348
 #, kde-format
 msgid "&Find File..."
-msgstr "Faylni &qidirish..."
+msgstr "Faylni &qidiriş..."
 
 #: src/konqmainwindow.cpp:3357
-#, fuzzy, kde-format
-#| msgid "Close &Other Tabs"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Close Other Windows"
-msgstr "&Boshqa tablarni yopish"
+msgstr "Boşqa oynalarni yopiş"
 
 #: src/konqmainwindow.cpp:3358
 #, kde-format
 msgid "Closes all windows except this one"
-msgstr ""
+msgstr "Bundan taşqari barça oynalarni yopadi"
 
 #: src/konqmainwindow.cpp:3360
 #, kde-format
 msgid "Closes all windows except this one. It doesn't close preloaded windows"
 msgstr ""
+"Bundan taşqari barça oynalarni yopadi. Oldindan yuklangan oynalarni yopmaydi"
 
 #: src/konqmainwindow.cpp:3364
-#, fuzzy, kde-format
-#| msgid "Konqueror"
+#, kde-format
 msgctxt "@action:inmenu quit Konqueror"
 msgid "Quit Konqueror"
-msgstr "Konqueror"
+msgstr "Konqueror’dan çiqiş"
 
 #: src/konqmainwindow.cpp:3366
 #, kde-format
 msgid "Closes all Konqueror windows and quits the application"
-msgstr ""
+msgstr "Barça Konqueror oynalarini yopadi va ilovadan çiqadi"
 
 #: src/konqmainwindow.cpp:3370
-#, fuzzy, kde-format
-#| msgid "Und&o: Closed Window"
+#, kde-format
 msgctxt "@action:inmenu close current window"
 msgid "Close Window"
-msgstr "&Bekor qilish: Oynani yopish"
+msgstr "Oynani yopiş"
 
 #: src/konqmainwindow.cpp:3372
-#, fuzzy, kde-format
-#| msgid "&Close Active View"
+#, kde-format
 msgid "Close this window"
-msgstr "&Hamma aktiv koʻrinishlarni yopish"
+msgstr "Uşbu oynani yopiş"
 
 #: src/konqmainwindow.cpp:3374
 #, kde-format
 msgid "Close this window, quitting Konqueror if it is the only window"
-msgstr ""
+msgstr "Uşbu oynani yopiş, agar u yagona oyna bölsa Konqueror’dan çiqadi"
 
 #: src/konqmainwindow.cpp:3376
 #, kde-format
 msgid "Lock to Current Location"
-msgstr "Joriy manzilga qulflash"
+msgstr "Joriy manzilga qulflaş"
 
 #: src/konqmainwindow.cpp:3379
-#, fuzzy, kde-format
-#| msgid "Lin&k View"
+#, kde-format
 msgctxt "This option links konqueror views"
 msgid "Lin&k View"
-msgstr "Koʻrinishni &bogʻlash"
+msgstr "Körinişni &boğlaş"
 
 #: src/konqmainwindow.cpp:3384
 #, kde-format
@@ -1107,40 +1092,39 @@ msgstr "Seanslar"
 #, kde-format
 msgctxt "@action:inmenu Go"
 msgid "Most Often Visited"
-msgstr "Eng koʻp koʻrilgan"
+msgstr "Eng köp körilgan"
 
 #: src/konqmainwindow.cpp:3438
 #, kde-format
 msgctxt "@action:inmenu Go"
 msgid "Recently Visited"
-msgstr "Yaqinda koʻrilgan"
+msgstr "Yaqinda körilgan"
 
 #: src/konqmainwindow.cpp:3447
-#, fuzzy, kde-format
-#| msgid "Show History Sidebar"
+#, kde-format
 msgctxt "@action:inmenu Go"
 msgid "Show History"
-msgstr "Tarix yon panelini koʻrsatish"
+msgstr "Tarixni körsatiş"
 
 #: src/konqmainwindow.cpp:3459
 #, kde-format
 msgid "Configure Extensions..."
-msgstr "Kengaytmalarni moslash"
+msgstr "Kengaytmalarni moslaş"
 
 #: src/konqmainwindow.cpp:3463
 #, kde-format
 msgid "Configure Spell Checking..."
-msgstr "Imloni tekshirishni moslash"
+msgstr "Imloni tekşirişni moslaş"
 
 #: src/konqmainwindow.cpp:3469
 #, kde-format
 msgid "Split View &Left/Right"
-msgstr "&Vertikal boʻyicha boʻlish"
+msgstr "&Vertikal böyiça böliş"
 
 #: src/konqmainwindow.cpp:3474
 #, kde-format
 msgid "Split View &Top/Bottom"
-msgstr "&Gorizontal boʻyicha boʻlish"
+msgstr "&Gorizontal böyiça böliş"
 
 #: src/konqmainwindow.cpp:3479 src/konqtabs.cpp:41
 #, kde-format
@@ -1150,84 +1134,82 @@ msgstr "Yangi &tab"
 #: src/konqmainwindow.cpp:3488
 #, kde-format
 msgid "&Duplicate Current Tab"
-msgstr "Tabning &nusxasini yaratish"
+msgstr "Tabning &nusxasini yaratiş"
 
 #: src/konqmainwindow.cpp:3493
 #, kde-format
 msgid "Detach Current Tab"
-msgstr "Tabni ajratish"
+msgstr "Tabni ajratiş"
 
 #: src/konqmainwindow.cpp:3498
 #, kde-format
 msgid "&Close Active View"
-msgstr "&Hamma aktiv koʻrinishlarni yopish"
+msgstr "&Hamma aktiv körinişlarni yopiş"
 
 #: src/konqmainwindow.cpp:3503
 #, kde-format
 msgid "Close Current Tab"
-msgstr "Joriy tabni yopish"
+msgstr "Joriy tabni yopiş"
 
 #: src/konqmainwindow.cpp:3513
 #, kde-format
 msgid "Activate Next Tab"
-msgstr "Keyingi tabni aktivlashtirish"
+msgstr "Keyingi tabni aktivlaştiriş"
 
 #: src/konqmainwindow.cpp:3517
 #, kde-format
 msgid "Activate Previous Tab"
-msgstr "Oldingi tabni aktivlashtirish"
+msgstr "Oldingi tabni aktivlaştiriş"
 
 #: src/konqmainwindow.cpp:3524
 #, kde-format
 msgid "Activate Tab %1"
-msgstr "%1 tabni aktivlashtirish"
+msgstr "%1 tabni aktivlaştiriş"
 
 #: src/konqmainwindow.cpp:3529
 #, kde-format
 msgid "Move Tab Left"
-msgstr "Tabni chapga surish"
+msgstr "Tabni çapga suriş"
 
 #: src/konqmainwindow.cpp:3534
 #, kde-format
 msgid "Move Tab Right"
-msgstr "Tabni oʻngga surish"
+msgstr "Tabni öngga suriş"
 
 #: src/konqmainwindow.cpp:3539
-#, fuzzy, kde-format
-#| msgid "New &Window"
+#, kde-format
 msgid "Protect Window"
-msgstr "&Yangi oyna"
+msgstr "Oynani himoyalaş"
 
 #: src/konqmainwindow.cpp:3545
 #, kde-format
 msgid "Dump Debug Info"
-msgstr ""
+msgstr "Sozlaş (Debug) maʼlumotini çiqariş"
 
 #: src/konqmainwindow.cpp:3563
 #, kde-format
 msgid "&Reload"
-msgstr "Qaytadan &yuklash"
+msgstr "Qaytadan &yuklaş"
 
 #: src/konqmainwindow.cpp:3568 src/konqtabs.cpp:68
 #, kde-format
 msgid "&Reload All Tabs"
-msgstr "Hamma tablarni qaytadan &yuklash"
+msgstr "Hamma tablarni qaytadan &yuklaş"
 
 #: src/konqmainwindow.cpp:3576
-#, fuzzy, kde-format
-#| msgid "&Reload"
+#, kde-format
 msgid "&Force Reload"
-msgstr "Qaytadan &yuklash"
+msgstr "&Majburiy qayta yuklaş"
 
 #: src/konqmainwindow.cpp:3601
 #, kde-format
 msgid "&Stop"
-msgstr "&Toʻxtatish"
+msgstr "&Töxtatiş"
 
 #: src/konqmainwindow.cpp:3610
 #, kde-format
 msgid "Throbber"
-msgstr ""
+msgstr "Jarayon indikatori (Throbber)"
 
 #: src/konqmainwindow.cpp:3614 src/konqmainwindow.cpp:3617
 #, kde-format
@@ -1244,13 +1226,13 @@ msgstr "Manzil paneli"
 msgid ""
 "<html>Location Bar<br /><br />Enter a web address or search term.</html>"
 msgstr ""
-"<html>Manzil paneli<br /><br />Veb-sahifaning manzilini yoki qidirish uchun "
-"soʻzni kiriting.</html>"
+"<html>Manzil paneli<br /><br />Veb-sahifaning manzilini yoki qidiriş uçun "
+"sözni kiriting.</html>"
 
 #: src/konqmainwindow.cpp:3634
 #, kde-format
 msgid "Clear Location Bar"
-msgstr "Manzil panelini tozalash"
+msgstr "Manzil panelini tozalaş"
 
 #: src/konqmainwindow.cpp:3637
 #, kde-format
@@ -1258,23 +1240,23 @@ msgid ""
 "<html>Clear Location bar<br /><br />Clears the contents of the location bar."
 "</html>"
 msgstr ""
-"<html>Manzil panelini tozalash<br /><br />Manzil panelidagi yozuvni "
-"oʻchirish.</html>"
+"<html>Manzil panelini tozalaş<br /><br />Manzil panelidagi yozuvni öçiriş.</"
+"html>"
 
 #: src/konqmainwindow.cpp:3642
 #, kde-format
 msgid "&Bookmarks"
-msgstr "&Xatchoʻplar"
+msgstr "&Xatçöplar"
 
 #: src/konqmainwindow.cpp:3663
 #, kde-format
 msgid "Kon&queror Introduction"
-msgstr "Konqueror'ga &kirish"
+msgstr "Konqueror'ga &kiriş"
 
 #: src/konqmainwindow.cpp:3668
 #, kde-format
 msgid "Go"
-msgstr "Oʻtish"
+msgstr "Ötiş"
 
 #: src/konqmainwindow.cpp:3670
 #, kde-format
@@ -1282,7 +1264,7 @@ msgid ""
 "<html>Go<br /><br />Goes to the page that has been entered into the location "
 "bar.</html>"
 msgstr ""
-"<html>Oʻtish<br /><br />Manzil panelida koʻrsatilgan sahifaga oʻtadi.</html>"
+"<html>Ötiş<br /><br />Manzil panelida körsatilgan sahifaga ötadi.</html>"
 
 #: src/konqmainwindow.cpp:3678
 #, kde-format
@@ -1291,28 +1273,28 @@ msgid ""
 "location is file:/home/%1 clicking this button will take you to file:/home.</"
 "html>"
 msgstr ""
-"<html>Yuqori jildga oʻtish<br /><br />Masalan, agar joriy jild file:/home/%1 "
-"boʻlsa, shu tugmani bossangiz file:/home jildiga oʻtasiz.</html>"
+"<html>Yuqori jildga ötiş<br /><br />Masalan, agar joriy jild file:/home/%1 "
+"bölsa, şu tugmani bossangiz file:/home jildiga ötasiz.</html>"
 
 #: src/konqmainwindow.cpp:3681
 #, kde-format
 msgid "Enter the parent folder"
-msgstr "Yuqori jildga oʻtish"
+msgstr "Yuqori jildga ötiş"
 
 #: src/konqmainwindow.cpp:3683 src/konqmainwindow.cpp:3684
 #, kde-format
 msgid "Move backwards one step in the browsing history"
-msgstr "Koʻrish tarixida bir qadam orqaga oʻtish"
+msgstr "Köriş tarixida bir qadam orqaga ötiş"
 
 #: src/konqmainwindow.cpp:3686 src/konqmainwindow.cpp:3687
 #, kde-format
 msgid "Move forward one step in the browsing history"
-msgstr "Koʻrish tarixida bir qadam oldinga oʻtish"
+msgstr "Köriş tarixida bir qadam oldinga ötiş"
 
 #: src/konqmainwindow.cpp:3689 src/konqmainwindow.cpp:3690
 #, kde-format
 msgid "Move backwards one step in the closed tabs history"
-msgstr "Yopilgan tablar tarixida bir qadam orqaga oʻtish"
+msgstr "Yopilgan tablar tarixida bir qadam orqaga ötiş"
 
 #: src/konqmainwindow.cpp:3692
 #, kde-format
@@ -1321,14 +1303,14 @@ msgid ""
 "example, be needed to refresh web pages that have been modified since they "
 "were loaded, in order to make the changes visible.</html>"
 msgstr ""
-"<html>Joriy hujjatni qaytadan yuklash<br /><br />Bu, masalan, veb-"
-"sahifalarga yuklangandan soʻng kiritilgan oʻzgarishlarni koʻrish uchun kerak "
-"boʻlishi mumkin.</html>"
+"<html>Joriy hujjatni qaytadan yuklaş<br /><br />Bu, masalan, veb-sahifalarga "
+"yuklangandan söng kiritilgan özgarişlarni köriş uçun kerak bölişi mumkin.</"
+"html>"
 
 #: src/konqmainwindow.cpp:3695
 #, kde-format
 msgid "Reload the currently displayed document"
-msgstr "Joriy hujjatni qayta yuklash"
+msgstr "Joriy hujjatni qayta yuklaş"
 
 #: src/konqmainwindow.cpp:3697
 #, kde-format
@@ -1337,14 +1319,14 @@ msgid ""
 "for example, be needed to refresh web pages that have been modified since "
 "they were loaded, in order to make the changes visible.</html>"
 msgstr ""
-"<html>Hamma tablardagi hujjatlarni qaytadan yuklash<br /><br />Bu, masalan, "
-"veb-sahifalarga yuklangandan soʻng kiritilgan oʻzgarishlarni koʻrish uchun "
-"kerak boʻlishi mumkin.</html>"
+"<html>Hamma tablardagi hujjatlarni qaytadan yuklaş<br /><br />Bu, masalan, "
+"veb-sahifalarga yuklangandan söng kiritilgan özgarişlarni köriş uçun kerak "
+"bölişi mumkin.</html>"
 
 #: src/konqmainwindow.cpp:3700
 #, kde-format
 msgid "Reload all currently displayed document in tabs"
-msgstr "Hamma tablardagi hujjatlarni qaytadan yuklash"
+msgstr "Hamma tablardagi hujjatlarni qaytadan yuklaş"
 
 #: src/konqmainwindow.cpp:3702
 #, kde-format
@@ -1353,36 +1335,35 @@ msgid ""
 "stopped and Konqueror will display the content that has been received so far."
 "</html>"
 msgstr ""
-"<html>Hujjatni yuklashni toʻxtatish<br /><br />Yuklash jarayoni "
-"toʻxtatiladi, hujjatning faqat yuklangan qismi koʻrinadi.</html>"
+"<html>Hujjatni yuklaşni töxtatiş<br /><br />Yuklaş jarayoni töxtatiladi, "
+"hujjatning faqat yuklangan qismi körinadi.</html>"
 
 #: src/konqmainwindow.cpp:3706
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html>Reload the currently displayed document<br /><br />This may, for "
-#| "example, be needed to refresh web pages that have been modified since "
-#| "they were loaded, in order to make the changes visible.</html>"
+#, kde-format
 msgid ""
 "<html>Reload the currently displayed document<br /><br />This may, for "
 "example, be needed to refresh web pages that have been modified since they "
 "were loaded, in order to make the changes visible. Any images on the page "
 "are downloaded again, even if cached copies exist.</html>"
 msgstr ""
-"<html>Joriy hujjatni qaytadan yuklash<br /><br />Bu, masalan, veb-"
-"sahifalarga yuklangandan soʻng kiritilgan oʻzgarishlarni koʻrish uchun kerak "
-"boʻlishi mumkin.</html>"
+"<html>Hozirda körsatilayotgan hujjatni qayta yuklaş<br /><br />Bu, masalan, "
+"veb-sahifalar yuklangandan söng özgartirilgan bölganda özgarişlarni "
+"körinarli qiliş uçun yangilaşda kerak bölişi mumkin. Sahifadagi har qanday "
+"rasmlar, hatto keşlangan nusxalari mavjud bölsa ham, qayta yuklab olinadi.</"
+"html>"
 
 #: src/konqmainwindow.cpp:3710
-#, fuzzy, kde-format
-#| msgid "Reload all currently displayed document in tabs"
+#, kde-format
 msgid ""
 "Force a reload of the currently displayed document and any contained images"
-msgstr "Hamma tablardagi hujjatlarni qaytadan yuklash"
+msgstr ""
+"Hozirda körsatilayotgan hujjat va undagi har qanday rasmlarni majburiy qayta "
+"yuklaş"
 
 #: src/konqmainwindow.cpp:3712
 #, kde-format
 msgid "Stop loading the document"
-msgstr "Hujjatni yuklashni toʻxtatish"
+msgstr "Hujjatni yuklaşni töxtatiş"
 
 #: src/konqmainwindow.cpp:3714
 #, kde-format
@@ -1391,14 +1372,14 @@ msgid ""
 "clipboard<br /><br />This makes it available to the <b>Paste</b> command in "
 "Konqueror and other KDE applications.</html>"
 msgstr ""
-"<html>Belgilangan matn yoki bandlarni tizimning klipbordiga kesish<br /><br /"
-">Bundan keyin ularni Konqueror va boshqa KDE dasturlariga <b>Qoʻyish</b> "
-"buyrugʻi bilan qoʻyish mumkin.</html>"
+"<html>Belgilangan matn yoki bandlarni tizimning klipbordiga kesiş<br /><br /"
+">Bundan keyin ularni Konqueror va boşqa KDE dasturlariga <b>Qöyiş</b> "
+"buyruği bilan qöyiş mumkin.</html>"
 
 #: src/konqmainwindow.cpp:3718
 #, kde-format
 msgid "Move the selected text or item(s) to the clipboard"
-msgstr "Belgilangan matn yoki bandlarni tizimning klipbordiga kesish"
+msgstr "Belgilangan matn yoki bandlarni tizimning klipbordiga kesiş"
 
 #: src/konqmainwindow.cpp:3720
 #, kde-format
@@ -1407,14 +1388,14 @@ msgid ""
 "clipboard<br /><br />This makes it available to the <b>Paste</b> command in "
 "Konqueror and other KDE applications.</html>"
 msgstr ""
-"<html>Belgilangan matn yoki bandlardan tizimning klipbordiga nusxa olish<br /"
-"><br />Bundan keyin ularni Konqueror va boshqa KDE dasturlariga <b>Qoʻyish</"
-"b> buyrugʻi bilan qoʻyish mumkin.</html>"
+"<html>Belgilangan matn yoki bandlardan tizimning klipbordiga nusxa oliş<br /"
+"><br />Bundan keyin ularni Konqueror va boşqa KDE dasturlariga <b>Qöyiş</b> "
+"buyruği bilan qöyiş mumkin.</html>"
 
 #: src/konqmainwindow.cpp:3724
 #, kde-format
 msgid "Copy the selected text or item(s) to the clipboard"
-msgstr "Belgilangan matn yoki bandlardan tizimning klipbordiga nusxa olish"
+msgstr "Belgilangan matn yoki bandlardan tizimning klipbordiga nusxa oliş"
 
 #: src/konqmainwindow.cpp:3726
 #, kde-format
@@ -1422,13 +1403,13 @@ msgid ""
 "<html>Paste the previously cut or copied clipboard contents<br /><br />This "
 "also works for text copied or cut from other KDE applications.</html>"
 msgstr ""
-"<html>Klipborddagi narsalarni qoʻyish<br /><br />Bu bilan boshqa KDE "
-"dasturidan kesilgan yoki nusxa olingan matnni qoʻyish mumkin.</html>"
+"<html>Klipborddagi narsalarni qöyiş<br /><br />Bu bilan boşqa KDE dasturidan "
+"kesilgan yoki nusxa olingan matnni qöyiş mumkin.</html>"
 
 #: src/konqmainwindow.cpp:3729
 #, kde-format
 msgid "Paste the clipboard contents"
-msgstr "Klipborddagi narsalarni qoʻyish"
+msgstr "Klipborddagi narsalarni qöyiş"
 
 #: src/konqmainwindow.cpp:3731
 #, kde-format
@@ -1439,15 +1420,15 @@ msgid ""
 "also provides access to special KDE printing services such as creating a PDF "
 "file from the current document.</html>"
 msgstr ""
-"<html>Joriy hujjatni bosib chiqarish<br /><br />Nechta nusxa va qaysi "
-"printer bilan bosib chiqarish kabi parametrlarni tanlash mumkin boʻlgan "
-"dialog paydo boʻladi.<br /><br />Bu dialog PDF fayliga bosib chiqarish kabi "
-"KDE'ning maxsus xizmatlaridan foydalanish imkoniyatini yaratadi.</html>"
+"<html>Joriy hujjatni bosib çiqariş<br /><br />Neçta nusxa va qaysi printer "
+"bilan bosib çiqariş kabi parametrlarni tanlaş mumkin bölgan dialog paydo "
+"böladi.<br /><br />Bu dialog PDF fayliga bosib çiqariş kabi KDE'ning maxsus "
+"xizmatlaridan foydalaniş imkoniyatini yaratadi.</html>"
 
 #: src/konqmainwindow.cpp:3737
 #, kde-format
 msgid "Print the current document"
-msgstr "Joriy hujjatni bosib chiqarish"
+msgstr "Joriy hujjatni bosib çiqariş"
 
 #: src/konqmainwindow.cpp:3739
 #, kde-format
@@ -1455,6 +1436,8 @@ msgid ""
 "A locked view cannot change folders. Use in combination with 'link view' to "
 "explore many files from one folder"
 msgstr ""
+"Qulflangan köriniş jildlarni özgartira olmaydi. Bitta jilddan köp fayllarni "
+"köriş uçun 'körinişni boğlaş' bilan birgalikda foydalaning"
 
 #: src/konqmainwindow.cpp:3740
 #, kde-format
@@ -1462,12 +1445,13 @@ msgid ""
 "Sets the view as 'linked'. A linked view follows folder changes made in "
 "other linked views."
 msgstr ""
+"Körinişni 'boğlangan' qilib belgilaydi. Boğlangan köriniş boşqa boğlangan "
+"körinişlarda qilingan jild özgarişlariga ergaşadi."
 
 #: src/konqmainwindow.cpp:3744
-#, fuzzy, kde-format
-#| msgid "C&lose Current Tab"
+#, kde-format
 msgid "&Inspect Current Page"
-msgstr "J&oriy tabni yopish"
+msgstr "Joriy sahifani &tekşiriş"
 
 #: src/konqmainwindow.cpp:3745
 #, kde-format
@@ -1475,17 +1459,19 @@ msgid ""
 "<html>Shows the developer tools for the current page<br/><br/>The current "
 "view is split in two and the developer tools are displayed in the second half"
 msgstr ""
+"<html>Joriy sahifa uçun dasturçi vositalarini körsatadi<br/><br/>Joriy "
+"köriniş ikkiga bölinadi va ikkinçi yarmida dasturçi vositalari körsatiladi"
 
 #: src/konqmainwindow.cpp:3746
 #, kde-format
 msgid "Shows the developer tools for the current page"
-msgstr ""
+msgstr "Joriy sahifa uçun dasturçi vositalarini körsatadi"
 
 #: src/konqmainwindow.cpp:3748
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Mark the current window as protected"
-msgstr ""
+msgstr "Joriy oynani himoyalangan deb belgilaş"
 
 #: src/konqmainwindow.cpp:3750
 #, kde-format
@@ -1494,16 +1480,18 @@ msgid ""
 "<p>Mark the current window as protected.</p><p>Konqueror will never open "
 "external links in a protected window.</p>"
 msgstr ""
+"<p>Joriy oynani himoyalangan deb belgilaş.</p><p>Konqueror himoyalangan "
+"oynada heç qaçon taşqi havolalarni oçmaydi.</p>"
 
 #: src/konqmainwindow.cpp:3912
 #, kde-format
 msgid "Copy &Files..."
-msgstr "Fayllardan &nusxa olish"
+msgstr "Fayllardan &nusxa oliş"
 
 #: src/konqmainwindow.cpp:3916
 #, kde-format
 msgid "M&ove Files..."
-msgstr "Fayllarni &joyidan koʻchirish"
+msgstr "Fayllarni &joyidan köçiriş"
 
 #: src/konqmainwindow.cpp:4244
 #, kde-format
@@ -1511,72 +1499,72 @@ msgid ""
 "You have requested to open more than 20 bookmarks in tabs. This might take a "
 "while. Continue?"
 msgstr ""
+"Siz varaqlarda 20 dan ortiq xatçöpni oçişni söradingiz. Bu biroz vaqt olişi "
+"mumkin. Davom etaymi?"
 
 #: src/konqmainwindow.cpp:4246
-#, fuzzy, kde-format
-#| msgid "Open Folder in Tabs"
+#, kde-format
 msgctxt "@title:window"
 msgid "Open bookmarks folder in new tabs"
-msgstr "Jildni tabda ochish"
+msgstr "Xatçöplar jildini yangi varaqlarda oçiş"
 
 #: src/konqmainwindow.cpp:4247
-#, fuzzy, kde-format
-#| msgid "&Open"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open"
-msgstr "&Ochish"
+msgstr "Oçiş"
 
 #: src/konqmainwindow.cpp:4409
 #, kde-format
 msgid "Open in T&his Window"
-msgstr "&Joriy oynada ochish"
+msgstr "&Joriy oynada oçiş"
 
 #: src/konqmainwindow.cpp:4410
 #, kde-format
 msgid "Open the document in current window"
-msgstr "Hujjatni joriy oynada ochish"
+msgstr "Hujjatni joriy oynada oçiş"
 
 #: src/konqmainwindow.cpp:4417
 #, kde-format
 msgid "Open the document in a new window"
-msgstr "Hujjatni yangi oynada ochish"
+msgstr "Hujjatni yangi oynada oçiş"
 
 #: src/konqmainwindow.cpp:4423
 #, kde-format
 msgid "Open in &New Tab"
-msgstr "&Yangi tabda ochish"
+msgstr "&Yangi tabda oçiş"
 
 #: src/konqmainwindow.cpp:4425
 #, kde-format
 msgid "Open the document in a new tab"
-msgstr "Hujjatni yangi tabda ochish"
+msgstr "Hujjatni yangi tabda oçiş"
 
 #: src/konqmainwindow.cpp:4691
 #, kde-format
 msgid "&Open With"
-msgstr "&Bilan ochish"
+msgstr "&Bilan oçiş"
 
 #: src/konqmainwindow.cpp:4704
 #, kde-format
 msgid "Open with %1"
-msgstr "%1 bilan ochish"
+msgstr "%1 bilan oçiş"
 
 #: src/konqmainwindow.cpp:4754
 #, kde-format
 msgctxt "@action:inmenu View"
 msgid "&View Mode"
-msgstr "Koʻrish &usuli"
+msgstr "Köriş &usuli"
 
 #: src/konqmainwindow.cpp:4877
 #, kde-format
 msgid ""
 "You have multiple tabs open in this window, are you sure you want to quit?"
-msgstr "Ushbu oynada bir nechta tab ochilgan. Chiqishga ishonchingiz komilmi?"
+msgstr "Uşbu oynada bir neçta tab oçilgan. Çiqişga işonçingiz komilmi?"
 
 #: src/konqmainwindow.cpp:4881
 #, kde-format
 msgid "C&lose Current Tab"
-msgstr "J&oriy tabni yopish"
+msgstr "J&oriy tabni yopiş"
 
 #: src/konqmainwindow.cpp:4909
 #, kde-format
@@ -1584,8 +1572,8 @@ msgid ""
 "This tab contains changes that have not been submitted.\n"
 "Closing the window will discard these changes."
 msgstr ""
-"Ushbu tabda joʻnatilmagan maʼlumot mavjud.\n"
-"Oynani yopish natijasida maʼlumot yoʻqoladi."
+"Uşbu tabda jönatilmagan maʼlumot mavjud.\n"
+"Oynani yopiş natijasida maʼlumot yöqoladi."
 
 #: src/konqmainwindow.cpp:4910
 #, kde-format
@@ -1593,18 +1581,17 @@ msgid ""
 "This page contains changes that have not been submitted.\n"
 "Closing the window will discard these changes."
 msgstr ""
-"Ushbu sahifada joʻnatilmagan maʼlumot mavjud.\n"
-"Oynani yopish natijasida maʼlumot yoʻqoladi."
+"Uşbu sahifada jönatilmagan maʼlumot mavjud.\n"
+"Oynani yopiş natijasida maʼlumot yöqoladi."
 
 #: src/konqmainwindow.cpp:5070
 #, kde-format
 msgid ""
 "Your sidebar is not functional or unavailable. A new entry cannot be added."
-msgstr "Yon paneli toʻgʻri ishlamayapti. Yangi bandni qoʻshib boʻlmaydi."
+msgstr "Yon paneli töğri işlamayapti. Yangi bandni qöşib bölmaydi."
 
 #: src/konqmainwindow.cpp:5070 src/konqmainwindow.cpp:5077
-#, fuzzy, kde-format
-#| msgid "Web Sidebar"
+#, kde-format
 msgctxt "@title:window"
 msgid "Web Sidebar"
 msgstr "Veb yon paneli"
@@ -1612,17 +1599,17 @@ msgstr "Veb yon paneli"
 #: src/konqmainwindow.cpp:5075
 #, kde-format
 msgid "Add new web extension \"%1\" to your sidebar?"
-msgstr "Veb-kengaytmani '%1' yon paneliga qoʻshishni istaysizmi?"
+msgstr "Veb-kengaytmani '%1' yon paneliga qöşişni istaysizmi?"
 
 #: src/konqmainwindow.cpp:5077
 #, kde-format
 msgid "Add"
-msgstr "Qoʻshish"
+msgstr "Qöşiş"
 
 #: src/konqmainwindow.cpp:5077
 #, kde-format
 msgid "Do Not Add"
-msgstr "Qoʻshilmasin"
+msgstr "Qöşilmasin"
 
 #: src/konqmainwindow.cpp:5515
 #, kde-format
@@ -1636,22 +1623,30 @@ msgid ""
 "proxy URL manually in the settings dialog. Do you want to change proxy "
 "settings now?"
 msgstr ""
+"Proksi sozlamalaringizni QtWebEngine HTML dvigateli bilan işlatib bölmaydi. "
+"Heç qanday proksi işlatilmaydi\n"
+"\n"
+" QtWebEngine faqat belgilangan proksini qöllab-quvvatlaydi, şuning uçun "
+"proksini avtomatik sozlaş (PAC) va Web Proxy Auto-Discovery protokoli "
+"QtWebEngine bilan işlatilmaydi. Agar sizga proksi kerak bölsa, iltimos "
+"sozlamalar oynasida tizim proksi sozlamasini tanlang yoki proksi URL "
+"manzilini qölda körsating. Hozir proksi sozlamalarini özgartirişni "
+"xohlaysizmi?"
 
 #: src/konqmainwindow.cpp:5520
-#, fuzzy, kde-format
+#, kde-format
 msgid "Unsupported proxy configuration"
-msgstr "Ish stolini moslash"
+msgstr "Qöllab-quvvatlanmaydigan proksi sozlamasi"
 
 #: src/konqmainwindow.cpp:5520
 #, kde-format
 msgid "Don't use a proxy"
-msgstr ""
+msgstr "Proksidan foydalanmaslik"
 
 #: src/konqmainwindow.cpp:5521 src/konqmainwindow.cpp:5549
-#, fuzzy, kde-format
-#| msgid "Show Configuration Button"
+#, kde-format
 msgid "Show proxy configuration dialog"
-msgstr "Moslash tugmasini koʻrsatish"
+msgstr "Proksi sozlamalari oynasini körsatiş"
 
 #: src/konqmainwindow.cpp:5545
 #, kde-format
@@ -1661,21 +1656,25 @@ msgid ""
 "protocols. Your current settings are:<p><b>HTTP proxy:</b> <tt>%1</tt></"
 "p><p><b>HTTPS proxy: </b><tt>%2</tt></p>What do you want to do?"
 msgstr ""
+"Proksi sozlamalaringizni QtWebEngine HTML dvigateli bilan işlatib bölmaydi, "
+"çunki u HTTP va HTTPS protokollari uçun har xil proksilarga ega bölişni "
+"qöllab-quvvatlamaydi. Joriy sozlamalaringiz:<p><b>HTTP proksi:</b> <tt>%1</"
+"tt></p><p><b>HTTPS proksi: </b><tt>%2</tt></p>Nima qilişni xohlaysiz?"
 
 #: src/konqmainwindow.cpp:5548
-#, fuzzy, kde-format
+#, kde-format
 msgid "Conflicting proxy configuration"
-msgstr "Ish stolini moslash"
+msgstr "Ziddiyatli proksi sozlamasi"
 
 #: src/konqmainwindow.cpp:5549
 #, kde-format
 msgid "Use HTTP proxy (only this time)"
-msgstr ""
+msgstr "HTTP proksidan foydalaniş (faqat bu safar)"
 
 #: src/konqmainwindow.cpp:5549
 #, kde-format
 msgid "Use HTTPS proxy (only this time)"
-msgstr ""
+msgstr "HTTPS proksidan foydalaniş (faqat bu safar)"
 
 #: src/konqmainwindow.cpp:5565
 #, kde-format
@@ -1684,233 +1683,215 @@ msgid ""
 "hidden). You can exit it by pressing the keyboard shortcut for Full Screen "
 "Mode (%1)"
 msgstr ""
+"Siz Töliq ekran rejimiga kirdingiz (foydalanuvçi interfeysi butunlay "
+"yaşirilgan). Töliq ekran rejimi uçun klaviatura tezkor tugmasini (%1) bosiş "
+"orqali undan çiqişingiz mumkin"
 
 #: src/konqmainwindow.cpp:5652
-#, fuzzy, kde-format
-#| msgid ""
-#| "You have multiple tabs open in this window, are you sure you want to quit?"
+#, kde-format
 msgid ""
 "You are closing all windows except this one. Are you sure you want to "
 "continue?"
-msgstr "Ushbu oynada bir nechta tab ochilgan. Chiqishga ishonchingiz komilmi?"
+msgstr ""
+"Siz bundan taşqari barça oynalarni yopyapsiz. Davom etişga işonçingiz "
+"komilmi?"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: src/konqnewsessiondlg_base.ui:28
 #, kde-format
 msgid "Save open &tabs and windows for easy retrieval"
-msgstr ""
+msgstr "Oson tiklaş uçun oçiq &varaqlar va oynalarni saqlaş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_pAllWindows)
 #: src/konqnewsessiondlg_base.ui:34
-#, fuzzy, kde-format
+#, kde-format
 msgid "A&ll open windows"
-msgstr "Yangi oynada ochish"
+msgstr "&Barça oçiq oynalar"
 
 #. i18n: ectx: property (text), widget (QRadioButton, m_pCurrentWindow)
 #: src/konqnewsessiondlg_base.ui:44
-#, fuzzy, kde-format
-#| msgid "Open the document in current window"
+#, kde-format
 msgid "Onl&y current window"
-msgstr "Hujjatni joriy oynada ochish"
+msgstr "&Faqat joriy oyna"
 
 #. i18n: ectx: property (text), widget (QLabel, lblSessionName)
 #: src/konqnewsessiondlg_base.ui:56
-#, fuzzy, kde-format
-#| msgid "&Session name:"
+#, kde-format
 msgid "Session n&ame:"
-msgstr "Seansning n&omi:"
+msgstr "Seans &nomi:"
 
 #: src/konqsessiondialog.cpp:50
 #, kde-format
 msgctxt "@tooltip:session list"
 msgid "Uncheck the sessions or windows you do not want to be restored"
-msgstr ""
+msgstr "Tiklanişini xohlamagan seanslar yoki oynalardan belgini olib taşlang"
 
 #: src/konqsessiondialog.cpp:95
-#, fuzzy, kde-format
-#| msgid "Sessions"
+#, kde-format
 msgctxt "@item:treewidget"
 msgid "Session %1"
-msgstr "Seanslar"
+msgstr "%1-seans"
 
 #: src/konqsessiondialog.cpp:116
 #, kde-format
 msgctxt "@item:treewidget"
 msgid "Window %1  (on Desktop %2)"
-msgstr ""
+msgstr "%1-oyna  (%2-iş stolida)"
 
 #. i18n. Otherwise it would be easier to just use what is in the session file
 #: src/konqsessiondialog.cpp:119
-#, fuzzy, kde-format
-#| msgid "&Window"
+#, kde-format
 msgctxt "@item:treewidget"
 msgid "Window %1"
-msgstr "&Oyna"
+msgstr "%1-oyna"
 
 #: src/konqsessiondialog.cpp:269
-#, fuzzy, kde-format
-#| msgid "Restore session?"
+#, kde-format
 msgctxt "@title:window"
 msgid "Restore Session?"
-msgstr "Oxirgi seansni tiklash"
+msgstr "Seans tiklansinmi?"
 
 #: src/konqsessiondialog.cpp:290
-#, fuzzy, kde-format
-#| msgid "Konqueror didn't close correctly. Would you like to restore session?"
+#, kde-format
 msgid ""
 "Konqueror did not close correctly. Would you like to restore these previous "
 "sessions?"
 msgstr ""
-"Konqueror xato bilan ishini tugatgan. Oxirgi seansni tiklashni istaysizmi?"
+"Konqueror töğri yopilmadi. Uşbu oldingi seanslarni tiklaşni xohlaysizmi?"
 
 #: src/konqsessiondialog.cpp:305
 #, kde-format
 msgid "Do not ask again"
-msgstr ""
+msgstr "Qayta söramaslik"
 
 #: src/konqsessiondialog.cpp:319
-#, fuzzy, kde-format
-#| msgid "Restore session"
+#, kde-format
 msgctxt "@action:button yes"
 msgid "Restore Session"
-msgstr "Ha"
+msgstr "Seansni tiklaş"
 
 #: src/konqsessiondialog.cpp:320
-#, fuzzy, kde-format
-#| msgid "Do not restore"
+#, kde-format
 msgctxt "@action:button no"
 msgid "Do Not Restore"
-msgstr "Yoʻq"
+msgstr "Tiklamaslik"
 
 #: src/konqsessiondialog.cpp:321
-#, fuzzy, kde-format
-#| msgid "Ask me later"
+#, kde-format
 msgctxt "@action:button ask later"
 msgid "Ask Me Later"
-msgstr "Keyinroq soʻrang"
+msgstr "Keyinroq söraş"
 
 #: src/konqsessiondialog.cpp:359
 #, kde-format
 msgctxt "@tooltip:copy url to clipboard"
 msgid "Copy url to clipboard:  %1"
-msgstr ""
+msgstr "Url’ni almaşuv buferiga nusxalaş:  %1"
 
 #: src/konqsessiondlg.cpp:70
-#, fuzzy, kde-format
-#| msgid "Manage Sessions"
+#, kde-format
 msgctxt "@title:window"
 msgid "Manage Sessions"
-msgstr "Seanslarni boshqarish"
+msgstr "Seanslarni boşqariş"
 
 #: src/konqsessiondlg.cpp:178
-#, fuzzy, kde-format
-#| msgid "Rename session"
+#, kde-format
 msgctxt "@title:window"
 msgid "Rename Session"
-msgstr "Seans nomini oʻzgartirish"
+msgstr "Seansni qayta nomlaş"
 
 #: src/konqsessiondlg.cpp:234
-#, fuzzy, kde-format
-#| msgid "Save Session"
+#, kde-format
 msgctxt "@title:window"
 msgid "Save Session"
-msgstr "Seansni saqlash"
+msgstr "Seansni saqlaş"
 
 #: src/konqsessiondlg.cpp:270
 #, kde-format
 msgid ""
 "A session with the name '%1' already exists, do you want to overwrite it?"
-msgstr ""
+msgstr "'%1' nomli seans allaqaçon mavjud, uning ustiga yozişni xohlaysizmi?"
 
 #: src/konqsessiondlg.cpp:271
-#, fuzzy, kde-format
-#| msgid "Session exists. Overwrite?"
+#, kde-format
 msgctxt "@title:window"
 msgid "Session exists. Overwrite?"
-msgstr "Seans allaqachon mavjud. Uni almashtirishni istaysizmi?"
+msgstr "Seans mavjud. Ustiga yozilsinmi?"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_pNewButton)
 #: src/konqsessiondlg_base.ui:26
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button New session"
 msgid "New..."
-msgstr "Yangi &jild"
+msgstr "Yangi..."
 
 #. i18n: ectx: property (text), widget (QPushButton, m_pSaveCurrentButton)
 #: src/konqsessiondlg_base.ui:33
-#, fuzzy, kde-format
-#| msgctxt "@action:button Save current session"
-#| msgid "Save current"
+#, kde-format
 msgctxt "@action:button Save current session"
 msgid "Save Current..."
-msgstr "Joriyni saqlash"
+msgstr "Joriyini saqlaş..."
 
 #. i18n: ectx: property (text), widget (QPushButton, m_pRenameButton)
 #: src/konqsessiondlg_base.ui:40
-#, fuzzy, kde-format
-#| msgid "Rename"
+#, kde-format
 msgctxt "@action:button Rename session"
 msgid "Rename..."
-msgstr "Nomini oʻzgartirish"
+msgstr "Nomini özgartiriş..."
 
 #. i18n: ectx: property (text), widget (QPushButton, m_pDeleteButton)
 #: src/konqsessiondlg_base.ui:47
 #, kde-format
 msgctxt "@action:button Delete session"
 msgid "Delete"
-msgstr "Oʻchirish"
+msgstr "Öçiriş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_pOpenTabsInsideCurrentWindow)
 #: src/konqsessiondlg_base.ui:73
-#, fuzzy, kde-format
-#| msgid "Open the document in current window"
+#, kde-format
 msgid "Open tabs inside current window"
-msgstr "Hujjatni joriy oynada ochish"
+msgstr "Joriy oyna içida varaqlarni oçiş"
 
 #: src/konqstatusbarmessagelabel.cpp:95
-#, fuzzy, kde-format
-#| msgid "Close View"
+#, kde-format
 msgctxt "@info"
 msgid "Close"
-msgstr "Koʻrinishni yopish"
+msgstr "Yopiş"
 
 #: src/konqstatusbarmessagelabel.cpp:96
-#, fuzzy, kde-format
-#| msgid "Close View"
+#, kde-format
 msgid "Close"
-msgstr "Koʻrinishni yopish"
+msgstr "Yopiş"
 
 #: src/konqstatusbarmessagelabel.cpp:175
-#, fuzzy, kde-format
-#| msgid "Error "
+#, kde-format
 msgid "Error: %1"
-msgstr "Xato "
+msgstr "Xato: %1"
 
 #: src/konqtabs.cpp:45
 #, kde-format
 msgid "&Duplicate Tab"
-msgstr "Tabning nusxasini &yaratish"
+msgstr "Tabning nusxasini &yaratiş"
 
 #: src/konqtabs.cpp:49
 #, kde-format
 msgid "&Reload Tab"
-msgstr "Tabni qaytadan &yuklash"
+msgstr "Tabni qaytadan &yuklaş"
 
 #: src/konqtabs.cpp:56
-#, fuzzy, kde-format
-#| msgid "&Reload All Tabs"
+#, kde-format
 msgid "All Tabs"
-msgstr "Hamma tablarni qaytadan &yuklash"
+msgstr "Barça varaqlar"
 
 #: src/konqtabs.cpp:59
 #, kde-format
 msgid "D&etach Tab"
-msgstr "Tabni &ajratish"
+msgstr "Tabni &ajratiş"
 
 #: src/konqtabs.cpp:64
 #, kde-format
 msgid "&Close Tab"
-msgstr "Tabni &yopish"
+msgstr "Tabni &yopiş"
 
 #: src/konqtabs.cpp:140
 #, kde-format
@@ -1921,16 +1902,21 @@ msgid ""
 "over the tab to see the full title, in case it has been shortened to fit the "
 "tab width."
 msgstr ""
+"Uşbu panel hozirda oçiq varaqlar röyxatini öz içiga oladi. Uni faollaştiriş "
+"uçun varaqqa bosing. Şuningdek, varaqlar böylab harakatlaniş uçun klaviatura "
+"tezkor tugmalaridan foydalanişingiz mumkin. Varaqdagi matn unda hozirda oçiq "
+"bölgan tarkibni körsatadi; agar varaq kengligiga siğişi uçun qisqartirilgan "
+"bölsa, töliq sarlavhani köriş uçun siçqonçani varaq ustiga olib boring."
 
 #: src/konqtabs.cpp:174
 #, kde-format
 msgid "Open a new tab"
-msgstr "Yangi tabni ochish"
+msgstr "Yangi tabni oçiş"
 
 #: src/konqtabs.cpp:183
 #, kde-format
 msgid "Close the current tab"
-msgstr "Joriy tabni yopish"
+msgstr "Joriy tabni yopiş"
 
 #. i18n: ectx: Menu (file)
 #: src/konqueror.rc:5
@@ -1942,19 +1928,19 @@ msgstr "&Fayl"
 #: src/konqueror.rc:27
 #, kde-format
 msgid "&Edit"
-msgstr "&Tahrirlash"
+msgstr "&Tahrirlaş"
 
 #. i18n: ectx: Menu (view)
 #: src/konqueror.rc:36
 #, kde-format
 msgid "&View"
-msgstr "&Koʻrinish"
+msgstr "&Köriniş"
 
 #. i18n: ectx: Menu (go)
 #: src/konqueror.rc:47
 #, kde-format
 msgid "&Go"
-msgstr "Oʻ&tish"
+msgstr "Ö&tiş"
 
 #. i18n: ectx: Menu (tools)
 #: src/konqueror.rc:57
@@ -1990,7 +1976,7 @@ msgstr "Asosiy asboblar paneli"
 #: src/konqueror.rc:115
 #, kde-format
 msgid "Extra Toolbar"
-msgstr "Qoʻshimcha asboblar paneli"
+msgstr "Qöşimça asboblar paneli"
 
 #. i18n: ectx: ToolBar (locationToolBar)
 #: src/konqueror.rc:122
@@ -2002,23 +1988,23 @@ msgstr "Manzil paneli"
 #: src/konqueror.rc:128
 #, kde-format
 msgid "Bookmark Toolbar"
-msgstr "Xatchoʻplar paneli"
+msgstr "Xatçöplar paneli"
 
 #: src/konqundomanager.cpp:91 src/konqundomanager.cpp:248
 #, kde-format
 msgid "Und&o: Closed Tab"
-msgstr "&Bekor qilish: Tabni yopish"
+msgstr "&Bekor qiliş: Tabni yopiş"
 
 #: src/konqundomanager.cpp:93 src/konqundomanager.cpp:104
 #: src/konqundomanager.cpp:148
 #, kde-format
 msgid "Und&o: Closed Window"
-msgstr "&Bekor qilish: Oynani yopish"
+msgstr "&Bekor qiliş: Oynani yopiş"
 
 #: src/konqundomanager.cpp:106
 #, kde-format
 msgid "Und&o"
-msgstr ""
+msgstr "Bek&or qiliş"
 
 #: src/konqview.cpp:1322
 #, kde-format
@@ -2027,30 +2013,32 @@ msgid ""
 "resend the data, any action the form carried out (such as search or online "
 "purchase) will be repeated. "
 msgstr ""
+"Siz körişga urinayotgan sahifa yuborilgan forma maʼlumotlarining "
+"natijasidir. Agar maʼlumotlarni qayta yuborsangiz, forma bajargan har qanday "
+"amal (masalan, qidiruv yoki onlayn xarid) takrorlanadi. "
 
 #: src/konqview.cpp:1324
-#, fuzzy, kde-format
-#| msgid "Warning"
+#, kde-format
 msgctxt "@title:window"
 msgid "Warning"
-msgstr "Ogohnoma"
+msgstr "Ogohlantiriş"
 
 #: src/konqview.cpp:1324
 #, kde-format
 msgid "Resend"
-msgstr "Qaytadan joʻnatish"
+msgstr "Qaytadan jönatiş"
 
 #: src/urlloader.cpp:418
 #, kde-format
 msgctxt "Execute an executable file"
 msgid "Execute"
-msgstr ""
+msgstr "Bajariş"
 
 #: src/urlloader.cpp:421
 #, kde-format
 msgctxt "Display an executable file inside Konqueror"
 msgid "Display"
-msgstr ""
+msgstr "Displey"
 
 #: src/urlloader.cpp:428
 #, kde-kuit-format
@@ -2061,19 +2049,20 @@ msgid ""
 "<filename>%1</filename> can be executed. Do you want to execute it or to "
 "display it?"
 msgstr ""
+"<filename>%1</filename> bajarilişi mumkin. Uni bajarişni xohlaysizmi yoki "
+"körsatişnimi?"
 
 #: src/urlloader.cpp:434
 #, kde-kuit-format
 msgctxt ""
 "@info The user has to decide whether to execute an executable file or not"
 msgid "<filename>%1</filename> can be executed. Do you want to execute it?"
-msgstr ""
+msgstr "<filename>%1</filename> bajarilişi mumkin. Uni bajarişni xohlaysizmi?"
 
 #: src/urlloader.cpp:782
-#, fuzzy, kde-format
-#| msgid "Save as.."
+#, kde-format
 msgid "Save As"
-msgstr "...sifatida saqlash"
+msgstr "Boşqaça saqlaş"
 
 #: src/urlloader.cpp:839
 #, kde-format
@@ -2081,8 +2070,8 @@ msgid ""
 "There appears to be a configuration error. You have associated Konqueror "
 "with %1, but it cannot handle this file type."
 msgstr ""
-"Moshlash xatosi roʻy berganga oʻxshaydi. Konqueror %1 faylini ochishga "
-"moslangan, ammo u bunday fayl turlari bilan ishlayolmaydi."
+"Moşlaş xatosi röy berganga öxşaydi. Konqueror %1 faylini oçişga moslangan, "
+"ammo u bunday fayl turlari bilan işlayolmaydi."
 
 #~ msgid "Other Tabs"
 #~ msgstr "Boshqa tablar"

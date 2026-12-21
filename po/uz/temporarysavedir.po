@@ -1,0 +1,73 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: temporarysavedir\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:51+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: temporarysavedir.cpp:54
+#, kde-format
+msgid "Temporary Download Directory"
+msgstr "Vaqtinçalik yuklab oliş jildi"
+
+#: temporarysavedir.cpp:60
+#, kde-format
+msgid "Choose Custom Download Directory..."
+msgstr "Maxsus yuklab oliş jildini tanlaş..."
+
+#: temporarysavedir.cpp:61
+#, kde-format
+msgid ""
+"Choose a custom directory to use when downloading URLs from this window, "
+"temporarily overriding the default one"
+msgstr ""
+"Uşbu oynadan URL manzillarini yuklab olişda standart jildni vaqtinça "
+"almaştirib foydalaniş uçun maxsus jildni tanlang"
+
+#: temporarysavedir.cpp:66
+#, kde-format
+msgctxt "@action:inmenu stop using a temporary download directory"
+msgid "Stop Using Temporary Download Directory"
+msgstr "Vaqtinçalik yuklab oliş jildidan foydalanişni töxtatiş"
+
+#: temporarysavedir.cpp:67
+#, kde-format
+msgid ""
+"Use the default download directory instead of a custom one (only for this "
+"window)"
+msgstr ""
+"Maxsus jild örniga standart yuklab oliş jildidan foydalaniş (faqat uşbu oyna "
+"uçun)"
+
+#: temporarysavedir.cpp:113
+#, kde-format
+msgid "Temporary save directory"
+msgstr "Vaqtinçalik saqlaş jildi"
+
+#: temporarysavedir.cpp:114
+#, kde-format
+msgid "Choose Temporary Save Directory"
+msgstr "Vaqtinçalik saqlaş jildini tanlaş"
+
+#. i18n: ectx: Menu (tools)
+#: temporarysavedir.rc:4
+#, kde-format
+msgid "&Tools"
+msgstr "&Asboblar"
+
+#. i18n: ectx: ToolBar (extraToolBar)
+#: temporarysavedir.rc:8
+#, kde-format
+msgid "Extra Toolbar"
+msgstr "Qöşimça asboblar paneli"
