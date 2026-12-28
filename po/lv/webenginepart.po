@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the konqueror package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: konqueror\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:57+0000\n"
-"PO-Revision-Date: 2025-06-30 10:50+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.04.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -32,76 +33,73 @@ msgstr "toms.trasuns@posteo.net"
 #, kde-format
 msgctxt "Permission to access the microphone"
 msgid "Microphone access"
-msgstr ""
+msgstr "Piekļuve mikrofonam"
 
 #: kcms/permissions/permissions.cpp:118
 #, kde-format
 msgctxt "Permission to access the webcam"
 msgid "Webcam access"
-msgstr ""
+msgstr "Piekļuve tīmekļa kamerai"
 
 #: kcms/permissions/permissions.cpp:120
 #, kde-format
 msgctxt "Permission to access the microphone and the webcam"
 msgid "Microphone and webcam access"
-msgstr ""
+msgstr "Piekļuve mikrofonam un tīmekļa kamerai"
 
 #: kcms/permissions/permissions.cpp:122
-#, fuzzy, kde-format
-#| msgid "Screen"
+#, kde-format
 msgctxt "Permission to access the user's screen"
 msgid "Screen access"
-msgstr "Logs"
+msgstr "Piekļuve ekrānam"
 
 #: kcms/permissions/permissions.cpp:124
 #, kde-format
 msgctxt "Permission to access the user's screen and application audio"
 msgid "Screen and application audio access"
-msgstr ""
+msgstr "Piekļuve ekrānam un lietotņu audio"
 
 #: kcms/permissions/permissions.cpp:126
 #, kde-format
 msgctxt "Permission to lock the mouse pointer inside the page"
 msgid "Mouse pointer locking"
-msgstr ""
+msgstr "Peles rādītāja fiksēšana"
 
 #: kcms/permissions/permissions.cpp:128
 #, kde-format
 msgctxt "Permission to send notifications"
 msgid "Notifications"
-msgstr ""
+msgstr "Paziņojumi"
 
 #: kcms/permissions/permissions.cpp:130
 #, kde-format
 msgctxt "Permission to access the user's physical location"
 msgid "Physical location access"
-msgstr ""
+msgstr "Piekļuve fiziskajai atrašanās vietai"
 
 #: kcms/permissions/permissions.cpp:132
-#, fuzzy, kde-format
-#| msgid "Allow access"
+#, kde-format
 msgctxt "Permission to read and write the user's clipboard"
 msgid "Clipboard access"
-msgstr "Atļaut piekļuvi"
+msgstr "Piekļuve starpliktuvei"
 
 #: kcms/permissions/permissions.cpp:134
-#, fuzzy, kde-format
-#| msgid "Allow access"
+#, kde-format
 msgctxt "Permission to access the user's local fonts"
 msgid "Local fonts access"
-msgstr "Atļaut piekļuvi"
+msgstr "Piekļuve lokālajiem fontiem"
 
 #: kcms/permissions/permissions.cpp:145
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Permission to access audio sources such as a microphone"
-msgstr ""
+msgstr "Atļauja piekļūt audio avotiem, piemēram, mikrofonam"
 
 #: kcms/permissions/permissions.cpp:147
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Permission to access video sources such as a webcam"
-msgstr ""
+msgstr "Atļauja piekļūt video avotiem, piemēram, tīmekļa kamerai"
 
 #: kcms/permissions/permissions.cpp:149
 #, kde-format
@@ -110,82 +108,74 @@ msgid ""
 "Permission to access audio sources such as a microphone and video sources "
 "such a webcam"
 msgstr ""
+"Atļauja piekļūt audio avotiem, piemēram, mikrofonam, un video avotiem, "
+"piemēram, tīmekļa kamerai"
 
 #: kcms/permissions/permissions.cpp:151
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><b>%1</b> would like to access information about your current "
-#| "physical location"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Permission to access screen contents"
-msgstr ""
-"<html><b>%1</b> vēlas piekļūt informāciju par ierīces pašreizējo atrašanās "
-"vietu"
+msgstr "Atļauja piekļūt ekrāna saturam"
 
 #: kcms/permissions/permissions.cpp:153
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Permission to access screen contents and application audio"
-msgstr ""
+msgstr "Atļauja piekļūt ekrāna saturam un lietotņu audio"
 
 #: kcms/permissions/permissions.cpp:155
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Permission to lock the mouse pointer inside a specific part of the page"
-msgstr ""
+msgstr "Atļauja fiksēt peles rādītāju noteiktā lapas daļā"
 
 #: kcms/permissions/permissions.cpp:157
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Permission to send notifications"
-msgstr ""
+msgstr "Atļauja sūtīt paziņojumus"
 
 #: kcms/permissions/permissions.cpp:159
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Permission to access your physical location"
-msgstr ""
+msgstr "Atļauja piekļūt jūsu fiziskajai atrašanās vietai"
 
 #: kcms/permissions/permissions.cpp:161
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Permission to read and modify the contents of the clipboard"
-msgstr ""
+msgstr "Atļauja lasīt un mainīt starpliktuves saturu"
 
 #: kcms/permissions/permissions.cpp:163
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><b>%1</b> would like to access information about your current "
-#| "physical location"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Permission to access the fonts installed on your machine"
-msgstr ""
-"<html><b>%1</b> vēlas piekļūt informāciju par ierīces pašreizējo atrašanās "
-"vietu"
+msgstr "Atļauja piekļūt datorā instalētajiem fontiem"
 
 #: kcms/permissions/permissions.cpp:175
 #, kde-format
 msgctxt "@item:inlistbox Ask for permission next time"
 msgid "Ask next time"
-msgstr ""
+msgstr "Jautāt nākamreiz"
 
 #: kcms/permissions/permissions.cpp:177
 #, kde-format
 msgctxt "@item:inlistbox Ask for permission every time"
 msgid "Ask every time"
-msgstr ""
+msgstr "Jautāt katru reizi"
 
 #: kcms/permissions/permissions.cpp:180
 #, kde-format
 msgctxt "@item:inlistbox The permission has been granted"
 msgid "Granted"
-msgstr ""
+msgstr "Piešķirta"
 
 #: kcms/permissions/permissions.cpp:182
 #, kde-format
 msgctxt "@item:inlistbox The permission has been denied"
 msgid "Denied"
-msgstr ""
+msgstr "Liegta"
 
 #: kcms/permissions/permissions.cpp:194
 #, kde-format
@@ -194,56 +184,56 @@ msgid ""
 "The permission has never been asked before. You'll be asked the next time "
 "the web page requires it"
 msgstr ""
+"Šī atļauja vēl nekad nav prasīta. Jums jautās nākamreiz, kad tīmekļa lapai "
+"tā būs vajadzīga"
 
 #: kcms/permissions/permissions.cpp:196
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "You'll be asked for the permission every time a page requires it"
-msgstr ""
+msgstr "Jums jautās atļauju katru reizi, kad lapai tā būs vajadzīga"
 
 #: kcms/permissions/permissions.cpp:199
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "You have already granted this permission"
-msgstr ""
+msgstr "Jūs jau esat piešķīris šo atļauju"
 
 #: kcms/permissions/permissions.cpp:201
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "You have already denied this permission"
-msgstr ""
+msgstr "Jūs jau esat liedzis šo atļauju"
 
 #: kcms/permissions/permissions.cpp:278
 #, kde-format
 msgctxt "@title:column The type of permission"
 msgid "Permission type"
-msgstr ""
+msgstr "Atļaujas tips"
 
 #: kcms/permissions/permissions.cpp:279 kcms/permissions/permissions.cpp:306
 #, kde-format
 msgctxt "@title:column The status of a permission permission"
 msgid "Status"
-msgstr ""
+msgstr "Statuss"
 
 #: kcms/permissions/permissions.cpp:305
 #, kde-format
 msgctxt "@title:column the origin the permission was granted to"
 msgid "Origin"
-msgstr ""
+msgstr "Izcelsme"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, Permissions)
 #: kcms/permissions/permissions.ui:14
 #, kde-format
 msgid "Form"
-msgstr ""
+msgstr "Forma"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: kcms/permissions/permissions.ui:20
-#, fuzzy, kde-format
-#| msgctxt "@action:grant permission"
-#| msgid "&Grant permission"
+#, kde-format
 msgid "Persistent permission policy"
-msgstr "&Sniegt atļauju"
+msgstr "Pastāvīgo atļauju politika"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, defaultPermissionPolicy)
 #: kcms/permissions/permissions.ui:33
@@ -264,53 +254,62 @@ msgid ""
 "time, regardless of this setting.</p>\n"
 "</body></html>"
 msgstr ""
+"<html><head/><body><p>Ko darīt, kad lapai ir vajadzīga atļauja:</p>\n"
+"<ul>\n"
+"<li><strong>jautāt katru reizi</strong>: katru reizi, kad lapai ir vajadzīga "
+"atļauja, jautāt, vai to piešķirt vai liegt</li>\n"
+"<li><strong>jautāt tikai reizi sesijā</strong>: jautāt tikai pirmajā reizē, "
+"kad lapai ir vajadzīga atļauja, un pēc tam izmantot to pašu atbildi, līdz "
+"„Konqueror“ tiek aizvērts</li>\n"
+"<li><strong>jautāt tikai vienreiz</strong>: jautāt tikai pirmajā reizē, kad "
+"lapai ir vajadzīga atļauja, un pēc tam izmantot to pašu atbildi</li>\n"
+"</ul>\n"
+"<p><strong>Piezīme:</strong> drošības apsvērumu dēļ dažas atļaujas "
+"(piemēram, atļauju piekļūt mikrofoniem vai tīmekļa kamerām) vienmēr prasa "
+"katru reizi neatkarīgi no šī iestatījuma.</p>\n"
+"</body></html>"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, defaultPermissionPolicy)
 #: kcms/permissions/permissions.ui:37
 #, kde-format
 msgid "Ask every time"
-msgstr ""
+msgstr "Jautāt katru reizi"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, defaultPermissionPolicy)
 #: kcms/permissions/permissions.ui:42
 #, kde-format
 msgid "Only ask once per session"
-msgstr ""
+msgstr "Jautāt tikai reizi sesijā"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, defaultPermissionPolicy)
 #: kcms/permissions/permissions.ui:47
-#, fuzzy, kde-format
-#| msgid "Only this cookie"
+#, kde-format
 msgid "Only ask once"
-msgstr "Tikai šai sīkdatnei"
+msgstr "Jautāt tikai vienreiz"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: kcms/permissions/permissions.ui:58
-#, fuzzy, kde-format
-#| msgctxt "@action:deny permission"
-#| msgid "&Deny permission"
+#, kde-format
 msgid "Existing permissions"
-msgstr "&Noraidīt atļauju"
+msgstr "Esošās atļaujas"
 
 #. i18n: ectx: property (text), widget (QPushButton, resetAllPermissionsBtn)
 #: kcms/permissions/permissions.ui:79
-#, fuzzy, kde-format
-#| msgctxt "@action:deny permission"
-#| msgid "&Deny permission"
+#, kde-format
 msgid "Reset all permissions"
-msgstr "&Noraidīt atļauju"
+msgstr "Atiestatīt visas atļaujas"
 
 #. i18n: ectx: property (text), widget (QRadioButton, groupByOrigin)
 #: kcms/permissions/permissions.ui:103
 #, kde-format
 msgid "By origin"
-msgstr ""
+msgstr "Pēc izcelsmes"
 
 #. i18n: ectx: property (text), widget (QRadioButton, groupByType)
 #: kcms/permissions/permissions.ui:113
 #, kde-format
 msgid "By type"
-msgstr ""
+msgstr "Pēc tipa"
 
 #: src/about/konq_aboutpage.cpp:84
 #, kde-format
@@ -363,7 +362,7 @@ msgstr "Atkritne"
 #: src/about/konq_aboutpage.cpp:149
 #, kde-format
 msgid "Browse and restore the trash"
-msgstr "Pārlūkojiet un atjauniniet atkritnē izmestās datnes"
+msgstr "Pārlūkojiet un atjaunojiet atkritnē izmestās datnes"
 
 #: src/about/konq_aboutpage.cpp:152
 #, kde-format
@@ -395,12 +394,12 @@ msgstr "Nākamā lapa: ievads „Konqueror“ lietošanā"
 #, kde-format
 msgctxt "link to the speed dial"
 msgid "Speed Dial"
-msgstr ""
+msgstr "Ātrais zvans"
 
 #: src/about/konq_aboutpage.cpp:163
 #, kde-format
 msgid "Search the Web"
-msgstr "Pārlūkojiet tīmekli"
+msgstr "Meklējiet tīmeklī"
 
 #: src/about/konq_aboutpage.cpp:194
 #, kde-format
@@ -433,7 +432,7 @@ msgid ""
 "height='16' src=\"%1\"></img> in the toolbar. "
 msgstr ""
 "Lai atgrieztos iepriekšējā vietā, spiediet uz rīkjoslā redzamās atpakaļ "
-"pogas <img width='16' height='16' src=\"%1\"></img>."
+"pogas <img width='16' height='16' src=\"%1\"></img>. "
 
 #: src/about/konq_aboutpage.cpp:206
 #, kde-format
@@ -473,7 +472,7 @@ msgid ""
 msgstr ""
 "Izmantojiet tīmekļa saīsnes: rakstot „gg: KDE“ varat meklēt internetā, "
 "izmantojot „Google“ — šajā gadījumā meklējamais atslēgas vārds būs KDE. "
-"Programmā ir iebūvēti arī daudzas citas saīsnes, lai atvieglotu "
+"Lietotnē ir iebūvētas arī daudzas citas saīsnes, lai atvieglotu "
 "programmatūras vai noteiktu vārdu meklēšanu. Turklāt jūs varat arī <a href="
 "\"%1\">izveidot savas</a> tīmekļa saīsnes."
 
@@ -485,8 +484,8 @@ msgid ""
 "cross <img width='16' height='16' src=\"%1\"></img> in the toolbar."
 msgstr ""
 "Kad vēlaties atrašanās vietas rīkjoslā ielīmēt jaunu adresi, varat notīrīt "
-"esošo ierakstu, nospiežot uz rīkjoslās redzamās melnās bultiņas ar balto "
-"krustu<img width='16' height='16' src=\"%1\"></img>."
+"esošo ierakstu, nospiežot uz rīkjoslā redzamās melnās bultiņas ar balto "
+"krustu <img width='16' height='16' src=\"%1\"></img>."
 
 #: src/about/konq_aboutpage.cpp:258
 #, kde-format
@@ -496,7 +495,7 @@ msgid ""
 "to the desktop, and choose \"Icon\"."
 msgstr ""
 "Lai novietotu pašreizējās atvērtās lapas saiti uz darbvirsmas, vienkārši "
-"velciet tīmekļa vietnes ikonu, ko redzat atrašanās vietas rīkjoslas labajā "
+"velciet tīmekļa vietnes ikonu, ko redzat atrašanās vietas rīkjoslas kreisajā "
 "pusē, un nometiet to uz darbvirsmas, izvēloties izvēlnē „Ikona“."
 
 #: src/about/konq_aboutpage.cpp:261
@@ -516,9 +515,9 @@ msgid ""
 "two parts (e.g. Window -> <img width='16' height='16' src=\"%1\" /> Split "
 "View Left/Right) you can make Konqueror appear the way you like."
 msgstr ""
-"Divide et impera (latīņu 'skaldi un valdi') — sadaliet logu divās "
-"daļās(piemēram, „Logs“ —> <img width='16' height='16' src=\"%1\" /> „Sadalīt "
-"skatu pa labi/kreisi“, lai liktu „Konqueror“ izskatīties tā, kā to vēlaties."
+"Divide et impera (latīņu „skaldi un valdi“) — sadaliet logu divās daļās "
+"(piemēram, „Logs“ —> <img width='16' height='16' src=\"%1\" /> „Sadalīt "
+"skatu pa labi/kreisi“), lai liktu „Konqueror“ izskatīties tā, kā to vēlaties."
 
 #: src/about/konq_aboutpage.cpp:267
 #, kde-format
@@ -528,7 +527,7 @@ msgid ""
 "complaint to the webmaster!)"
 msgstr ""
 "Izmantojiet <a href=\"%1\">user-agent</a> iespēju, ja tīmekļa vietne, kuru "
-"apmeklējat lūdz jums izmantot citu pārlūkprogrammu (neaizmirstiet arī "
+"apmeklējat, lūdz jums izmantot citu pārlūkprogrammu (neaizmirstiet arī "
 "nosūtīt sūdzību vietnes uzturētājam!)"
 
 #: src/about/konq_aboutpage.cpp:270
@@ -538,7 +537,7 @@ msgid ""
 "ensures that you can keep track of the pages you have visited recently."
 msgstr ""
 "<img width='16' height='16' src=\"%1\"></img> Vēsture sānu joslā nodrošina "
-"iespēju izsekot lapām, kuras apmeklējat."
+"iespēju izsekot lapām, kuras nesen apmeklējāt."
 
 #: src/about/konq_aboutpage.cpp:272
 #, kde-format
@@ -547,7 +546,7 @@ msgid ""
 "Konqueror (Settings -> <img width='16' height='16' SRC=\"%1\"></img> Show "
 "Terminal Emulator)."
 msgstr ""
-"Pieredzējušāki lietotāji novērtēs „Konqueror“ ieguļamo „Konsole“ termināli "
+"Pieredzējušāki lietotāji novērtēs „Konqueror“ iegulstamo „Konsole“ termināli "
 "(„Iestatījumi“ —> <img width='16' height='16' SRC=\"%1\"></img> „Rādīt "
 "termināļa emulatoru“)."
 
@@ -574,7 +573,7 @@ msgstr "<td>MIME tips</td><td>Apraksts</td><td>Sufiksi</td><td>Spraudnis</td>"
 #: src/about/konq_aboutpage.cpp:335
 #, kde-format
 msgid "Speed Dial"
-msgstr ""
+msgstr "Ātrais zvans"
 
 #: src/actondownloadedfilebar.cpp:91
 #, kde-format
@@ -592,7 +591,7 @@ msgstr "<tt>%1</tt> ir saglabāts kā <tt>%2</tt>"
 #, kde-format
 msgctxt "@action:inmenu Open downloaded file choosing application"
 msgid "Open With..."
-msgstr "Atvērt ar..."
+msgstr "Atvērt ar…"
 
 #: src/actondownloadedfilebar.cpp:149
 #, kde-format
@@ -628,17 +627,15 @@ msgstr "&Parādīt ar „%1“"
 #, kde-format
 msgctxt "@action:button Display the folder which contains the downloaded file"
 msgid "Show containing folder"
-msgstr ""
+msgstr "Rādīt saturošo mapi"
 
 #: src/actondownloadedfilebar.cpp:232
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Show in new tab"
+#, kde-format
 msgctxt ""
 "@action:menu Display the folder which contains the downloaded file in a new "
 "tab"
 msgid "Show containing folder in new tab"
-msgstr "Rādīt jaunā cilnē"
+msgstr "Rādīt saturošo mapi jaunā cilnē"
 
 #: src/actondownloadedfilebar.cpp:233
 #, kde-format
@@ -646,7 +643,7 @@ msgctxt ""
 "@action:menu Display the folder which contains the downloaded file in this "
 "tab"
 msgid "Show containing folder here"
-msgstr ""
+msgstr "Rādīt saturošo mapi šeit"
 
 #: src/capturesourcechooserdlg.cpp:27
 #, kde-format
@@ -700,7 +697,7 @@ msgstr "Izvēlieties logu"
 #: src/capturesourcechooserdlg.ui:75
 #, kde-format
 msgid "Screen"
-msgstr "Logs"
+msgstr "Ekrāns"
 
 #. i18n: ectx: property (placeholderText), widget (QComboBox, screenCombo)
 #: src/capturesourcechooserdlg.ui:82
@@ -714,8 +711,8 @@ msgid ""
 "The page will be saved as a single HTML file. Only the text of the page will "
 "be saved. External resources such as images won't be saved"
 msgstr ""
-"Šī laba tiks saglabāta kā atsevišķa HTML datne. Programma saglabās tikai "
-"lapas tekstu, bet ārēji resursi, piemēram, attēli netiks saglabāti"
+"Šī lapa tiks saglabāta kā atsevišķa HTML datne. Lietotne saglabās tikai "
+"lapas tekstu, bet ārēji resursi, piemēram, attēli, netiks saglabāti"
 
 #: src/choosepagesaveformatdlg.cpp:40
 #, kde-format
@@ -724,7 +721,7 @@ msgid ""
 "requires, such as images, will be saved inside an apposite directory"
 msgstr ""
 "Šī lapa tiks saglabāta kā HTML datne. Visi lapas ārējie resursi, piemēram, "
-"attēli tiks saglabāti attiecīgajā mapē"
+"attēli, tiks saglabāti attiecīgajā mapē"
 
 #: src/choosepagesaveformatdlg.cpp:43
 #, kde-format
@@ -766,7 +763,7 @@ msgstr "Kā &pilnīgu HTML lapu"
 #: src/choosepagesaveformatdlg.ui:44
 #, kde-format
 msgid "As a &MHTML file"
-msgstr "Jā &MHTML datni"
+msgstr "Kā &MHTML datni"
 
 #. i18n: ectx: property (text), widget (QLabel, m_info)
 #. i18n: ectx: property (text), widget (QLabel, label)
@@ -877,7 +874,7 @@ msgstr "Ceļš"
 #: src/cookies/cookiealertdlg.ui:99
 #, kde-format
 msgid "Exposure"
-msgstr "Ekspozīcija"
+msgstr "Kam pieejama"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: src/cookies/cookiealertdlg.ui:113
@@ -989,7 +986,7 @@ msgstr "Pareizrakstība"
 #: src/spellcheckermanager.cpp:102
 #, kde-format
 msgid "Spell Checking Enabled"
-msgstr "Pareizrakstība ir ieslēgta"
+msgstr "Pareizrakstības pārbaude ir ieslēgta"
 
 #: src/spellcheckermanager.cpp:120
 #, kde-format
@@ -1020,8 +1017,8 @@ msgid ""
 "<html><b>%1</b> would like to access your microphone and other audio capture "
 "devices"
 msgstr ""
-"<html><b>%1</b> vēlas piekļūt ierīces mikrofonam un citām skaņas ieraksta "
-"ierīcēm."
+"<html><b>%1</b> vēlas piekļūt jūsu mikrofonam un citām skaņas ieraksta "
+"ierīcēm"
 
 #: src/ui/featurepermissionbar.cpp:53
 #, kde-format
@@ -1054,7 +1051,7 @@ msgstr "<html><b>%1</b> vēlas ierakstīt ierīces ekrānu un skaņu"
 #: src/ui/featurepermissionbar.cpp:61
 #, kde-format
 msgid "<html><b>%1</b> would like to lock your mouse inside the web page"
-msgstr "<html><b>%1</b> vēlas slēgt peles pozīciju tīmekļa vietnē"
+msgstr "<html><b>%1</b> vēlas fiksēt jūsu peles rādītāju tīmekļa lapā"
 
 #: src/ui/featurepermissionbar.cpp:63
 #, kde-format
@@ -1067,31 +1064,24 @@ msgid ""
 "<html><b>%1</b> would like to access information about your current physical "
 "location"
 msgstr ""
-"<html><b>%1</b> vēlas piekļūt informāciju par ierīces pašreizējo atrašanās "
+"<html><b>%1</b> vēlas piekļūt informācijai par ierīces pašreizējo atrašanās "
 "vietu"
 
 #: src/ui/featurepermissionbar.cpp:67
-#, fuzzy, kde-format
-#| msgid "<html><b>%1</b> would like to record your screen"
+#, kde-format
 msgid "<html><b>%1</b> would like to access your clipboard"
-msgstr "<html><b>%1</b> vēlas ierakstīt ierīces ekrānu"
+msgstr "<html><b>%1</b> vēlas piekļūt jūsu starpliktuvei"
 
 #: src/ui/featurepermissionbar.cpp:69
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><b>%1</b> would like to access information about your current "
-#| "physical location"
+#, kde-format
 msgid ""
 "<html><b>%1</b> would like to access the fonts installed on your machine"
-msgstr ""
-"<html><b>%1</b> vēlas piekļūt informāciju par ierīces pašreizējo atrašanās "
-"vietu"
+msgstr "<html><b>%1</b> vēlas piekļūt jūsu datorā instalētajiem fontiem"
 
 #: src/ui/featurepermissionbar.cpp:71
-#, fuzzy, kde-format
-#| msgid "<html><b>%1</b> would like to send you notifications"
+#, kde-format
 msgid "<html><b>%1</b> would like to do something we don't know about"
-msgstr "<html><b>%1</b> vēlas sūtīt paziņojumus"
+msgstr "<html><b>%1</b> vēlas darīt kaut ko mums nezināmu"
 
 #: src/ui/passwordbar.cpp:28
 #, kde-format
@@ -1115,18 +1105,18 @@ msgstr "&Ne tagad"
 #, kde-format
 msgctxt "@action:display details about credentials to store"
 msgid "&Show details"
-msgstr "&Rādīt informāciju"
+msgstr "&Rādīt sīkāku informāciju"
 
 #: src/ui/passwordbar.cpp:122
 #, kde-format
 msgctxt "@action:hide details about credentials to store"
 msgid "&Hide details"
-msgstr "&Slēpt informāciju"
+msgstr "&Slēpt sīkāku informāciju"
 
 #: src/ui/searchbar.cpp:38
 #, kde-format
 msgid "Find..."
-msgstr "Meklēt..."
+msgstr "Meklēt…"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, closeButton)
 #: src/ui/searchbar.ui:23
@@ -1241,7 +1231,7 @@ msgstr "Rādīt papildu informāciju par laukiem"
 #: src/webenginecustomizecacheablefieldsdlg.ui:67
 #, kde-format
 msgid "Show field &details"
-msgstr "&Rādīt lauka informāciju"
+msgstr "&Rādīt lauku sīkāku informāciju"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: src/webenginecustomizecacheablefieldsdlg.ui:89
@@ -1253,13 +1243,13 @@ msgstr "Pieejamie &lauki"
 #: src/webenginecustomizecacheablefieldsdlg.ui:101
 #, kde-format
 msgid "Store form data in KWallet when closing the dialog"
-msgstr "Aizverot lodziņu, saglabāt datus „KWallet“ maciņā"
+msgstr "Aizverot dialoglodziņu, saglabāt datus „KWallet“ maciņā"
 
 #. i18n: ectx: property (text), widget (QCheckBox, immediatelyCacheData)
 #: src/webenginecustomizecacheablefieldsdlg.ui:104
 #, kde-format
 msgid "&Store the contents of selected fields when closing the dialog"
-msgstr "Aizverot lodziņu, &saglabāt atlasīto lauku saturu"
+msgstr "Aizverot dialoglodziņu, &saglabāt atlasīto lauku saturu"
 
 #: src/webenginepage.cpp:220
 #, kde-format
@@ -1275,7 +1265,7 @@ msgid ""
 msgstr ""
 "Mēģiniet to pārinstalēt un pārliecinieties, ka tas ir pieejams $PATH. \n"
 "\n"
-"Integrācija būs izslēgta"
+"Integrācija būs izslēgta."
 
 #: src/webenginepage.cpp:622
 #, kde-format
@@ -1285,15 +1275,15 @@ msgid ""
 "A third party may be able to intercept and view this information.\n"
 "Are you sure you want to send the data unencrypted?"
 msgstr ""
-"Uzmanību: šī ir droša forma, tomēr tā mēģina jums atpakaļ sūtīt nešifrētus "
-"datus.\n"
+"Brīdinājums: šī ir droša veidlapa, tomēr tā mēģina nosūtīt jūsu datus "
+"atpakaļ nešifrētus.\n"
 "Šo informāciju var pārtvert trešās puses.\n"
 "Vai tiešām vēlaties atļaut nešifrētu datu sūtīšanu?"
 
 #: src/webenginepage.cpp:629 src/webenginepage.cpp:640
 #, kde-format
 msgid "Network Transmission"
-msgstr "Tīkla sūtīšana"
+msgstr "Tīkla pārraide"
 
 #: src/webenginepage.cpp:630
 #, kde-format
@@ -1306,7 +1296,7 @@ msgid ""
 "This site is attempting to submit form data via email.\n"
 "Do you want to continue?"
 msgstr ""
-"Šī vietne vēlas iesniegt formas datus caur e-pastu.\n"
+"Šī vietne vēlas iesniegt veidlapas datus caur e-pastu.\n"
 "Vai vēlaties turpināt?"
 
 #: src/webenginepage.cpp:641
@@ -1343,8 +1333,8 @@ msgid ""
 "This site attempted to attach a file from your computer in the form "
 "submission. The attachment was removed for your protection."
 msgstr ""
-"Šī saite mēģināja nosūtamajai formai pievienot datni no datora. Pielikums ir "
-"noņemts, lai jūs aizsargātu."
+"Šī vietne mēģināja nosūtamajai formai pievienot datni no datora. Pielikums "
+"ir noņemts, lai jūs aizsargātu."
 
 #: src/webenginepage.cpp:712
 #, kde-format
@@ -1352,16 +1342,14 @@ msgid "Attachment Removed"
 msgstr "Pielikums ir noņemts"
 
 #: src/webenginepage.cpp:832
-#, fuzzy, kde-format
-#| msgid "An error occurred while saving the file: %1"
+#, kde-format
 msgid "An error occurred while converting the page to PDF"
-msgstr "Kļūda, saglabājot datni: %1"
+msgstr "Pārveidojot lapu par PDF, radās kļūda"
 
 #: src/webenginepage.cpp:837
-#, fuzzy, kde-format
-#| msgid "An error occurred while saving the file: %1"
+#, kde-format
 msgid "An error occurred while saving a PDF version of the page as %1"
-msgstr "Kļūda, saglabājot datni: %1"
+msgstr "Saglabājot lapas PDF versiju kā %1, radās kļūda"
 
 #: src/webenginepage.cpp:925
 #, kde-format
@@ -1369,7 +1357,7 @@ msgid ""
 "This site is requesting to open a new popup window.\n"
 "Do you want to allow this?"
 msgstr ""
-"Saite pieprasa atvērt jaunu izlecošo logu.\n"
+"Šī vietne pieprasa atvērt jaunu izlecošo logu.\n"
 "Vai atļausiet?"
 
 #: src/webenginepage.cpp:927
@@ -1399,7 +1387,7 @@ msgstr "Liegt"
 #: src/webenginepart.cpp:210
 #, kde-format
 msgid "Save Full HTML Page As..."
-msgstr "Saglabāt visu HTML lapu kā..."
+msgstr "Saglabāt visu HTML lapu kā…"
 
 #: src/webenginepart.cpp:214
 #, kde-format
@@ -1457,8 +1445,8 @@ msgid ""
 "<h3>Find text</h3>Shows a dialog that allows you to find text on the "
 "displayed page."
 msgstr ""
-"<h3>Meklēt tekstu</h3>Parāda lodziņu, kurā varat meklēt tekstu atvērtajā "
-"lapā."
+"<h3>Meklēt tekstu</h3>Parāda dialoglodziņu, kurā varat meklēt tekstu "
+"atvērtajā lapā."
 
 #: src/webenginepart.cpp:641
 #, kde-format
@@ -1537,47 +1525,47 @@ msgstr "Nepieciešams apstiprinājums"
 msgid ""
 "<html>Do you want %1 to remember the login information for <b>%2</b>?</html>"
 msgstr ""
-"<html>Vai vēlaties „%1“ ļaut atcerēties ierakstīšanās informāciju lapai <b>"
+"<html>Vai vēlaties „%1“ ļaut atcerēties pierakstīšanās informāciju lapai <b>"
 "%2</b>?</html>"
 
 #: src/webenginepart.cpp:1084
 #, kde-format
 msgctxt "Fill the Forms with Data from KWallet"
 msgid "&Fill In Credentials"
-msgstr "&Aizpildīt ierakstīšanās datus"
+msgstr "&Aizpildīt pierakstīšanās datus"
 
 #: src/webenginepart.cpp:1089
 #, kde-format
 msgctxt "Scans again the page to detect forms to fill"
 msgid "&Search Page for Credential Requests"
-msgstr "&Meklēt lapā laukus, kuris pieprasa ierakstīšanās datus"
+msgstr "&Meklēt lapā laukus, kuri pieprasa pierakstīšanās datus"
 
 #: src/webenginepart.cpp:1093
 #, kde-format
 msgctxt "Store in KWallet the current content of the fields"
 msgid "&Store Credentials Now"
-msgstr "&Saglabāt ierakstīšanās datus"
+msgstr "&Saglabāt pierakstīšanās datus"
 
 #: src/webenginepart.cpp:1097
 #, kde-format
 msgctxt "Shows a dialog where the use can choose which fields to store"
 msgid "&Customize Credentials Settings for Page..."
-msgstr "&Pielāgot lapas ierakstīšanās datu iestatījumus..."
+msgstr "&Pielāgot lapas pierakstīšanās datu iestatījumus…"
 
 #: src/webenginepart.cpp:1101
 #, kde-format
 msgid "Reset Custom Credential Settings for Page"
-msgstr "Atiestatīt pielāgotos ierakstīšanās datu iestatījumus lapai"
+msgstr "Atiestatīt pielāgotos pierakstīšanās datu iestatījumus lapai"
 
 #: src/webenginepart.cpp:1105
 #, kde-format
 msgid "&Allow Credential Caching for This Page"
-msgstr "&Atļaut ierakstīšanās datņu kešatmiņas veidošanu šai lapai"
+msgstr "&Atļaut pierakstīšanās datu kešatmiņas veidošanu šai lapai"
 
 #: src/webenginepart.cpp:1109
 #, kde-format
 msgid "Remove All Stored Passwords for This Site"
-msgstr "Noņemt visas saglabātās paroles šai lapai"
+msgstr "Noņemt visas saglabātās paroles šai vietnei"
 
 #: src/webenginepart.cpp:1113
 #, kde-format
@@ -1605,7 +1593,7 @@ msgstr "&Rediģēt"
 #: src/webenginepart.rc:18
 #, kde-format
 msgid "&View"
-msgstr "&Skatīt"
+msgstr "&Skats"
 
 #. i18n: ectx: Menu (tools)
 #: src/webenginepart.rc:30
@@ -1617,7 +1605,7 @@ msgstr "&Rīki"
 #: src/webenginepart.rc:32
 #, kde-format
 msgid "&Credential management"
-msgstr "&Ierakstīšanās informācijas pārvaldība"
+msgstr "&Pierakstīšanās informācijas pārvaldība"
 
 #. i18n: ectx: ToolBar (htmlToolBar)
 #: src/webenginepart.rc:49
@@ -1638,7 +1626,7 @@ msgstr "Adresi pievienot filtram"
 #: src/webenginepart_ext.cpp:527
 #, kde-format
 msgid "Enter the URL:"
-msgstr "Ievadīt URL:"
+msgstr "Ievadiet URL:"
 
 #: src/webenginepartcertificateerrordlg.cpp:44
 #, kde-format
@@ -1658,8 +1646,8 @@ msgid ""
 "<p>The server <tt>%1</tt> failed the authenticity check. The error is:</"
 "p><p><tt>%2</tt></p>Do you want to ignore this error?"
 msgstr ""
-"<p>Serveris <tt>%1</tt> neizgāja autentifikācijas pārbaudi. Kļūda ir:</"
-"p><p><tt>%2</tt></p>Vai vēlaties ignorēt šo kļūdu?"
+"<p>Serveris <tt>%1</tt> neizgāja autentiskuma pārbaudi. Kļūda ir:</p><p><tt>"
+"%2</tt></p>Vai vēlaties ignorēt šo kļūdu?"
 
 #: src/webenginepartcertificateerrordlg.cpp:56
 #, kde-format
@@ -1671,25 +1659,25 @@ msgstr "Sertifikāta kļūda"
 #: src/webenginepartcertificateerrordlg.ui:14
 #, kde-format
 msgid "Dialog"
-msgstr "Lodziņš"
+msgstr "Dialoglodziņš"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showDetails)
 #: src/webenginepartcertificateerrordlg.ui:30
 #, kde-format
 msgid "&Show details"
-msgstr "&Rādīt informāciju"
+msgstr "&Rādīt sīkāku informāciju"
 
 #. i18n: ectx: property (title), widget (QGroupBox, details)
 #: src/webenginepartcertificateerrordlg.ui:50
 #, kde-format
 msgid "Certificate details"
-msgstr "Sertifikāta informācija"
+msgstr "Sīkāka informācija par sertifikātu"
 
 #. i18n: ectx: attribute (title), widget (QWidget, subjectTab)
 #: src/webenginepartcertificateerrordlg.ui:63
 #, kde-format
 msgid "&Subject"
-msgstr "&Priekšmets"
+msgstr "&Subjekts"
 
 #. i18n: ectx: attribute (title), widget (QWidget, issuerTab)
 #: src/webenginepartcertificateerrordlg.ui:73
@@ -1703,7 +1691,7 @@ msgid ""
 "Couldn't open the file <tt>%1</tt> containing the user style sheet. The "
 "default style sheet will be used"
 msgstr ""
-"Nevarēja atvērt datni <tt>%1</tt>, kas satur lietotāja stila lapu. Programma "
+"Nevarēja atvērt datni <tt>%1</tt>, kas satur lietotāja stila lapu. Lietotne "
 "izmantos noklusējuma stilu lapu"
 
 #: src/webenginepartdownloadmanager.cpp:304
@@ -1738,12 +1726,12 @@ msgstr "Saglabāts „%1“ kā „%2“"
 #: src/webengineview.cpp:351
 #, kde-format
 msgid "Save Image As..."
-msgstr "Saglabāt attēlu kā..."
+msgstr "Saglabāt attēlu kā…"
 
 #: src/webengineview.cpp:356
 #, kde-format
 msgid "Send Image..."
-msgstr "Sūtīt attēlu..."
+msgstr "Sūtīt attēlu…"
 
 #: src/webengineview.cpp:361
 #, kde-format
@@ -1763,7 +1751,7 @@ msgstr "Skatīt attēlu (%1)"
 #: src/webengineview.cpp:380
 #, kde-format
 msgid "Block Image..."
-msgstr "Bloķēt attēlu..."
+msgstr "Bloķēt attēlu…"
 
 #: src/webengineview.cpp:388
 #, kde-format
@@ -1799,7 +1787,7 @@ msgstr "Kopēt saites &adresi"
 #: src/webengineview.cpp:478
 #, kde-format
 msgid "&Save Link As..."
-msgstr "&Saglabāt saiti kā..."
+msgstr "&Saglabāt saiti kā…"
 
 #: src/webengineview.cpp:498
 #, kde-format
@@ -1824,7 +1812,7 @@ msgstr "Ieslēgt/izslēgt &vadīklas"
 #: src/webengineview.cpp:524
 #, kde-format
 msgid "Sa&ve Video As..."
-msgstr "Saglabāt &video kā..."
+msgstr "Saglabāt &video kā…"
 
 #: src/webengineview.cpp:525
 #, kde-format
@@ -1834,7 +1822,7 @@ msgstr "K&opēt video adresi"
 #: src/webengineview.cpp:527
 #, kde-format
 msgid "Sa&ve Audio As..."
-msgstr "&Saglabāt skaņu kā..."
+msgstr "&Saglabāt skaņu kā…"
 
 #: src/webengineview.cpp:528
 #, kde-format
@@ -1844,7 +1832,7 @@ msgstr "K&opēt skaņas adresi"
 #: src/webengineview.cpp:530
 #, kde-format
 msgid "Sa&ve Media As..."
-msgstr "Saglabāt &multividi kā..."
+msgstr "Saglabāt &multividi kā…"
 
 #: src/webengineview.cpp:531
 #, kde-format
@@ -1866,7 +1854,7 @@ msgstr "Meklēt tekstu „%1“ ar"
 #: src/webengineview.cpp:608
 #, kde-format
 msgid "Configure Web Shortcuts..."
-msgstr "Konfigurēt tīmekļa saīsnes..."
+msgstr "Konfigurēt tīmekļa saīsnes…"
 
 #: src/webfieldsdataview.cpp:61
 #, kde-format
@@ -1902,7 +1890,7 @@ msgstr "Lauka ID"
 #, kde-format
 msgctxt "Other details about a web field"
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: src/webfieldsdataview.cpp:125
 #, kde-format

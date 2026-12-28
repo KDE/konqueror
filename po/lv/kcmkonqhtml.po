@@ -7,27 +7,28 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011.
 # Einars Sprugis <einars8@gmail.com>, 2012.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmkonqhtml\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:57+0000\n"
-"PO-Revision-Date: 2025-03-03 16:48+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.12.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: appearance.cpp:39
 #, kde-format
 msgctxt "@title:tab"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: appearance.cpp:40
 #, kde-format
@@ -109,10 +110,10 @@ msgid ""
 "animations, show the starting image only.</li><li><b>Show only once</b>: "
 "Show all animations completely but do not repeat them.</li></ul></html>"
 msgstr ""
-"<html>Kontrolē, kā Konqueror rāda kustīgus attēlus:<br /"
+"<html>Kontrolē, kā „Konqueror“ rāda kustīgus attēlus:<br /"
 "><ul><li><b>Ieslēgtas</b>: pilnībā rāda visas animācijas.</"
 "li><li><b>Izslēgtas</b>: nekad nerāda animācijas, rāda tikai sākuma kadru.</"
-"li><li><b>Rādīt tikai vienreiz</b>: Rāda visas animācijas pilnībā, bet tās "
+"li><li><b>Rādīt tikai vienreiz</b>: rāda visas animācijas pilnībā, bet tās "
 "neatkārto.</li></ul></html>"
 
 #: appearance.cpp:82
@@ -159,7 +160,7 @@ msgid ""
 msgstr ""
 "<html>Kontrolē, kā „Konqueror“ apstrādā hipersaišu pasvītrošanu:<br /"
 "><ul><li><b>Ieslēgts</b>: vienmēr pasvītro saites</li><li><b>Izslēgts</b>: "
-"nekad nepasvītro saites</li><li><b>Tikai zem kursora</b>: pasvītro kad "
+"nekad nepasvītro saites</li><li><b>Tikai zem kursora</b>: pasvītro, kad "
 "kursors atrodas virs saites</li></ul><br /><i>Ievērojiet: tīmekļa lapā "
 "esošais CSS var pārdefinēt šo vērtību!</i></html>"
 
@@ -195,7 +196,7 @@ msgid ""
 "scrolling on pages where it can be achieved with moderate usage of system "
 "resources.</li></ul></html>"
 msgstr ""
-"<html>Nosaka vai „Konqueror“ izmantot animētu HTML lapu ritināšanu, vai arī "
+"<html>Nosaka, vai „Konqueror“ izmantot animētu HTML lapu ritināšanu, vai arī "
 "ritināt uzreiz visu:<br /><ul><li><b>Vienmēr</b>: vienmēr izmantot gludo "
 "ritināšanu.</li><li><b>Nekad</b>: nekad neizmantot gludo ritināšanu, bet "
 "uzreiz pārlēkt uz jauno vietu.</li><li><b>Kad efektīva</b>: izmantot gludo "
@@ -223,7 +224,7 @@ msgid ""
 "Konqueror will never display text smaller than this size,<br />overriding "
 "any other settings."
 msgstr ""
-"„Konqueror“ nekad nerādīs tekstu mazāku par šo izmēru,<br/> neņemot vērā "
+"„Konqueror“ nekad nerādīs tekstu mazāku par šo izmēru,<br />neņemot vērā "
 "jebkurus citus iestatījumus."
 
 #: appearance.cpp:144
@@ -239,7 +240,7 @@ msgstr "S&tandarta fonts:"
 #: appearance.cpp:158
 #, kde-format
 msgid "This is the font used to display normal text in a web page."
-msgstr "Šo fontu izmanto normāla teksta parādīšanai tīmekļa lapā."
+msgstr "Šo fontu izmanto parasta teksta parādīšanai tīmekļa lapā."
 
 #: appearance.cpp:162
 #, kde-format
@@ -298,7 +299,7 @@ msgstr "Šo fontu izmanto teksta parādīšanai, kam jāizmanto „fantasy“ fo
 #: appearance.cpp:192
 #, kde-format
 msgid "Font &size adjustment for this encoding:"
-msgstr "Fonta lieluma regulējum&s šim kodējumam:"
+msgstr "Fonta izmēra regulējum&s šim kodējumam:"
 
 #: appearance.cpp:200 appearance.cpp:394
 #, kde-format
@@ -308,7 +309,7 @@ msgstr "Lietot valodas kodējumu"
 #: appearance.cpp:202
 #, kde-format
 msgid "Default encoding:"
-msgstr "Noklusētais kodējums:"
+msgstr "Noklusējuma kodējums:"
 
 #: appearance.cpp:204
 #, kde-format
@@ -316,7 +317,7 @@ msgid ""
 "Select the default encoding to be used; normally, you will be fine with 'Use "
 "language encoding' and should not have to change this."
 msgstr ""
-"Izvēlieties noklusēto izmantojamo kodējumu. Parasti ar „Lietot valodas "
+"Izvēlieties izmantojamo noklusējuma kodējumu. Parasti ar „Lietot valodas "
 "kodējumu“ viss ir kārtībā un nav nepieciešams to mainīt."
 
 #. i18n: ectx: property (title), widget (QGroupBox, cacheEnabled)
@@ -357,7 +358,7 @@ msgid ""
 "is reached, old pages will be removed to make space for new ones"
 msgstr ""
 "Maksimālā vieta diskā vai atmiņā, ko var izmantot kešatmiņa. Kad ir "
-"sasniegts šis slieksnis, vecās lapas tiks noņemtas, lai dotu vietu jaunām."
+"sasniegts šis slieksnis, vecās lapas tiks noņemtas, lai dotu vietu jaunām"
 
 #. i18n: ectx: property (specialValueText), widget (QSpinBox, cacheSize)
 #: cache/cache.ui:54
@@ -431,7 +432,7 @@ msgstr "Interaktīvā domēnu un resursdatoru meklēšana"
 #: cookies/kcookiesmanagement.ui:43
 #, kde-format
 msgid "Site"
-msgstr "Vieta"
+msgstr "Vietne"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, cookiesTreeWidget)
 #: cookies/kcookiesmanagement.ui:48
@@ -457,7 +458,7 @@ msgstr "Dzēst &visu"
 #: cookies/kcookiesmanagement.ui:70
 #, kde-format
 msgid "Configure &Policy..."
-msgstr "Konfigurēt &politiku..."
+msgstr "Konfigurēt &politiku…"
 
 #. i18n: ectx: property (text), widget (QPushButton, reloadButton)
 #: cookies/kcookiesmanagement.ui:77
@@ -469,7 +470,7 @@ msgstr "&Pārlādēt sarakstu"
 #: cookies/kcookiesmanagement.ui:97
 #, kde-format
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #. i18n: ectx: property (text), widget (QLabel, nameLabel)
 #: cookies/kcookiesmanagement.ui:106
@@ -525,19 +526,19 @@ msgid ""
 "<qt>A policy already exists for<center><b>%1</b></center>Do you want to "
 "replace it?</qt>"
 msgstr ""
-"<qt><center><b>%1</b></center>jau pastāv politika. Vai vēlaties to aizvietot?"
-"</qt>"
+"<qt><center><b>%1</b></center>jau pastāv politika. Vai vēlaties to aizstāt?</"
+"qt>"
 
 #: cookies/kcookiespolicies.cpp:193
 #, kde-format
 msgctxt "@title:window"
 msgid "Duplicate Policy"
-msgstr "Dublēt politiku"
+msgstr "Dublēta politika"
 
 #: cookies/kcookiespolicies.cpp:194
 #, kde-format
 msgid "Replace"
-msgstr "Aizvietot"
+msgstr "Aizstāt"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, cbEnableCookies)
 #: cookies/kcookiespolicies.ui:20
@@ -551,8 +552,8 @@ msgid ""
 "</qt>"
 msgstr ""
 "<qt>\n"
-"<p>Ieslēgt sīkdatņu atbalstu. Parasti varat gribēt ieslēgt sīkdatņu atbalstu "
-"un to pielāgot atbilstoši savām privātuma vajadzībām.</p><p>\n"
+"<p>Ieslēgt sīkdatņu atbalstu. Parasti sīkdatņu atbalsts ir jāieslēdz un "
+"jāpielāgo atbilstoši savām privātuma vajadzībām.</p><p>\n"
 "Ievērojiet, ka sīkdatņu atbalsta izslēgšana daudzas vietnes var padarīt "
 "neaplūkojamas.</p>\n"
 "</qt>"
@@ -580,7 +581,7 @@ msgstr ""
 "Noraidīt tā sauktās trešo pušu sīkdatnes. Šo sīkdatņu avots nav lapa, kuru "
 "attiecīgajā brīdī aplūkojat. Piemēram, ja apmeklējat vietni <b>www.foobar."
 "com</b>, kad ir ieslēgta šī opcija, pārlūks apstrādās tikai sīkdatnes no "
-"vietnes „www.foobar.com“. Sīkdatnes no citā vietnēm tiks noraidītas. Tas "
+"vietnes „www.foobar.com“. Sīkdatnes no citām vietnēm tiks noraidītas. Tas "
 "samazina iespēju vietņu pārvaldniekiem izveidot profilu par jūsu ikdienas "
 "interneta lietošanas paradumiem.\n"
 "</qt>"
@@ -606,9 +607,9 @@ msgstr ""
 "<p>\n"
 "Automātiski pieņemt pagaidu sīkdatnes, kuras izbeidzas pēc pašreizējās "
 "sesijas. Šādas sīkdatnes netiks glabātas datora cietajā diskā vai citā "
-"krātuvē, bet tā vietā dzēstas, aizverot visas programmas (piemēram, "
+"krātuvē, bet tā vietā dzēstas, aizverot visas lietotnes (piemēram, "
 "pārlūkprogrammu), kas tās lieto.</p><p><u>IEVĒRĪBAI:</u> šīs opcijas "
-"atzīmēšana pārraksta jūsu noklusējuma, kā arī specifisku vietņu sīkdatņu "
+"atzīmēšana pārdefinē jūsu noklusējuma, kā arī specifisku vietņu sīkdatņu "
 "politiku attiecībā uz sesijas sīkdatnēm.</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbAutoAcceptSessionCookies)
@@ -638,7 +639,7 @@ msgid ""
 "</qt>"
 msgstr ""
 "<qt>\n"
-"Nosaka, kas notiks ar sīkdatnē, kas saņemtas no servera: \n"
+"Nosaka, kas notiks ar sīkdatnēm, kas saņemtas no servera: \n"
 "<ul>\n"
 "<li><b>Jautāt</b> liks KDE jautāt apstiprinājumu ikreiz, kad serveris "
 "piedāvās jūsu datorā saglabāt sīkdatni.</li>\n"
@@ -648,8 +649,8 @@ msgstr ""
 "<li><b>Noraidīt</b> novedīs pie tā, ka visas nosūtītās sīkdatnes tiks "
 "noraidītas.</li>\n"
 "</ul><p>\n"
-"<u>IEVĒRĪBAI:</u> domēna specifiska politika, kas ir norādāma zemāk, vienmēr "
-"ņem priekšroku pār noklusējuma politiku.</p>\n"
+"<u>IEVĒRĪBAI:</u> domēnam specifiskajai politikai, ko var iestatīt zemāk, "
+"vienmēr ir prioritāte pār noklusējuma politiku.</p>\n"
 "</qt>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, bgDefault)
@@ -696,12 +697,13 @@ msgid ""
 "</qt>"
 msgstr ""
 "<qt>\n"
-"Lai pievienotu jaunu politiku, vienkārši noklikšķiniet uz <b>Pievienot...</"
-"b> pogas un sniedziet lodziņā pieprasīto informāciju. Lai mainītu esošu "
-"politiku, noklikšķiniet uz <b>Mainīt...</b> pogas un izvēlieties jaunu "
-"politiku tās lodziņā. Noklikšķinot uz <b>Dzēst</b> pogas, izvēlētā politika "
-"tiks noņemta un tās vietā šim domēnam piemēros noklusējuma noteikumus. "
-"Savukārt <b>Dzēst visu</b> poga noņems visu ar vietni saistīto politiku.\n"
+"Lai pievienotu jaunu politiku, vienkārši noklikšķiniet uz <b>Pievienot…</b> "
+"pogas un sniedziet dialoglodziņā pieprasīto informāciju. Lai mainītu esošu "
+"politiku, noklikšķiniet uz <b>Mainīt…</b> pogas un izvēlieties jaunu "
+"politiku tās dialoglodziņā. Noklikšķinot uz <b>Dzēst</b> pogas, izvēlētā "
+"politika tiks noņemta un tās vietā šim domēnam piemēros noklusējuma "
+"noteikumus. Savukārt <b>Dzēst visu</b> poga noņems visu ar vietni saistīto "
+"politiku.\n"
 "</qt>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbDomainSpecific)
@@ -720,7 +722,7 @@ msgstr "Interaktīvi meklēt domēnus"
 #: cookies/kcookiespolicies.ui:138
 #, kde-format
 msgid "Search..."
-msgstr "Meklēt..."
+msgstr "Meklēt…"
 
 #. i18n: ectx: property (whatsThis), widget (QTreeWidget, policyTreeWidget)
 #: cookies/kcookiespolicies.ui:147
@@ -754,13 +756,13 @@ msgstr "Politika"
 #: useragent/useragent.ui:81
 #, kde-format
 msgid "&New..."
-msgstr "Jau&na..."
+msgstr "Jau&na…"
 
 #. i18n: ectx: property (text), widget (QPushButton, pbChange)
 #: cookies/kcookiespolicies.ui:183 domainlistview.cpp:52
 #, kde-format
 msgid "Chan&ge..."
-msgstr "&Mainīt..."
+msgstr "&Mainīt…"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, lbDomain)
 #: cookies/kcookiespolicyselectiondlg.ui:22
@@ -788,7 +790,7 @@ msgstr "Vietnes nosaukums:"
 msgid "Enter the host or domain name, e.g. .kde.org, this policy applies to."
 msgstr ""
 "Ierakstiet resursdatora vai domēna nosaukumu, piemēram, „.kde.org“, uz kuru "
-"šī politika attieksies"
+"šī politika attieksies."
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, lbPolicy)
 #. i18n: ectx: property (whatsThis), widget (QComboBox, cbPolicy)
@@ -810,7 +812,7 @@ msgstr ""
 "<qt>\n"
 "Atlasiet vēlamo politiku:\n"
 "<ul>\n"
-"<li><b>Pieņemt</b> — ļauj vietnēm saglabāt sīkdatnes</li>\n"
+"<li><b>Pieņemt</b> — ļauj šai vietnei saglabāt sīkdatnes</li>\n"
 "<li><b>Pieņemt līdz sesijas beigām</b> — ļauj vietnei saglabāt sīkdatnes, "
 "bet to derīguma termiņš beigsies līdz ar sesijas aizvēršanu.</li>\n"
 "<li><b>Noraidīt</b> — noraidīt visas sīkdatnes, kas ir nosūtītas no šīs "
@@ -843,7 +845,7 @@ msgstr "Pieņemt līdz sesijas beigām"
 #: policydlg.cpp:63
 #, kde-format
 msgid "Reject"
-msgstr "Atcelt"
+msgstr "Noraidīt"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cbPolicy)
 #: cookies/kcookiespolicyselectiondlg.ui:96 jspolicies.cpp:182
@@ -869,8 +871,8 @@ msgid ""
 "<b>Stylesheets</b><p>Use this groupbox to determine how Konqueror will "
 "render style sheets.</p>"
 msgstr ""
-"<b>Stilu lapas</b><p>Lietojiet šo grupu, lai regulētu kā „Konqueror“ izmanto "
-"stilu lapas.</p>"
+"<b>Stilu lapas</b><p>Lietojiet šo grupu, lai regulētu, kā „Konqueror“ "
+"izmanto stilu lapas.</p>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, ButtonGroup1)
 #: css/cssconfig.ui:29
@@ -885,14 +887,14 @@ msgid ""
 "<b>Use default stylesheet</b><p>Select this option to use the default "
 "stylesheet.</p>"
 msgstr ""
-"<b>Lietot noklusēto stilu lapu</b><p>Izvēlieties šo, lai lietotu noklusēto "
-"stilu lapu.</p>"
+"<b>Lietot noklusējuma stilu lapu</b><p>Izvēlieties šo, lai lietotu "
+"noklusējuma stilu lapu.</p>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, useDefault)
 #: css/cssconfig.ui:38
 #, kde-format
 msgid "Us&e default stylesheet"
-msgstr "Li&etot noklusēto stilu lapu"
+msgstr "Li&etot noklusējuma stilu lapu"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, useUser)
 #: css/cssconfig.ui:48
@@ -907,9 +909,9 @@ msgid ""
 msgstr ""
 "<b>Lietot lietotāja definētu stilu lapu</b><p>Ja šis ir ieslēgts, "
 "„Konqueror“ mēģinās ielādēt lietotāja definētu stilu lapu no zemāk norādītās "
-"vietas.Stilu lapa ļauj jums pilnībā izmainīt tīmekļa lapu izskatu. Datnei ir "
-"jāsatur derīga stilu lapa (vairāk informācijas par kaskadējošām stilu lapām "
-"skatiet http://www.w3.org/Style/CSS).</p>"
+"vietas. Stilu lapa ļauj jums pilnībā izmainīt tīmekļa lapu izskatu. Datnei "
+"ir jāsatur derīga stilu lapa (vairāk informācijas par kaskadējošām stilu "
+"lapām skatiet http://www.w3.org/Style/CSS).</p>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, useUser)
 #: css/cssconfig.ui:51
@@ -927,8 +929,8 @@ msgid ""
 "your desired options.</p>"
 msgstr ""
 "<b>Lietot pieejamības stilu lapu</b><p>Izvēloties šo, jūs varēsiet ar dažiem "
-"peles klikšķiem definēt noklusēto fontu, izmēru un krāsu. Atveriet "
-"„Pielāgot...“  logu un izvēlieties vēlamos iestatījumus.</p>"
+"peles klikšķiem definēt noklusējuma fontu, izmēru un krāsu. Atveriet "
+"„Pielāgot…“ logu un izvēlieties vēlamos iestatījumus.</p>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, useAccess)
 #: css/cssconfig.ui:106
@@ -940,7 +942,7 @@ msgstr "Lietot &pieejamības stilu lapu"
 #: css/cssconfig.ui:146
 #, kde-format
 msgid "Custom&ize..."
-msgstr "P&ielāgot..."
+msgstr "P&ielāgot…"
 
 #. i18n: ectx: property (title), widget (QGroupBox, customPageBackgroundBox)
 #: css/cssconfig.ui:177
@@ -1017,25 +1019,25 @@ msgstr ""
 "<html><head/><body><p align=\"justify\">Pievienojiet savai pielāgotajai "
 "stilu lapai (tostarp pieejamības stilu lapai) noteikumu, lai iestatītu visas "
 "fona krāsas uz pielāgotu krāsu pēc jūsu izvēles. Tas ļauj izvairīties no "
-"vajadzības iestatīt fona krāsu gan stilu lapā, gan konfigurācijas lodziņā.</"
-"p><p align=\"justify\"><span style=\" font-weight:600;\">Ievērojiet:</span></"
-"p><ul style=\"margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-"
-"right: 0px; -qt-list-indent: 1;\"><li align=\"justify\" style=\" margin-"
-"top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-"
-"indent:0; text-indent:0px;\">šo noteikumu pārrakstīs citi fona krāsas "
-"noteikumi jūsu pielāgotajā stilu lapā, ievērojot CSS noteikumus</li><li "
-"align=\"justify\" style=\" margin-top:0px; margin-bottom:12px; margin-"
-"left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">šo "
-"noteikumu programma patiesībā nepievieno sistēmā esošajās stilu lapas "
-"datnei, bet ievieto tajā kopijā, kas ir ielādēta „Konqueror“ atmiņā. Tas "
-"nozīmē, ka šīs stilu lapas izmantošanai citās pārlūkprogrammās noteikums būs "
-"jāievieto manuāli.</li></ul></body></html>"
+"vajadzības iestatīt fona krāsu gan stilu lapā, gan konfigurācijas "
+"dialoglodziņā.</p><p align=\"justify\"><span style=\" font-weight:600;"
+"\">Ievērojiet:</span></p><ul style=\"margin-top: 0px; margin-bottom: 0px; "
+"margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;\"><li align="
+"\"justify\" style=\" margin-top:12px; margin-bottom:0px; margin-left:0px; "
+"margin-right:0px; -qt-block-indent:0; text-indent:0px;\">šo noteikumu "
+"pārrakstīs citi fona krāsas noteikumi jūsu pielāgotajā stilu lapā, ievērojot "
+"CSS noteikumus</li><li align=\"justify\" style=\" margin-top:0px; margin-"
+"bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-"
+"indent:0px;\">šo noteikumu lietotne patiesībā nepievieno sistēmā esošajās "
+"stilu lapas datnei, bet ievieto tajā kopijā, kas ir ielādēta „Konqueror“ "
+"atmiņā. Tas nozīmē, ka šīs stilu lapas izmantošanai citās pārlūkprogrammās "
+"noteikums būs jāievieto manuāli.</li></ul></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, addCustomBackgroundToStyleSheet)
 #: css/cssconfig.ui:209
 #, kde-format
 msgid "Add custom background color to stylesheet"
-msgstr "Stilu lapai pievienot pielāgotu fonu"
+msgstr "Stilu lapai pievienot pielāgotu fona krāsu"
 
 #. i18n: ectx: property (whatsThis), widget (QGroupBox, GroupBox7)
 #: css/csscustom.ui:21
@@ -1045,9 +1047,9 @@ msgid ""
 "another, with family members that are e.g. bold, italic, or any number of "
 "the above.</p>"
 msgstr ""
-"<b>Fontu saime</b><p>Fontu saime ir fontu grupa, kas papildina viena otru, "
-"ar saimes locekļiem, kas ir, piemēram, treknraksts, slīpraksts vai jebkurš "
-"cits no minētajiem.</p>"
+"<b>Fontu saime</b><p>Fontu saime ir fontu grupa, kuras fonti līdzinās cits "
+"citam, ar saimes locekļiem, kas ir, piemēram, treknraksts, slīpraksts vai "
+"jebkurš cits no minētajiem.</p>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, GroupBox7)
 #: css/csscustom.ui:24
@@ -1228,7 +1230,7 @@ msgid ""
 "<b>Custom</b><p>Select this option to define a custom color for the default "
 "font.</p>"
 msgstr ""
-"<b>Pielāgots</b><p>Izvēlieties šo, lai definētu pielāgotu krāsu noklusētajam "
+"<b>Pielāgots</b><p>Izvēlieties šo, lai definētu pielāgotu krāsu noklusējuma "
 "fontam.</p>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, customColor)
@@ -1244,7 +1246,7 @@ msgid ""
 "<b>Background</b><p>This background color is the one displayed behind the "
 "text by default. A background image will override this.</p>"
 msgstr ""
-"<b>Fons</b><p>Šī fona krāsa būs noklusētais teksta fons. Fona attēls to "
+"<b>Fons</b><p>Šī fona krāsa būs noklusējuma teksta fons. Fona attēls to "
 "aizstās.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, txtBackground)
@@ -1260,7 +1262,7 @@ msgid ""
 "<b>Background</b><p>Behind this door lays the ability to choose a custom "
 "default background.</p>"
 msgstr ""
-"<b>Fons</b><p>Aiz šīs pogas slēpjas iespēja izvēlēties pielāgotu noklusēto "
+"<b>Fons</b><p>Aiz šīs pogas slēpjas iespēja izvēlēties pielāgotu noklusējuma "
 "fonu.</p>"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, sameColor)
@@ -1288,7 +1290,8 @@ msgid ""
 "<b>Foreground color</b><p>The foreground color is the color that the text is "
 "drawn in.</p>"
 msgstr ""
-"<b>Priekšplāna krāsa</b><p>Priekšplāna krāsa ir tā ar ko attēlo burtus.</p>"
+"<b>Priekšplāna krāsa</b><p>Priekšplāna krāsa ir krāsa, ar kuru attēlo tekstu."
+"</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, txtForeground)
 #: css/csscustom.ui:264
@@ -1354,7 +1357,7 @@ msgstr ""
 "un fontu iestatījumus „Konqueror“, izmantojot stilu lapas (CSS). Jūs varat "
 "vai nu norādīt opcijas, vai arī izmantot savu izveidotu stilu lapu, norādot "
 "tās atrašanās vietu.<br /> Atcerieties, ka šiem iestatījumiem vienmēr ir "
-"priekšroka pār citiem vietas autora veidotiem iestatījumiem. Tas var būt "
+"priekšroka pār citiem vietnes autora veidotiem iestatījumiem. Tas var būt "
 "noderīgi cilvēkiem ar redzes traucējumiem, vai tīmekļa lapām, kas nav "
 "lasāmas to sliktā dizaina dēļ."
 
@@ -1420,12 +1423,12 @@ msgstr "Dzēs&t"
 #: domainlistview.cpp:60
 #, kde-format
 msgid "&Import..."
-msgstr "&Importēt..."
+msgstr "&Importēt…"
 
 #: domainlistview.cpp:66
 #, kde-format
 msgid "&Export..."
-msgstr "&Eksportēt..."
+msgstr "&Eksportēt…"
 
 #: domainlistview.cpp:74
 #, kde-format
@@ -1465,7 +1468,7 @@ msgstr "Jums vispirms jāizvēlas politika, ko dzēst."
 #: domainlistview.cpp:190 policydlg.cpp:63
 #, kde-format
 msgid "Use Global"
-msgstr "Lietot globāli"
+msgstr "Lietot globālo"
 
 #: domainlistview.cpp:232
 #, kde-format
@@ -1541,7 +1544,7 @@ msgid " day"
 msgid_plural " days"
 msgstr[0] " diena"
 msgstr[1] " dienas"
-msgstr[2] " dienas"
+msgstr[2] " dienu"
 
 #: filteropts.cpp:120
 #, kde-format
@@ -1561,12 +1564,12 @@ msgstr "Noņemt"
 #: filteropts.cpp:130
 #, kde-format
 msgid "Import..."
-msgstr "Importēt..."
+msgstr "Importēt…"
 
 #: filteropts.cpp:133
 #, kde-format
 msgid "Export..."
-msgstr "Eksportēt..."
+msgstr "Eksportēt…"
 
 #: filteropts.cpp:140
 #, kde-format
@@ -1592,7 +1595,7 @@ msgid ""
 "When enabled blocked images will be removed from the page completely, "
 "otherwise a placeholder 'blocked' image will be used."
 msgstr ""
-"Ja ieslēgts, tad bloķētie attēli tiks pilnībā izņemti no lapas, citādi tiks "
+"Ja ieslēgts, tad bloķētie attēli tiks pilnībā noņemti no lapas, citādi tiks "
 "izmantots attēla vietturis „bloķēts“."
 
 #: filteropts.cpp:163
@@ -1617,12 +1620,12 @@ msgid ""
 msgstr ""
 "<qt><p>Ievadiet filtra izteiksmi. Filtra izteiksmes var būt kā:"
 "<ul><li>čaulas stila aizstājējzīmes, piemēram, <tt>http://www.paraugs.lv/"
-"reklamas*</tt>, varat izmantot sekojošas aizstājējzīmes: <tt>*?[]</tt></"
-"li><li>pilnvērtīga regulārā izteiksme, kas jāliek „<tt>/</tt>“, piemēram, "
-"<tt>/\\/(reklāma|ad|banner)\\./</tt></li></ul><p>Jebkuram filtram priekšā "
-"varat rakstīt „<tt>@@</tt>“, lai to padarītu par „labo“ (atļautu) adresi "
-"(URL). „Labajām“ adresēm tiek dota priekšroka, salīdzinot ar „sliktajām“ "
-"adresēm."
+"reklamas*</tt>, var izmantot aizstājējzīmes: <tt>*?[]</tt></"
+"li><li>pilnvērtīga regulārā izteiksme, kas jāieskauj ar „<tt>/</tt>“, "
+"piemēram, <tt>/\\/(reklāma|ad|banner)\\./</tt></li></ul><p>Jebkuram filtram "
+"priekšā varat rakstīt „<tt>@@</tt>“, lai to padarītu par „labo“ (atļautu) "
+"adresi (URL). „Labajām“ adresēm tiek dota priekšroka, salīdzinot ar "
+"„sliktajām“ adresēm."
 
 #: filteropts.cpp:183
 #, kde-format
@@ -1648,12 +1651,12 @@ msgstr ""
 #: filteropts.cpp:256
 #, kde-format
 msgid "Import Filters"
-msgstr "Importa filtrs"
+msgstr "Importēt filtrus"
 
 #: filteropts.cpp:300
 #, kde-format
 msgid "Export Filters"
-msgstr "Eksporta filtrs"
+msgstr "Eksportēt filtrus"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, templates)
 #: filteropts.cpp:563 useragent/useragent.ui:58
@@ -1675,12 +1678,10 @@ msgid "Please, insert the custom start page"
 msgstr "Ierakstiet pielāgotu sākuma lapu"
 
 #: generalopts.cpp:60
-#, fuzzy, kde-format
-#| msgctxt "@label:listbox"
-#| msgid "When a new &Tab is created"
+#, kde-format
 msgctxt "@label:listbox"
 msgid "When a new &window is created"
-msgstr "Kad ir izveidota jauna &cilne"
+msgstr "Kad ir izveidots jauns &logs"
 
 #: generalopts.cpp:69
 #, kde-format
@@ -1692,13 +1693,13 @@ msgstr "Rādīt ievada lapu"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Show Speed Dial"
-msgstr ""
+msgstr "Rādīt ātro zvanu"
 
 #: generalopts.cpp:71
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Show My Start Page"
-msgstr "Rādīt manu mājas lapu"
+msgstr "Rādīt manu sākuma lapu"
 
 #: generalopts.cpp:72
 #, kde-format
@@ -1716,23 +1717,23 @@ msgstr "Rādīt manas grāmatzīmes"
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Start Page"
-msgstr "Izvēlieties mājas lapu"
+msgstr "Izvēlieties sākuma lapu"
 
 #: generalopts.cpp:84
 #, kde-format
 msgid "This is the URL of the web page Konqueror will show when starting."
-msgstr "Šīs ir vietnes adrese, kuru „Konqueror“ ieslēdzoties atvērs."
+msgstr "Šī ir vietnes adrese, kuru „Konqueror“ ieslēdzoties atvērs."
 
 #: generalopts.cpp:95
 #, kde-format
 msgid "Home page:"
-msgstr "Mājas lapa:"
+msgstr "Mājaslapa:"
 
 #: generalopts.cpp:98
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Home Page"
-msgstr "Izvēlieties mājas lapu"
+msgstr "Izvēlieties mājaslapu"
 
 #: generalopts.cpp:103
 #, kde-format
@@ -1746,7 +1747,7 @@ msgstr ""
 #: generalopts.cpp:111
 #, kde-format
 msgid "Default web browser engine:"
-msgstr "Noklusētais tīmekļa pārlūka dzinis:"
+msgstr "Noklusējuma tīmekļa pārlūka dzinis:"
 
 #: generalopts.cpp:120
 #, kde-format
@@ -1785,8 +1786,9 @@ msgid ""
 "bookmark and choose a folder in which to store it when you add a new "
 "bookmark."
 msgstr ""
-"Ja šī opcija ir ieslēgta, tad „Koqueror“ ļaus izmainīt grāmatzīmes nosaukumu "
-"un izvēlēties, kurā mapē to saglabāt, kad pievienojat jaunu grāmatzīmi."
+"Ja šī opcija ir ieslēgta, tad „Konqueror“ ļaus izmainīt grāmatzīmes "
+"nosaukumu un izvēlēties, kurā mapē to saglabāt, kad pievienojat jaunu "
+"grāmatzīmi."
 
 #: htmlopts.cpp:51
 #, kde-format
@@ -1811,20 +1813,20 @@ msgid ""
 "If this box is checked, Konqueror will remember the data you enter in web "
 "forms and suggest it in similar fields for all forms."
 msgstr ""
-"Ja šī opcija ir ieslēgta, „Konqueror“ atcerēsies jūsu tīmekļa formās "
-"ievadītos datus un piedāvās tos līdzīgos laukos visās formās."
+"Ja šī opcija ir ieslēgta, „Konqueror“ atcerēsies jūsu tīmekļa veidlapās "
+"ievadītos datus un piedāvās tos līdzīgos laukos visās veidlapās."
 
 #: htmlopts.cpp:74
 #, kde-format
 msgid "&Maximum completions:"
-msgstr "&Maksimums pabeigšanu:"
+msgstr "&Maksimālais pabeigšanu skaits:"
 
 #: htmlopts.cpp:76
 #, kde-format
 msgid ""
 "Here you can select how many values Konqueror will remember for a form field."
 msgstr ""
-"Šeit jūs varat izvēlēties cik daudz vērtības formu laukiem „Konqueror“ "
+"Šeit varat izvēlēties, cik daudz vērtību veidlapu laukiem „Konqueror“ "
 "atcerēsies."
 
 #: htmlopts.cpp:87
@@ -1865,7 +1867,7 @@ msgstr ""
 #: htmlopts.cpp:115
 #, kde-format
 msgid "Enable Access Ke&y activation with Ctrl key"
-msgstr "Ieslēgt pieejas &taustiņu aktivizēšanu ar „Ctrl“ taustiņu"
+msgstr "Ieslēgt piekļuves &taustiņu aktivizēšanu ar „Ctrl“ taustiņu"
 
 #: htmlopts.cpp:116
 #, kde-format
@@ -1893,9 +1895,9 @@ msgid ""
 "considered obsolete, so it will likely be ignored by most web pages.</p>"
 msgstr ""
 "<p>Atzīmējiet šo lauciņu, ja vēlaties informēt tīmekļa vietni, ka "
-"nevēlaties, lai tā izsekotu jūsu tīmekļa pārlūkošanas ieradumiem.</"
+"nevēlaties, lai tā izsekotu jūsu tīmekļa pārlūkošanas paradumus.</"
 "p><p><strong>Uzmanību:</strong> mūsdienās šī galvene skaitās novecojusi un "
-"lielākā daļu tīmekļa vietņu to visdrīzāk ignorēs.</p>"
+"lielākā daļa tīmekļa vietņu to visdrīzāk ignorēs.</p>"
 
 #: htmlopts.cpp:126
 #, kde-format
@@ -1919,7 +1921,7 @@ msgstr "Parādīt tiešsaistes PDF datnes, izmantojot „WebEngine“"
 msgid ""
 "Uncheck this box to display online PDF files as configured in System Settings"
 msgstr ""
-"Noņemiet šo atzīmi, lai parādīti tiešsaistes PDF datnes tā, kā tas ir "
+"Noņemiet šo atzīmi, lai parādītu tiešsaistes PDF datnes tā, kā tas ir "
 "konfigurēts sistēmas iestatījumos"
 
 #: htmlopts.cpp:136
@@ -1949,7 +1951,7 @@ msgid ""
 "browser, enabling scripting languages can be a security problem."
 msgstr ""
 "Atļauj skriptu izpildīšanu, kas uzrakstīti „ECMA-Script“ (arī zināmā kā "
-"„JavaScript“), kuru var saturēt HTML lapas. Atcerieties, ka jebkurā pārlūkā "
+"„JavaScript“), kurus var saturēt HTML lapas. Atcerieties, ka jebkurā pārlūkā "
 "skriptēšanas valodu atļaušana var radīt drošības problēmas."
 
 #: jsopts.cpp:70
@@ -1965,15 +1967,15 @@ msgid ""
 "share your policies with other people by allowing you to save and retrieve "
 "them from a zipped file."
 msgstr ""
-"Šeit varat uzstādīt specifisku „JavaScript politiku jebkuram datoram vai "
-"domēnam. Lai pievienotu jaunu politiku, vienkārši noklikšķiniet <i>Jauna...</"
-"i> pogu un sniedziet lodziņā pieprasīto informāciju. Lai mainītu esošu "
-"politiku, noklikšķiniet uz <i>Mainīt...</i> pogas un izvēlieties jaunu "
-"politiku no politikas lodziņa. Noklikšķinot uz <i>Dzēst</i> pogas, izvēlētā "
-"politika tiks izdzēsta, bet tās vietā šim domēnam tiks piemērota noklusētā "
-"politika. <i>Importēt...</i> un <i>Eksportēt...</i> pogas ļauj viegli "
-"dalīties ar jūsu izveidotajām politikām ar citiem cilvēkiem, atļaujot jums "
-"saglabāt un nolasīt tās no saspiestas datnes."
+"Šeit varat uzstādīt specifisku „JavaScript“ politiku jebkuram datoram vai "
+"domēnam. Lai pievienotu jaunu politiku, vienkārši noklikšķiniet <i>Jauna…</"
+"i> pogu un sniedziet dialoglodziņā pieprasīto informāciju. Lai mainītu esošu "
+"politiku, noklikšķiniet uz <i>Mainīt…</i> pogas un izvēlieties jaunu "
+"politiku no politikas dialoglodziņa. Noklikšķinot uz <i>Dzēst</i> pogas, "
+"izvēlētā politika tiks izdzēsta, bet tās vietā šim domēnam tiks piemērota "
+"noklusējuma politika. <i>Importēt…</i> un <i>Eksportēt…</i> pogas ļauj "
+"viegli kopīgot savas politikas ar citiem cilvēkiem, atļaujot jums saglabāt "
+"un nolasīt tās no saspiestas datnes."
 
 #: jsopts.cpp:80
 #, kde-format
@@ -1985,7 +1987,7 @@ msgid ""
 "it.</p>"
 msgstr ""
 "<p>Šis saraksts satur domēnus un datorus, kuriem ir uzstādīta specifiska "
-"„JavaScript“ politika. Šī politika tiks izmantota noklusētās politikas "
+"„JavaScript“ politika. Šī politika tiks izmantota noklusējuma politikas "
 "vietā, atļaujot vai aizliedzot „JavaScript“ šo domēnu vai resursdatoru "
 "nosūtītajās lapās.</p><p>Izvēlieties politiku un izmantojiet labajā pusē "
 "esošos rīkus, lai to rediģētu.</p>"
@@ -1997,7 +1999,7 @@ msgid ""
 "These policies will be merged with the existing ones. Duplicate entries are "
 "ignored."
 msgstr ""
-"Noklikšķiniet uz šis pogas, lai atlasītu datni, kas satur „JavaScript“ "
+"Noklikšķiniet uz šīs pogas, lai atlasītu datni, kas satur „JavaScript“ "
 "noteikumus. Šie noteikumi tiks apvienoti ar jau esošajiem. Dublējošies "
 "ieraksti tiks ignorēti."
 
@@ -2083,12 +2085,12 @@ msgid ""
 "Disabling this option might also break certain sites that require <i>window."
 "open()</i> for proper operation. Use this feature carefully."
 msgstr ""
-"Ja šī opcija ir izslēgta, tad „Konqueror“ beigs uzmanīt „JavaScript“ "
+"Ja šī opcija ir izslēgta, tad „Konqueror“ pārstās interpretēt „JavaScript“ "
 "funkcijas <i>window.open()</i> izsaukumu. To darīt ir noderīgi, ja regulāri "
-"apmeklējat vietas, kas aktīvi izmanto šo funkciju izlecošiem reklāmas "
-"logiem. <br/><br/><b>Ievērojiet:</b> Aizliedzot šo opciju, var tikt traucēta "
-"tīmekļa lapu darbība, kam nepieciešama <i>window.open()</i> funkcija "
-"korektai darbībai. Izmantojiet šo opciju piesardzīgi!"
+"apmeklējat vietnes, kas aktīvi izmanto šo funkciju izlecošiem reklāmas "
+"logiem. <br /><br /><b>Ievērojiet:</b> Aizliedzot šo opciju, var tikt "
+"traucēta tīmekļa lapu darbība, kam nepieciešama <i>window.open()</i> "
+"funkcija korektai darbībai. Izmantojiet šo opciju piesardzīgi!"
 
 #: jspolicies.cpp:216
 #, kde-format
@@ -2216,9 +2218,9 @@ msgid ""
 "URLs of hyperlinks. This option specifies the treatment of such attempts."
 msgstr ""
 "Dažas tīmekļa lapas mēģina patstāvīgi mainīt statusa joslas tekstu, "
-"izmantojot<i>window.status</i> or <i>window.defaultStatus</i>, tādā veidā "
-"dažreiz traucējot parādīt reālās adreses vai hipersaites. Šī opcija ļauj "
-"norādīt, kā rīkoties šādos gadījumos."
+"izmantojot <i>window.status</i> vai <i>window.defaultStatus</i>, tādā veidā "
+"dažreiz traucējot parādīt hipersaišu reālās adreses. Šī opcija ļauj norādīt, "
+"kā rīkoties šādos gadījumos."
 
 #: policydlg.cpp:30
 #, kde-format
@@ -2249,13 +2251,13 @@ msgstr "Jums vispirms jāievada domēna nosaukums."
 #: tabs/tabsoptions.ui:14
 #, kde-format
 msgid "Tabs Behavior"
-msgstr "Peles uzvedība"
+msgstr "Ciļņu uzvedība"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_4)
 #: tabs/tabsoptions.ui:20
 #, kde-format
 msgid "Aspect"
-msgstr "Proporcijas"
+msgstr "Izskats"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, m_pDynamicTabbarHide)
 #: tabs/tabsoptions.ui:26
@@ -2329,7 +2331,7 @@ msgstr ""
 #: tabs/tabsoptions.ui:102
 #, kde-format
 msgid "Open &links in new tab instead of in new window"
-msgstr "&Atvērt saites jaunā cilnē nevis jaunā logā"
+msgstr "&Atvērt saites jaunā cilnē, nevis jaunā logā"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, m_pPopupsWithinTabs)
 #: tabs/tabsoptions.ui:109
@@ -2345,7 +2347,7 @@ msgstr ""
 #: tabs/tabsoptions.ui:112
 #, kde-format
 msgid "Open pop&ups in new tab instead of in new window"
-msgstr "Atvērt izlecošos log&us jaunā cilnē nevis jaunā logā"
+msgstr "Atvērt izlecošos log&us jaunā cilnē, nevis jaunā logā"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, m_pKonquerorTabforExternalURL)
 #: tabs/tabsoptions.ui:119
@@ -2357,17 +2359,16 @@ msgid ""
 "window will be opened with the required URL."
 msgstr ""
 "Ja šī opcija ir ieslēgta, tad tīmekļa vietnes adreses atvēršanas "
-"pieprasījums, kas radies citā KDE programmā vai „kfmclient“ moduļa "
-"izsaukumā, atvērsies jaunā cilnē esošā „Konqueror“ logā (ja kāds nav "
-"minimizēts un ir atrodams pašreizējā darbvirsmā). Pretējā gadījumā šī saite "
-"atvērsies jaunā „Konqueror“ logā ar pieprasīto adresi."
+"pieprasījums, kas radies citā KDE lietotnē vai „kfmclient“ moduļa izsaukumā, "
+"atvērsies jaunā cilnē esošā „Konqueror“ logā (ja kāds nav minimizēts un ir "
+"atrodams pašreizējā darbvirsmā). Pretējā gadījumā šī saite atvērsies jaunā "
+"„Konqueror“ logā ar pieprasīto adresi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_pKonquerorTabforExternalURL)
 #: tabs/tabsoptions.ui:122
 #, kde-format
 msgid "Open as tab in existing Konqueror when URL is called externally"
-msgstr ""
-"Atvērt kā cilni esošā „Konqueror“ logā, ja cita programma izsauc adresi"
+msgstr "Atvērt kā cilni esošā „Konqueror“ logā, ja cita lietotne izsauc adresi"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: tabs/tabsoptions.ui:132
@@ -2420,12 +2421,15 @@ msgid ""
 "unchecked, the new tab will load the same URL loaded when creating a new "
 "window</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Vai atstāt jauno cilni tukšu. Ja šī opcija nav "
+"atzīmēta, jaunajā cilnē tiks ielādēts tas pats URL, ko ielādē, veidojot "
+"jaunu logu</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_newTabEmpty)
 #: tabs/tabsoptions.ui:161
 #, kde-format
 msgid "Leave new tab empty"
-msgstr ""
+msgstr "Atstāt jauno cilni tukšu"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: tabs/tabsoptions.ui:171
@@ -2467,7 +2471,7 @@ msgid ""
 "This will ask you whether you are sure you want to close a window when it "
 "has multiple tabs opened in it."
 msgstr ""
-"Jums būs jāapstiprina programmas loga aizvēršana, ja tajā ir atvērtas "
+"Jums būs jāapstiprina lietotnes loga aizvēršana, ja tajā ir atvērtas "
 "vairākas cilnes."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_pTabConfirm)
@@ -2483,7 +2487,7 @@ msgid ""
 "When checking this the previous used or opened tab will be activated when "
 "you close the current active tab instead of the one right to the current tab."
 msgstr ""
-"Ja šī opcija ir ieslēgta, tad pēc cilnes aizvēršanas tiks aktivizēts "
+"Ja šī opcija ir ieslēgta, tad pēc cilnes aizvēršanas tiks aktivizēta "
 "iepriekš lietotā vai atvērtā cilne, bet ne cilne, kas atrodas pa labi no "
 "aizvērtās cilnes."
 
@@ -2497,7 +2501,7 @@ msgstr "Aktivizēt iepriekš lietoto cilni, kad aizver pašreizējo cilni"
 #, kde-format
 msgctxt "We couldn't retrieve the user agent, so we show it as 'unknown'"
 msgid "unknown"
-msgstr ""
+msgstr "nezināms"
 
 #: useragent/useragent.cpp:210
 #, kde-format
@@ -2553,19 +2557,19 @@ msgstr "Saturs"
 #: useragent/useragent.ui:94
 #, kde-format
 msgid "&Edit..."
-msgstr "&Rediģēt..."
+msgstr "&Rediģēt…"
 
 #. i18n: ectx: property (text), widget (QPushButton, renameTemplateBtn)
 #: useragent/useragent.ui:107
 #, kde-format
 msgid "&Rename..."
-msgstr "&Pārdēvēt..."
+msgstr "&Pārdēvēt…"
 
 #. i18n: ectx: property (text), widget (QPushButton, duplicateTemplateBtn)
 #: useragent/useragent.ui:120
 #, kde-format
 msgid "Du&plicate..."
-msgstr "Du&blēt..."
+msgstr "Du&blēt…"
 
 #. i18n: ectx: property (text), widget (QPushButton, deleteTemplateBtn)
 #: useragent/useragent.ui:133
@@ -2583,7 +2587,7 @@ msgstr "Izvēlēties &atlasīto identifikāciju"
 #: useragent/useragent.ui:160
 #, kde-format
 msgid "Current user agent"
-msgstr ""
+msgstr "Pašreizējais lietotāja aģents"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: useragent/useragent.ui:175
@@ -2624,7 +2628,7 @@ msgstr "Izmantot &noklusējuma identifikāciju"
 #: useragent/useragent.ui:214
 #, kde-format
 msgid "<strong>Current browser identification</strong>"
-msgstr ""
+msgstr "<strong>Pašreizējā pārlūkprogrammas identifikācija</strong>"
 
 #~ msgid "Form"
 #~ msgstr "Veidlapa"
@@ -3131,12 +3135,10 @@ msgstr ""
 #~ "Izvēlieties iespraudņu noteikumus augstāk norādītajam datoram vai domēnam."
 
 #, fuzzy
-#~| msgid "Sa&ns serif font:"
 #~ msgid "Sans Serif"
 #~ msgstr "Bezserif&a fonts:"
 
 #, fuzzy
-#~| msgid "S&tandard font:"
 #~ msgid "Standard Symbols L"
 #~ msgstr "S&tandarta fonts:"
 

@@ -152,7 +152,7 @@ msgid ""
 "<p>You're running Konqueror as root. This requires enabling a highly "
 "insecure mode in the browser component.</p><p>What do you want to do?</p>"
 msgstr ""
-"<p>Siz Konqueror’ni root sifatida işga tuşiryapsiz. Bu brauzer komponentida "
+"<p>Siz Konquerorni root sifatida işga tuşiryapsiz. Bu brauzer komponentida "
 "juda xavfli rejimni yoqişni talab qiladi.</p><p>Nima qilişni xohlaysiz?</p>"
 
 #: src/konqapplication.cpp:158
@@ -190,7 +190,8 @@ msgstr "David Faure"
 msgid ""
 "Developer (framework, parts, JavaScript, I/O library) and former maintainer"
 msgstr ""
-"Dasturçi (freymvork, qismlar, JavaScript, K/Ç kutubxonasi) va sobiq saqlovçi"
+"Dasturçi (freymvork, qismlar, JavaScript, K/Ç kutubxonasi) va sobiq "
+"taʼminotçi"
 
 #: src/konqapplication.cpp:177
 #, kde-format
@@ -417,7 +418,7 @@ msgstr "Dasturçi (Netscape plaginini qöllab-quvvatlaş)"
 #: src/konqapplication.cpp:204
 #, kde-format
 msgid "George Staikos"
-msgstr "(C) 2004, Jorj Staykos (George Staikos)"
+msgstr "George Staikos"
 
 #: src/konqapplication.cpp:204
 #, kde-format
@@ -516,7 +517,7 @@ msgstr ""
 #: src/konqapplication.cpp:226
 #, kde-format
 msgid "Start without a default window, when called without URLs"
-msgstr "URL manzillarisiz çagirilganda standart oynasiz işga tuşiriş"
+msgstr "URL manzillarisiz çağirilganda standart oynasiz işga tuşiriş"
 
 #: src/konqapplication.cpp:227
 #, kde-format
@@ -595,7 +596,7 @@ msgid ""
 "only when developing Konqueror itself"
 msgstr ""
 "Agar allaqaçon mavjud bölsa ham yangi Konqueror jarayonini yaratiş. Faqat "
-"Konqueror’ning özini işlab çiqişda foydalaniş uçun möljallangan"
+"Konquerorning özini işlab çiqişda foydalaniş uçun möljallangan"
 
 #: src/konqapplication.cpp:238
 #, kde-format
@@ -621,7 +622,7 @@ msgstr ""
 #, kde-format
 msgid "Are you sure you want to quit Konqueror? This will close all windows"
 msgstr ""
-"Konqueror’dan çiqişni rostdan ham xohlaysizmi? Bu barça oynalarni yopadi"
+"Konquerordan çiqişni rostdan ham xohlaysizmi? Bu barça oynalarni yopadi"
 
 #: src/konqapplication.cpp:581 src/konqmainwindow.cpp:4879
 #: src/konqmainwindow.cpp:5653
@@ -885,7 +886,7 @@ msgstr "Uy jildi"
 #: src/konqmainwindow.cpp:1992 src/konqmainwindow.cpp:3429
 #, kde-format
 msgid "Home"
-msgstr "Home"
+msgstr "Uy"
 
 #: src/konqmainwindow.cpp:1998
 #, kde-format
@@ -915,7 +916,7 @@ msgid ""
 "General</b>.</html>"
 msgstr ""
 "<html>'Boş sahifangiz' ga ötiş<br /><br />Uşbu tugma sizni olib boradigan "
-"joylaşuvni <b>Sozlamalar -> Konqueror’ni sozlaş -> Umumiy</b> bölimida "
+"joylaşuvni <b>Sozlamalar -> Konquerorni sozlaş -> Umumiy</b> bölimida "
 "sozlaşingiz mumkin.</html>"
 
 #: src/konqmainwindow.cpp:2315
@@ -953,7 +954,7 @@ msgstr "Barça boşqa varaqlarni rostdan ham yopmoqçimisiz?"
 #: src/konqmainwindow.cpp:2463 src/konqmainwindow.cpp:3509 src/konqtabs.cpp:74
 #, kde-format
 msgid "Close &Other Tabs"
-msgstr "&Boşqa varaqalarni yopiş"
+msgstr "&Boşqa varaqlarni yopiş"
 
 #: src/konqmainwindow.cpp:2463
 #, kde-format
@@ -1072,7 +1073,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:inmenu quit Konqueror"
 msgid "Quit Konqueror"
-msgstr "Konqueror’dan çiqiş"
+msgstr "Konquerordan çiqiş"
 
 #: src/konqmainwindow.cpp:3366
 #, kde-format
@@ -1093,7 +1094,7 @@ msgstr "Uşbu oynani yopiş"
 #: src/konqmainwindow.cpp:3374
 #, kde-format
 msgid "Close this window, quitting Konqueror if it is the only window"
-msgstr "Uşbu oynani yopiş, agar u yagona oyna bölsa Konqueror’dan çiqadi"
+msgstr "Uşbu oynani yopiş, agar u yagona oyna bölsa Konquerordan çiqadi"
 
 #: src/konqmainwindow.cpp:3376
 #, kde-format
@@ -1822,7 +1823,7 @@ msgstr "Keyinroq söraş"
 #, kde-format
 msgctxt "@tooltip:copy url to clipboard"
 msgid "Copy url to clipboard:  %1"
-msgstr "Url’ni almaşuv buferiga nusxalaş:  %1"
+msgstr "URLni almaşuv buferiga nusxalaş:  %1"
 
 #: src/konqsessiondlg.cpp:70
 #, kde-format
@@ -1927,7 +1928,7 @@ msgstr "Varaqni &ajratiş"
 #: src/konqtabs.cpp:64
 #, kde-format
 msgid "&Close Tab"
-msgstr "&Varaqani yopiş"
+msgstr "&Varaqni yopiş"
 
 #: src/konqtabs.cpp:140
 #, kde-format
@@ -2029,13 +2030,13 @@ msgstr "Xatçöplar asboblar paneli"
 #: src/konqundomanager.cpp:91 src/konqundomanager.cpp:248
 #, kde-format
 msgid "Und&o: Closed Tab"
-msgstr "Bekor qilişni &qaytariş: Yopilgan varaq"
+msgstr "Bek&or qiliş: Yopilgan varaq"
 
 #: src/konqundomanager.cpp:93 src/konqundomanager.cpp:104
 #: src/konqundomanager.cpp:148
 #, kde-format
 msgid "Und&o: Closed Window"
-msgstr "Bekor qilişni &qaytariş: Yopilgan oyna"
+msgstr "Bek&or qiliş: Yopilgan oyna"
 
 #: src/konqundomanager.cpp:106
 #, kde-format
@@ -2074,7 +2075,7 @@ msgstr "Bajariş"
 #, kde-format
 msgctxt "Display an executable file inside Konqueror"
 msgid "Display"
-msgstr "Displey"
+msgstr "Körsatiş"
 
 #: src/urlloader.cpp:428
 #, kde-kuit-format
@@ -2106,5 +2107,5 @@ msgid ""
 "There appears to be a configuration error. You have associated Konqueror "
 "with %1, but it cannot handle this file type."
 msgstr ""
-"Sozlama xatosi bor körinadi. Siz Konqueror’ni %1 bilan boğlagansiz, lekin u "
+"Sozlama xatosi bor körinadi. Siz Konquerorni %1 bilan boğlagansiz, lekin u "
 "uşbu fayl turini başqara olmaydi."

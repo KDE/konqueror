@@ -8,21 +8,22 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011, 2012.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: konqueror\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 00:59+0000\n"
-"PO-Revision-Date: 2025-06-30 10:16+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.04.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -72,7 +73,7 @@ msgstr "Vai atvērt „%1“?"
 #, kde-format
 msgctxt "@label:button"
 msgid "&Open with..."
-msgstr "&Atvērt ar..."
+msgstr "&Atvērt ar…"
 
 #: src/downloadactionquestion.cpp:309 src/downloadactionquestion.cpp:462
 #, kde-format
@@ -114,13 +115,13 @@ msgstr "Pa&rādīt ar „%1“"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Viewers not supporting this file"
-msgstr "Skatītāji neatbalsta šo datni"
+msgstr "Skatītāji, kas neatbalsta šo datni"
 
 #: src/downloadactionquestion.cpp:426
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Viewers unlikely to display the file"
-msgstr "Skatītāji visdrīzāk nevarēs parādīt šo datni"
+msgstr "Skatītāji, kas, visticamāk, nevarēs parādīt šo datni"
 
 #: src/downloadactionquestion.cpp:427
 #, kde-format
@@ -198,7 +199,7 @@ msgstr "David Faure"
 msgid ""
 "Developer (framework, parts, JavaScript, I/O library) and former maintainer"
 msgstr ""
-"Izstrādātājs (satvars, daļas, „JavaScript“, ievadizvades bibliotēka) un "
+"Izstrādātājs (ietvars, daļas, „JavaScript“, ievadizvades bibliotēka) un "
 "agrākais uzturētājs"
 
 #: src/konqapplication.cpp:177
@@ -209,7 +210,7 @@ msgstr "Simon Hausmann"
 #: src/konqapplication.cpp:177
 #, kde-format
 msgid "Developer (framework, parts)"
-msgstr "Izstrādātājs (satvars, daļas)"
+msgstr "Izstrādātājs (ietvars, daļas)"
 
 #: src/konqapplication.cpp:178
 #, kde-format
@@ -220,7 +221,7 @@ msgstr "Michael Reiher"
 #: src/konqapplication.cpp:212
 #, kde-format
 msgid "Developer (framework)"
-msgstr "Izstrādātājs (satvars)"
+msgstr "Izstrādātājs (ietvars)"
 
 #: src/konqapplication.cpp:179
 #, kde-format
@@ -307,7 +308,7 @@ msgid ""
 "Developer (HTML rendering engine, I/O library, regression test framework)"
 msgstr ""
 "Izstrādātājs (HTML attēlošanas dzinis, ievadizvades bibliotēka, regresijas "
-"testēšanas satvars)"
+"testēšanas ietvars)"
 
 #: src/konqapplication.cpp:189
 #, kde-format
@@ -421,7 +422,7 @@ msgstr "Stefan Schimanski"
 #: src/konqapplication.cpp:203
 #, kde-format
 msgid "Developer (Netscape plugin support)"
-msgstr "Izstrādātājs („Netscape“ spraudņu uzturēšana)"
+msgstr "Izstrādātājs („Netscape“ spraudņu atbalsts)"
 
 #: src/konqapplication.cpp:204
 #, kde-format
@@ -520,12 +521,12 @@ msgid ""
 "Per-domain policies extensions"
 msgstr ""
 "„JavaScript“ piekļuves kontroles\n"
-"Domēnu politikas pagarinājumi"
+"Domēnu politikas paplašinājumi"
 
 #: src/konqapplication.cpp:226
 #, kde-format
 msgid "Start without a default window, when called without URLs"
-msgstr "Palaist bez noklusētā loga, kad izsaukts bez URL"
+msgstr "Palaist bez noklusējuma loga, kad izsaukts bez URL"
 
 #: src/konqapplication.cpp:227
 #, kde-format
@@ -563,8 +564,7 @@ msgstr "sesija"
 #, kde-format
 msgid "Mimetype to use for this URL (e.g. text/html or inode/directory)"
 msgstr ""
-"Šim URL izmantojamais MIME tips, (piemēram, „text/html“ vai „inode/"
-"directory“)"
+"Šim URL izmantojamais MIME tips (piemēram, „text/html“ vai „inode/directory“)"
 
 #: src/konqapplication.cpp:231
 #, kde-format
@@ -579,7 +579,7 @@ msgstr "Izmantojamā daļa (piemēram, „khtml“ vai „kwebkitpart“)"
 #: src/konqapplication.cpp:232
 #, kde-format
 msgid "service"
-msgstr "serviss"
+msgstr "pakalpojums"
 
 #: src/konqapplication.cpp:233
 #, kde-format
@@ -587,13 +587,13 @@ msgid ""
 "For URLs that point to files, opens the directory and selects the file, "
 "instead of opening the actual file"
 msgstr ""
-"Ja URL norāda uz datni, bet ne atvērt pašu datni, bet atvērt mapi un iezīmēt "
-"datni."
+"Ja URL norāda uz datni, atvērt mapi un atlasīt tajā datni, nevis atvērt pašu "
+"datni"
 
 #: src/konqapplication.cpp:234
 #, kde-format
 msgid "The files/URLs opened by the application will be deleted after use"
-msgstr "Programmas atvērtās datnes/URL pēc lietošanas tiks dzēstas"
+msgstr "Lietotnes atvērtās datnes/URL pēc lietošanas tiks dzēstas"
 
 #: src/konqapplication.cpp:236
 #, kde-format
@@ -613,19 +613,19 @@ msgstr "Atveramā vieta"
 #, kde-format
 msgctxt "The session asked by the user doesn't exist or can't be opened"
 msgid "Session %1 couldn't be opened"
-msgstr "Sesiju „%1“ neizdevāš atvērt"
+msgstr "Sesiju „%1“ neizdevās atvērt"
 
 #: src/konqapplication.cpp:483
 #, kde-format
 msgid ""
 "You can't pass URLs when using the --preload switch. The URLs will be "
 "ignored\n"
-msgstr "Izmantojot „--preload“ slēdzi, nevarat nodot URL. URL tiks ignorētas\n"
+msgstr "Izmantojot „--preload“ slēdzi, nevarat nodot URL. URL tiks ignorēti\n"
 
 #: src/konqapplication.cpp:580
 #, kde-format
 msgid "Are you sure you want to quit Konqueror? This will close all windows"
-msgstr ""
+msgstr "Vai tiešām vēlaties iziet no „Konqueror“? Tiks aizvērti visi logi"
 
 #: src/konqapplication.cpp:581 src/konqmainwindow.cpp:4879
 #: src/konqmainwindow.cpp:5653
@@ -635,10 +635,9 @@ msgid "Confirmation"
 msgstr "Apstiprinājums"
 
 #: src/konqapplication.cpp:583
-#, fuzzy, kde-format
-#| msgid "Onl&y current window"
+#, kde-format
 msgid "Close current window"
-msgstr "Tikai &pašreizējo logu"
+msgstr "Aizvērt pašreizējo logu"
 
 #: src/konqclosedwindowsmanager.cpp:209 src/konqmainwindow.cpp:4948
 #: src/konqmainwindow.cpp:4994
@@ -672,17 +671,10 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip Toggling the check box links this view to another view"
 msgid "Link this view to another one"
-msgstr ""
+msgstr "Sasaistīt šo skatu ar citu skatu"
 
 #: src/konqframestatusbar.cpp:83
-#, fuzzy, kde-format
-#| msgid ""
-#| "Checking this box on at least two views sets those views as 'linked'. "
-#| "Then, when you change directories in one view, the other views linked "
-#| "with it will automatically update to show the current directory. This is "
-#| "especially useful with different types of views, such as a directory tree "
-#| "with an icon view or detailed view, and possibly a terminal emulator "
-#| "window."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
 "Checking this box on at least two views sets those views as 'linked'. Then, "
@@ -691,20 +683,19 @@ msgid ""
 "useful with different types of views, such as a directory tree with an icon "
 "view or detailed view, and possibly a terminal emulator window."
 msgstr ""
-"Atzīmējot šo rūtiņu vismaz divos skatījumos, šie skatījumi tiek "
-"„sasaistīti“. Mainot mapes vienā skatījumā, saistītie skatījumi automātiski "
-"atjaunināsies, lai parādītu to pašu mapi. Tas ir īpaši noderīgi dažādiem "
-"skata tipiem, tādiem kā mapju koks ar ikonu skatu vai detalizētu skatu, un, "
-"iespējams, termināla emulatora loga skatā."
+"Atzīmējot šo rūtiņu vismaz divos skatos, šie skati tiek „sasaistīti“. Mainot "
+"mapi vienā skatā, ar to sasaistītie skati automātiski atjaunināsies, lai "
+"parādītu pašreizējo mapi. Tas ir īpaši noderīgi dažādu tipu skatiem, "
+"piemēram, mapju kokam kopā ar ikonu skatu vai detalizētu skatu un, "
+"iespējams, termināla emulatora logu."
 
 #: src/konqframestatusbar.cpp:92
-#, fuzzy, kde-format
-#| msgid "Lock to Current Location"
+#, kde-format
 msgctxt ""
 "@info:tooltip Toggling the check box prevents the view from navigating away "
 "from the current URL"
 msgid "Lock this view to the current location"
-msgstr "Slēgt uz pašreizējo vietu"
+msgstr "Piesaistīt šo skatu pašreizējai vietai"
 
 #: src/konqframestatusbar.cpp:93
 #, kde-format
@@ -715,6 +706,9 @@ msgid ""
 "location to be opened in a linked view or in a new tab if there are no "
 "linked views"
 msgstr ""
+"Atzīmējot šo rūtiņu, skats nevarēs pāriet prom no pašreizējās vietas. "
+"Mēģinot pāriet uz citu vietu, jaunā vieta tiks atvērta sasaistītā skatā vai, "
+"ja sasaistītu skatu nav, jaunā cilnē"
 
 #: src/konqframestatusbar.cpp:104
 #, kde-format
@@ -766,7 +760,7 @@ msgid ""
 "%3<br />Number of times visited: %4</qt>"
 msgstr ""
 "<qt><center><b>%1</b></center><hr />Pēdējais apmeklējums: %2<br />Pirmais "
-"apmeklējums: %3<br /> Apmeklējumu skaits: %4</qt>"
+"apmeklējums: %3<br />Apmeklējumu skaits: %4</qt>"
 
 #: src/konqhistorymodel.cpp:317
 #, kde-format
@@ -801,7 +795,7 @@ msgstr "&Kopēt saites adresi"
 #: src/konqhistoryview.cpp:74
 #, kde-format
 msgid "&Remove Entry"
-msgstr "&Izņemt ierakstu"
+msgstr "&Noņemt ierakstu"
 
 #: src/konqhistoryview.cpp:81
 #, kde-format
@@ -811,12 +805,12 @@ msgstr "Notīrīt &vēsturi"
 #: src/konqhistoryview.cpp:86
 #, kde-format
 msgid "&Preferences..."
-msgstr "&Iestatījumi..."
+msgstr "&Iestatījumi…"
 
 #: src/konqhistoryview.cpp:93
 #, kde-format
 msgid "By &Name"
-msgstr "Pēc &vārda"
+msgstr "Pēc &nosaukuma"
 
 #: src/konqhistoryview.cpp:99
 #, kde-format
@@ -843,17 +837,17 @@ msgstr "Notīrīt vēsturi?"
 #, kde-format
 msgctxt "@title:tab"
 msgid "Loading..."
-msgstr "Ielādē..."
+msgstr "Ielādē…"
 
 #: src/konqmainwindow.cpp:796
 #, kde-format
 msgid "Access denied"
-msgstr "Piekļuve ir liegta"
+msgstr "Piekļuve liegta"
 
 #: src/konqmainwindow.cpp:1573
 #, kde-format
 msgid "Open File"
-msgstr "A&vērt datni"
+msgstr "Atvērt datni"
 
 #: src/konqmainwindow.cpp:1637
 #, kde-format
@@ -909,12 +903,12 @@ msgstr "Iet uz lokālo Mājas mapi"
 #: src/konqmainwindow.cpp:2002
 #, kde-format
 msgid "Home Page"
-msgstr "Mājas lapa"
+msgstr "Mājaslapa"
 
 #: src/konqmainwindow.cpp:2004
 #, kde-format
 msgid "Navigate to your 'Home Page'"
-msgstr "Iet uz Mājas lapu"
+msgstr "Iet uz mājaslapu"
 
 #: src/konqmainwindow.cpp:2005
 #, kde-format
@@ -923,9 +917,9 @@ msgid ""
 "where this button takes you under <b>Settings -> Configure Konqueror -> "
 "General</b>.</html>"
 msgstr ""
-"<html>Iet uz Mājas lapu<br /><br />Varat norādīt, uz kurieni nonāksiet ar "
-"šīs pogas palīdzību logā <b>„Iestatījumi“ –> „Konfigurēt „Konqueror““ –> "
-"„Pamata“</b>.</html>"
+"<html>Iet uz mājaslapu<br /><br />Varat norādīt, uz kurieni nonāksiet ar šīs "
+"pogas palīdzību logā <b>„Iestatījumi“ –> „Konfigurēt „Konqueror““ –> "
+"„Vispārīgi“</b>.</html>"
 
 #: src/konqmainwindow.cpp:2315
 #, kde-format
@@ -1013,17 +1007,17 @@ msgstr "Pārvietot iezīmētās datnes no „%1“ uz:"
 #, kde-format
 msgctxt "This menu entry empties the closed items history"
 msgid "Empty Closed Items History"
-msgstr "Dzēst aizvērto lapu vēsturi"
+msgstr "Iztukšot aizvērto vienumu vēsturi"
 
 #: src/konqmainwindow.cpp:2773
 #, kde-format
 msgid "Save As..."
-msgstr "Saglabāt kā..."
+msgstr "Saglabāt kā…"
 
 #: src/konqmainwindow.cpp:2775
 #, kde-format
 msgid "Manage..."
-msgstr "Pārvaldīt..."
+msgstr "Pārvaldīt…"
 
 #: src/konqmainwindow.cpp:3319
 #, kde-format
@@ -1038,12 +1032,12 @@ msgstr "&Dublēt logu"
 #: src/konqmainwindow.cpp:3329
 #, kde-format
 msgid "Send &Link Address..."
-msgstr "Sūtīt &saites adresi..."
+msgstr "Sūtīt &saites adresi…"
 
 #: src/konqmainwindow.cpp:3333
 #, kde-format
 msgid "S&end File..."
-msgstr "Sūtīt &datni..."
+msgstr "Sūtīt &datni…"
 
 #: src/konqmainwindow.cpp:3337
 #, kde-format
@@ -1053,70 +1047,66 @@ msgstr "&Atvērt vietu"
 #: src/konqmainwindow.cpp:3343
 #, kde-format
 msgid "&Open File..."
-msgstr "At&vērt datni..."
+msgstr "At&vērt datni…"
 
 #: src/konqmainwindow.cpp:3348
 #, kde-format
 msgid "&Find File..."
-msgstr "&Atrast datni..."
+msgstr "&Meklēt datni…"
 
 #: src/konqmainwindow.cpp:3357
-#, fuzzy, kde-format
-#| msgid "Close &Other Tabs"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Close Other Windows"
-msgstr "Aizvērt &pārējās cilnes"
+msgstr "Aizvērt pārējos logus"
 
 #: src/konqmainwindow.cpp:3358
 #, kde-format
 msgid "Closes all windows except this one"
-msgstr ""
+msgstr "Aizver visus logus, izņemot šo"
 
 #: src/konqmainwindow.cpp:3360
 #, kde-format
 msgid "Closes all windows except this one. It doesn't close preloaded windows"
-msgstr ""
+msgstr "Aizver visus logus, izņemot šo. Iepriekš ielādētos logus tas neaizver"
 
 #: src/konqmainwindow.cpp:3364
-#, fuzzy, kde-format
-#| msgid "Konqueror"
+#, kde-format
 msgctxt "@action:inmenu quit Konqueror"
 msgid "Quit Konqueror"
-msgstr "Konqueror"
+msgstr "Iziet no „Konqueror“"
 
 #: src/konqmainwindow.cpp:3366
 #, kde-format
 msgid "Closes all Konqueror windows and quits the application"
-msgstr ""
+msgstr "Aizver visus „Konqueror“ logus un iziet no lietotnes"
 
 #: src/konqmainwindow.cpp:3370
-#, fuzzy, kde-format
-#| msgid "Und&o: Closed Window"
+#, kde-format
 msgctxt "@action:inmenu close current window"
 msgid "Close Window"
-msgstr "Ats&aukt loga aizvēršanu"
+msgstr "Aizvērt logu"
 
 #: src/konqmainwindow.cpp:3372
-#, fuzzy, kde-format
-#| msgid "&Close Active View"
+#, kde-format
 msgid "Close this window"
-msgstr "&Aizvērt aktīvo skatu"
+msgstr "Aizvērt šo logu"
 
 #: src/konqmainwindow.cpp:3374
 #, kde-format
 msgid "Close this window, quitting Konqueror if it is the only window"
-msgstr ""
+msgstr "Aizvērt šo logu; ja tas ir vienīgais logs, iziet no „Konqueror“"
 
 #: src/konqmainwindow.cpp:3376
 #, kde-format
 msgid "Lock to Current Location"
-msgstr "Slēgt uz pašreizējo vietu"
+msgstr "Piesaistīt pašreizējai vietai"
 
 #: src/konqmainwindow.cpp:3379
 #, kde-format
 msgctxt "This option links konqueror views"
 msgid "Lin&k View"
-msgstr "Saišu s&kats"
+msgstr "Sa&saistīt skatu"
 
 #: src/konqmainwindow.cpp:3384
 #, kde-format
@@ -1154,12 +1144,12 @@ msgstr "Rādīt vēsturi"
 #: src/konqmainwindow.cpp:3459
 #, kde-format
 msgid "Configure Extensions..."
-msgstr "Konfigurēt paplašinājumus..."
+msgstr "Konfigurēt paplašinājumus…"
 
 #: src/konqmainwindow.cpp:3463
 #, kde-format
 msgid "Configure Spell Checking..."
-msgstr "Konfigurēt pareizrakstības pārbaudi..."
+msgstr "Konfigurēt pareizrakstības pārbaudi…"
 
 #: src/konqmainwindow.cpp:3469
 #, kde-format
@@ -1222,10 +1212,9 @@ msgid "Move Tab Right"
 msgstr "Pārvietot cilni pa labi"
 
 #: src/konqmainwindow.cpp:3539
-#, fuzzy, kde-format
-#| msgid "New &Window"
+#, kde-format
 msgid "Protect Window"
-msgstr "Jauns &logs"
+msgstr "Aizsargāt logu"
 
 #: src/konqmainwindow.cpp:3545
 #, kde-format
@@ -1271,7 +1260,9 @@ msgstr "Vietas josla"
 #, kde-format
 msgid ""
 "<html>Location Bar<br /><br />Enter a web address or search term.</html>"
-msgstr "<html>Vietas josla.</html>"
+msgstr ""
+"<html>Vietas josla<br /><br />Ievadiet tīmekļa adresi vai meklējamo tekstu.</"
+"html>"
 
 #: src/konqmainwindow.cpp:3634
 #, kde-format
@@ -1316,7 +1307,7 @@ msgid ""
 "html>"
 msgstr ""
 "<html>Iet uz augstāku mapi<br /><br />Piemēram, ja pašreizējā atrašanās "
-"vieta ir „file:/home/%1“ , šīs pogas piespiešana aizvedīs uz „file:/home“.</"
+"vieta ir „file:/home/%1“, šīs pogas piespiešana aizvedīs uz „file:/home“.</"
 "html>"
 
 #: src/konqmainwindow.cpp:3681
@@ -1347,7 +1338,7 @@ msgid ""
 "were loaded, in order to make the changes visible.</html>"
 msgstr ""
 "<html>Pārlādēt pašlaik attēloto dokumentu<br /><br />Tas var būt vajadzīgs, "
-"piemēram, lai pārlādētu tīmekļa lapas, kurās pēc sākotnējās ielādes ir "
+"piemēram, lai atsvaidzinātu tīmekļa lapas, kurās pēc sākotnējās ielādes ir "
 "notikušas izmaiņas.</html>"
 
 #: src/konqmainwindow.cpp:3695
@@ -1389,9 +1380,9 @@ msgid ""
 "are downloaded again, even if cached copies exist.</html>"
 msgstr ""
 "<html>Pārlādēt pašlaik attēloto dokumentu<br /><br />Tas var būt vajadzīgs, "
-"piemēram, lai pārlādētu tīmekļa lapas, kas ir mainītas pēc to ielādes, lai "
-"redzētu jaunākās izmaiņas. Visi attēli lapā tiks ielādēti no jauna, pat ja "
-"eksistē to lokālas kopijas.</html>"
+"piemēram, lai atsvaidzinātu tīmekļa lapas, kas ir mainītas pēc to ielādes, "
+"lai redzētu jaunākās izmaiņas. Visi attēli lapā tiks ielādēti no jauna, pat "
+"ja eksistē to lokālas kopijas.</html>"
 
 #: src/konqmainwindow.cpp:3710
 #, kde-format
@@ -1414,7 +1405,7 @@ msgid ""
 msgstr ""
 "<html>Izgriezt iezīmēto tekstu vai vienumus un pārvietot tos uz sistēmas "
 "starpliktuvi.<br /><br />Šī darbība ļaus izgriezto saturu <b>Ielīmēt</b> "
-"„Konqueror“ vai citās KDE programmās.</html>"
+"„Konqueror“ vai citās KDE lietotnēs.</html>"
 
 #: src/konqmainwindow.cpp:3718
 #, kde-format
@@ -1428,9 +1419,9 @@ msgid ""
 "clipboard<br /><br />This makes it available to the <b>Paste</b> command in "
 "Konqueror and other KDE applications.</html>"
 msgstr ""
-"<html>Kopēt iezīmēto tekstu vai vienumus un pārvietot tos uz sistēmas "
-"starpliktuvi.<br /><br />Šī darbība ļaus izvēlēto saturu <b>Ielīmēt</b> "
-"„Konqueror“ vai citās KDE programmās.</html>"
+"<html>Kopēt iezīmēto tekstu vai vienumus sistēmas starpliktuvē.<br /><br /"
+">Šī darbība ļaus izvēlēto saturu <b>Ielīmēt</b> „Konqueror“ vai citās KDE "
+"lietotnēs.</html>"
 
 #: src/konqmainwindow.cpp:3724
 #, kde-format
@@ -1444,13 +1435,13 @@ msgid ""
 "also works for text copied or cut from other KDE applications.</html>"
 msgstr ""
 "<html>Ielīmēt iepriekš izgriezto vai nokopēto saturu.<br /><br />Šī opcija "
-"darbojas arī ar tekstu, kas ir izgriezts vai nokopēts citā KDE programmā.</"
+"darbojas arī ar tekstu, kas ir izgriezts vai nokopēts citā KDE lietotnē.</"
 "html>"
 
 #: src/konqmainwindow.cpp:3729
 #, kde-format
 msgid "Paste the clipboard contents"
-msgstr "Ievietot starpliktuves saturu"
+msgstr "Ielīmēt starpliktuves saturu"
 
 #: src/konqmainwindow.cpp:3731
 #, kde-format
@@ -1461,10 +1452,11 @@ msgid ""
 "also provides access to special KDE printing services such as creating a PDF "
 "file from the current document.</html>"
 msgstr ""
-"<html>Drukāt redzamo dokumentu.<br /><br />Atvērsies lodziņš, kurā varēsiet "
-"norādīt dažādas opcijas, piemēram, kuru printeri izmantot, cik kopijas "
-"drukāt u.tml.<br /><br />Šis lodziņš ļauj piekļūt arī speciāliem KDE "
-"drukāšanas servisiem, tādiem kā PDF dokumenta veidošana.</html>"
+"<html>Drukāt redzamo dokumentu.<br /><br />Atvērsies dialoglodziņš, kurā "
+"varēsiet norādīt dažādas opcijas, piemēram, kuru printeri izmantot, cik "
+"kopijas drukāt u.tml.<br /><br />Šis dialoglodziņš ļauj piekļūt arī "
+"speciāliem KDE drukāšanas pakalpojumiem, tādiem kā PDF dokumenta veidošana.</"
+"html>"
 
 #: src/konqmainwindow.cpp:3737
 #, kde-format
@@ -1492,7 +1484,7 @@ msgstr ""
 #: src/konqmainwindow.cpp:3744
 #, kde-format
 msgid "&Inspect Current Page"
-msgstr "&Informācija par lapu"
+msgstr "&Pārbaudīt pašreizējo lapu"
 
 #: src/konqmainwindow.cpp:3745
 #, kde-format
@@ -1512,7 +1504,7 @@ msgstr "Parāda atvērtās lapas rīkus izstrādātājiem"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Mark the current window as protected"
-msgstr ""
+msgstr "Atzīmēt pašreizējo logu kā aizsargātu"
 
 #: src/konqmainwindow.cpp:3750
 #, kde-format
@@ -1521,16 +1513,18 @@ msgid ""
 "<p>Mark the current window as protected.</p><p>Konqueror will never open "
 "external links in a protected window.</p>"
 msgstr ""
+"<p>Atzīmēt pašreizējo logu kā aizsargātu.</p><p>„Konqueror“ nekad neatvērs "
+"ārējās saites aizsargātā logā.</p>"
 
 #: src/konqmainwindow.cpp:3912
 #, kde-format
 msgid "Copy &Files..."
-msgstr "&Kopēt datnes..."
+msgstr "&Kopēt datnes…"
 
 #: src/konqmainwindow.cpp:3916
 #, kde-format
 msgid "M&ove Files..."
-msgstr "Pārviet&ot datnes..."
+msgstr "Pārviet&ot datnes…"
 
 #: src/konqmainwindow.cpp:4244
 #, kde-format
@@ -1685,7 +1679,7 @@ msgstr "Neizmantot starpniekserveri"
 #: src/konqmainwindow.cpp:5521 src/konqmainwindow.cpp:5549
 #, kde-format
 msgid "Show proxy configuration dialog"
-msgstr "Rādīt starpniekservera konfigurācijas lodziņu"
+msgstr "Rādīt starpniekservera konfigurācijas dialoglodziņu"
 
 #: src/konqmainwindow.cpp:5545
 #, kde-format
@@ -1723,17 +1717,14 @@ msgid ""
 "Mode (%1)"
 msgstr ""
 "Jūs atvērāt pilnu pilnekrāna režīmu (lietotāja saskarne ir pilnībā "
-"paslēpta). Varat iziet, spiežot tastatūras Pilnekrāna režīma tastatūras "
-"saīsni („%1“)"
+"paslēpta). Varat iziet, nospiežot pilnekrāna režīma tastatūras saīsni („%1“)"
 
 #: src/konqmainwindow.cpp:5652
-#, fuzzy, kde-format
-#| msgid ""
-#| "You have multiple tabs open in this window, are you sure you want to quit?"
+#, kde-format
 msgid ""
 "You are closing all windows except this one. Are you sure you want to "
 "continue?"
-msgstr "Logā ir atvērtas vairākas cilnes. Vai tiešām vēlaties iziet?"
+msgstr "Jūs aizverat visus logus, izņemot šo. Vai tiešām vēlaties turpināt?"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: src/konqnewsessiondlg_base.ui:28
@@ -1775,7 +1766,7 @@ msgstr "Sesija %1"
 #, kde-format
 msgctxt "@item:treewidget"
 msgid "Window %1  (on Desktop %2)"
-msgstr ""
+msgstr "Logs %1  (darbvirsmā %2)"
 
 #. i18n. Otherwise it would be easier to just use what is in the session file
 #: src/konqsessiondialog.cpp:119
@@ -1796,8 +1787,8 @@ msgid ""
 "Konqueror did not close correctly. Would you like to restore these previous "
 "sessions?"
 msgstr ""
-"„Konqueror“ netika korekti aizvērts. Vai vēlaties atjaunot iepriekšējo "
-"sesiju?"
+"„Konqueror“ netika korekti aizvērts. Vai vēlaties atjaunot šīs iepriekšējās "
+"sesijas?"
 
 #: src/konqsessiondialog.cpp:305
 #, kde-format
@@ -1863,21 +1854,21 @@ msgstr "Sesija eksistē. Vai pārrakstīt?"
 #, kde-format
 msgctxt "@action:button New session"
 msgid "New..."
-msgstr "Jauna..."
+msgstr "Jauna…"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_pSaveCurrentButton)
 #: src/konqsessiondlg_base.ui:33
 #, kde-format
 msgctxt "@action:button Save current session"
 msgid "Save Current..."
-msgstr "Saglabāt pašreizējo..."
+msgstr "Saglabāt pašreizējo…"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_pRenameButton)
 #: src/konqsessiondlg_base.ui:40
 #, kde-format
 msgctxt "@action:button Rename session"
 msgid "Rename..."
-msgstr "Pārdēvēt..."
+msgstr "Pārdēvēt…"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_pDeleteButton)
 #: src/konqsessiondlg_base.ui:47
@@ -1919,15 +1910,14 @@ msgid "&Reload Tab"
 msgstr "&Pārlādēt cilni"
 
 #: src/konqtabs.cpp:56
-#, fuzzy, kde-format
-#| msgid "&Reload All Tabs"
+#, kde-format
 msgid "All Tabs"
-msgstr "&Pārlādēt visas cilnes"
+msgstr "Visas cilnes"
 
 #: src/konqtabs.cpp:59
 #, kde-format
 msgid "D&etach Tab"
-msgstr "A&tvienot cilni"
+msgstr "A&tdalīt cilni"
 
 #: src/konqtabs.cpp:64
 #, kde-format
@@ -2053,9 +2043,9 @@ msgid ""
 "resend the data, any action the form carried out (such as search or online "
 "purchase) will be repeated. "
 msgstr ""
-"Lapa, ko mēģināt apskatīt, ir nosūtītu datu rezultāts. Ja jūs sūtīsiet šos "
-"datus vēlreiz, jebkura formas veiktā darbība (piemēram, meklēšana vai "
-"pirkuma apmaksa) tiks atkārtota."
+"Lapa, ko mēģināt apskatīt, ir nosūtītu veidlapas datu rezultāts. Ja jūs "
+"sūtīsiet šos datus vēlreiz, jebkura veidlapas veiktā darbība (piemēram, "
+"meklēšana vai pirkuma apmaksa) tiks atkārtota."
 
 #: src/konqview.cpp:1328
 #, kde-format
@@ -2329,9 +2319,6 @@ msgstr ""
 #~ "attiecīgo rīkjoslas pogu <img width='16' height='16' src=\"%1\"></img>"
 
 #, fuzzy
-#~| msgid ""
-#~| "To quickly go to your Home folder press the  home button <img width='16' "
-#~| "height='16' src=\"%1\"></img>."
 #~ msgid ""
 #~ "To quickly go to your Home folder press the home button <img width='16' "
 #~ "height='16' src=\"%1\"></img>."
@@ -2346,7 +2333,6 @@ msgstr ""
 #~ "Detalizētāku Konqueror dokumentāciju var atrast <a href=\"%1\">šeit</a>."
 
 #, fuzzy
-#~| msgid "Next: Tips &amp; Tricks"
 #~ msgid "Next: Tips & Tricks"
 #~ msgstr "Nākamais: Padomi un triki"
 
@@ -2407,9 +2393,6 @@ msgstr ""
 #~ msgstr "Drošs <A HREF=\"%1\">Java</A><SUP>&reg;</SUP> atbalsts"
 
 #, fuzzy
-#~| msgid ""
-#~| "JDK 1.2.0 (Java 2) compatible VM (<A HREF=\"%1\">IBM</A> or <A HREF="
-#~| "\"%2\">Sun/Oracle</A>)"
 #~ msgid ""
 #~ "JDK 1.2.0 (Java 2) compatible VM (<A HREF=\"%1\">OpenJDK</A> or <A HREF="
 #~ "\"%2\">Sun/Oracle</A>)"
@@ -2461,7 +2444,6 @@ msgstr ""
 #~ msgstr "FTP"
 
 #, fuzzy
-#~| msgid "and <A HREF=\"%1\">many more (see Kioslaves in KHelpcenter)...</A>"
 #~ msgid "and <A HREF=\"%1\">many more (see Kioslaves in KHelpCenter)...</A>"
 #~ msgstr ""
 #~ "un <A HREF=\"%1\">daudz vairāk (skatiet Kioslaves iekš KHelpcenter)...</A>"
@@ -2486,7 +2468,6 @@ msgstr ""
 #~ msgstr "<a href=\"%1\">Atgriezties uz sākumu</a>"
 
 #, fuzzy
-#~| msgid "Tips &amp; Tricks"
 #~ msgid "Tips & Tricks"
 #~ msgstr "Padomi un triki"
 
@@ -2538,12 +2519,6 @@ msgstr ""
 #~ "prezentācijām."
 
 #, fuzzy
-#~| msgid ""
-#~| "Divide et impera (lat. \"Divide and conquer\") - by splitting a window "
-#~| "into two parts (e.g. Window -> <img width='16' height='16' src=\"%1\" /> "
-#~| "Split View Left/Right) you can make Konqueror appear the way you like. "
-#~| "You can even load some example view-profiles (e.g. Midnight Commander), "
-#~| "or create your own ones."
 #~ msgid ""
 #~ "Divide et impera (lat. \"Divide and conquer\") - by splitting a window "
 #~ "into two parts (e.g. Window -> <img width='16' height='16' src=\"%1\" /> "
